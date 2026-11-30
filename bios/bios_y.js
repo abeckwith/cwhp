@@ -141,8 +141,8 @@ y_bios = [
             <i>Rewire.News</i> articles by Susan Yanow, accessed 6/2/1010:<br> <a
                 href="https://rewire.news/author/susan-yanow/" >https://rewire.news/author/susan-yanow/</a> <br>
             Self-Managed Abortion Podcast, Part 1: <a href="https://www.smapodcast.org" >https://www.smapodcast.org</a> (no longer available)
-            See instead: <br>
-            <a class='indent' href="https://web.archive.org/web/20230307181516/https://www.smapodcast.org/podcast/part-1-a-story-to-introduce-self-managed-abortion">https://web.archive.org/web/20230307181516/https://www.smapodcast.org/podcast/part-1-a-story-to-introduce-self-managed-abortion</a>
+            <Br>See instead: <br>
+            <a class='indent' href="https://www.srhm.org/news/self-managed-a-new-podcast-mobilizes-digital-storytelling-to-destigmatize-demystify-self-managed-abortion/">https://www.srhm.org/news/self-managed-a-new-podcast-mobilizes-digital-storytelling-to-destigmatize-demystify-self-managed-abortion/</a>
 
             <br>
             Women Help Women: Euki App.<br> <a class='indent' 

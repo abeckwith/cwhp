@@ -1346,7 +1346,9 @@ d_bios = [
             <a class='indent' href="https://www.ancestry.com/search/collections/60525/records/72573655">https://www.ancestry.com/search/collections/60525/records/72573655</a>
             <br>
             <i>PBS Destination America:</i><br>
-            <a class='indent' href="https://www.pbs.org/destinationamerica/usim_wn.html">https://www.pbs.org/destinationamerica/usim_wn.html</a>
+            <a class='indent' href="https://www.pbs.org/destinationamerica/usim_wn.html">https://www.pbs.org/destinationamerica/usim_wn.html</a> (no longer available)<Br>
+            See instead:<br>
+            <a class="indent" href="https://web.archive.org/web/20260927063706/http://www.elsadorfman.com/">https://web.archive.org/web/20260927063706/http://www.elsadorfman.com/</a>
                     `,
         photos: ["images_bios/deguglielmo.png"],
         photoTitles: [""],

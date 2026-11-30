@@ -43,6 +43,24 @@ z_bios = [
             of the steering committee of the Winter Guard International as well as directing and influencing
             the Cambridge organization.<br>
             <Br>
+            Dolores was committed to the color guard. In an article celebrating its 50th anniversary, Kellie Finch of Winter Guard 
+            International wrote:
+            <blockquote>
+            "Originally, the ensemble consisted of members from Cambridge or its surrounding areas, but as the colorguard gained 
+            popularity, people from all across the country wanted to join in.
+
+            Director Ed Devlin said that '..[They] fly into Boston every weekend to march with the colorguard.'
+
+            Despite the changes [over the decades], several elements of Blessed Sacrament have stayed consistent over time —
+             not just since Devlin 
+            joined, but from the very beginning.
+
+            The first is the promise to have a [color guard] group no matter its size. This stemmed from Dolores Zappala.
+
+            'I will make sure this colorguard keeps going,' Dolores told her father, Anthony. Blessed Sacrament continues to 
+            stick to that promise, Devlin said."
+            </blockquote>
+
 
             Zappala was also active in the Blessed Sacrament PTA, volunteered for the American Legion Post 27, and 
             was an officer for the Cambridge Baseball League.
@@ -53,17 +71,19 @@ z_bios = [
         Blessed Sacrament Color Guards:<br> <a class='indent' href="https://blessedsaccg.com/history/" >https://blessedsaccg.com/history/</a> 
         (this includes a photograph of the Zappala family)<br>
         World Guard International:
-        <br> <a class='indent' href="https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/" >https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/</a>
+        <br> <a class='indent' href="https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/">https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/</a>(no longer available)
+        <Br>See instead:
+        <Br><a class="indent" href="https://www.wgi.org/about/hof/">https://www.wgi.org/about/hof/</a>)
         <br><i>Cambridge Chronicle</i>, 17 November 1955, 16 December 1965, April 11, 1968.<br>
         <i>The Boston Globe</i>, July 18, 2010.
 `,
         photos: ["images_bios/zappala_dolores.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.04.2026",
+        dateUpdated: "11.30.2026",
         photoPos: [],
         photoHeights: [],
-        recentEditNotes:"added birthdate, death date and location, and other of her activities",
+        recentEditNotes:"added quote from Zappala",
         funFact: "",
         funFactImage: "",
         first: "",

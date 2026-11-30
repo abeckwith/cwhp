@@ -61,9 +61,7 @@ For example:
 
 `<i>`The Crisis`</i>`, August 1915:`<br>`
 
-`<a class='indent' href="https://www.thecrisis…">`   
-     https://www.thecrisis…
-`</a>`
+`<a class='indent' href="https://www.thecrisis…">`https://www.thecrisis…`</a>`
 `<Br>`
 
 `photos:` NOTE: in order for a photo to be accessible, store it in the `images_bios/` folder

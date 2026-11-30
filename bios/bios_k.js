@@ -54,8 +54,10 @@ k_bios = [
                 Letters and Journals</i>, book online. <br>
             Harvard University Library Open Collections Program: <i>Women Working, 1870-1930</i>
             <br> <a class='indent' 
-                href="http://ocp.hul.harvard.edu/ww/people_mitchell.html">http://ocp.hul.harvard.edu/ww/people_mitchell.html</a>
+                href="http://ocp.hul.harvard.edu/ww/people_mitchell.html">http://ocp.hul.harvard.edu/ww/people_mitchell.html</a>(no longer available)
            <br>
+           See instead: <br>
+           <a class="indent" href="https://curiosity.lib.harvard.edu/women-working-1800-1930/catalog/45-990015133890203941">https://curiosity.lib.harvard.edu/women-working-1800-1930/catalog/45-990015133890203941</a><br>
             Gray, Christoper. &quot;Streetscapes/McKin, Mead &amp; White: A Skeptic's View
             of a Renowned Architectural Firm,&quot; <i>New York Times</i>, 2 June 2006,
             online archives.<br>

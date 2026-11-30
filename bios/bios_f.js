@@ -368,7 +368,7 @@ In
     I.
     <br>Robert N Hudspeth, <i>The Letters of Margaret Fuller </i>Vol 1-V (1988).<br>
     Margaret Fuller Neighborhood House website:<br> 
-    <a class='indent' href="http://www.margaretfullerhouse.org/index.html">http://www.margaretfullerhouse.org/index.html</a>
+    <a class='indent' href="http://www.margaretfullerhouse.org">http://www.margaretfullerhouse.org/a>
     <br>
      Image from wikipedia.com:<br>
       <a class='indent' href="https://en.wikipedia.org/wiki/Margaret_Fuller" >https://en.wikipedia.org/wiki/Margaret_Fuller</a>
