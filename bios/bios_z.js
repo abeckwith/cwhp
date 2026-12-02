@@ -71,7 +71,7 @@ z_bios = [
         Blessed Sacrament Color Guards:<br> <a class='indent' href="https://blessedsaccg.com/history/" >https://blessedsaccg.com/history/</a> 
         (this includes a photograph of the Zappala family)<br>
         World Guard International:
-        <br> <a class='indent' href="https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/">https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/</a>(no longer available)
+        <br> <a class='indent' href="https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/">https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/</a> (no longer available)
         <Br>See instead:
         <Br><a class="indent" href="https://www.wgi.org/about/hof/">https://www.wgi.org/about/hof/</a>)
         <br><i>Cambridge Chronicle</i>, 17 November 1955, 16 December 1965, April 11, 1968.<br>

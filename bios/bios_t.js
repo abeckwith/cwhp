@@ -593,4 +593,83 @@ t_bios = [
         authors: "Anthony Beckwith",
         categories: ["Police officer"],
     },
+     {
+        carouselMember: true,
+        addressFound: true,
+        poc: false,
+        workInProgress: false, //true when don't want online yet
+        organization: false,
+        lastName: "Thomas",
+        firstName: "Elizabeth",
+        middleName: "",
+        familyName: "Marshall",
+
+        title: `Author, anthropologist`,
+        birthDate: "09.13.1931",
+        birthLocation: "Cambridge, Massachusetts",
+        deathDate: "11.22.206",
+        deathLocation: "Peterborough, New Hampshire",
+        narrative: `
+                Elizabeth Thomas attended Smith College and Radcliffe College.
+        In the early 1950s, she took three expeditions to Africa and lived with the !Kung Bushmen in Botswana. Her experiences 
+        informed her first book, </i>Harmless People</i>, published in 1959.<br><br>
+
+        She published her second book in 1965: <i>Warrior Herdsmen</i>, for which she made three expeditions to live among 
+        the Dodoth of Uganda. She recevied a Brandeis Creative Arts Award for the book in 1968. But the work that she 
+        is best known for is her 1993 bestseller, <i>The Hidden Life of Dogs</i>, where she wrote about cats, dogs, 
+        and deer, after carefully studying their behavior. She eventually wrote more than a dozen books, including a memoir.
+        <br><Br>
+        As part of her research for the <i>Dogs</i> book, Thomas let her dog loose in Cambridge and followed it around the city.
+        <blockquote>
+        “How might dogs conduct themselves if left undisturbed in normal circumstances? No one, apparently, had ever 
+        asked,” she wrote.
+        </blockquote>
+        Thomas eventually moved from Cambridge to Peterborough, New Hampshire (where she had visited often as a child) and 
+        she served on the town's Select Board for 15 years.  In the 1990s, Thomas had a regular column "PETS," in the 
+        Northampton <i>Daily Hampshire Gazette</i>, where she responded to readers' questions about their pets (for example, 
+        one answer was titled "Rerouting Robins: How to stop birds from crashing into your windows."<Br><br>
+        Thomas' mother was the anthropologist <a href="https://cwhp.cambridgema.gov/bios.html?last=Marshall&middle=Jean&first=Lorna">Lorna Jean Marshall</a>.
+
+        `,
+        otherNotes: "",
+        references: ` 
+
+   
+
+    Thomas' website:<br>
+    <a class="indent" href="https://elizabethmarshallthomas.net/">https://elizabethmarshallthomas.net/</a>
+    <Br><Br>
+    Remembrance: <br>
+    <a class="indent" href="https://ledgertranscript.com/2026/11/30/animal-behaviorist-liz-thomas-dies/">https://ledgertranscript.com/2026/11/30/animal-behaviorist-liz-thomas-dies/</a>
+    <br><br>
+    Wikipedia entry:<br>
+    <a class="indent" href="https://en.wikipedia.org/wiki/Elizabeth_Marshall_Thomas">https://en.wikipedia.org/wiki/Elizabeth_Marshall_Thomas</a>
+    <br><br>
+    <i>Boston Globe</i> obituary:<br>
+    <a class="indent" href="https://www.bostonglobe.com/2026/11/23/metro/elizabeth-marshall-thomas-author-hidden-life-of-dogs-obituary/">https://www.bostonglobe.com/2026/11/23/metro/elizabeth-marshall-thomas-author-hidden-life-of-dogs-obituary/</a>
+    <br><br>
+    2019 <i>Harvard Magazine</i> article:<br>
+    <a class="indent" href="https://www.harvardmagazine.com/2019/08/elizabeth-marshall-thomas">https://www.harvardmagazine.com/2019/08/elizabeth-marshall-thomas</a>
+    <Br><br>
+    Abebooks:<Br>
+    <a class="indent" href="https://www.abebooks.com/9781780601106/Warrior-Herdsmen-Thomas-Elizabeth-Marshall-1780601107/plp">https://www.abebooks.com/9781780601106/Warrior-Herdsmen-Thomas-Elizabeth-Marshall-1780601107/plp</a>
+   <Br><br> <i>Cambridge City Directory</i>, 1944.<br>     
+      <i>Daily Hampshire Gazette</i>,
+  May 20, 1995, May 11, 1996, Sep 14, 1996  
+        `,
+        photos: ["images_bios/elizabeth_marshall_thomas.jpg"],
+        photoTitles: ["Source: AbeBooks.com"],
+        dateCreated: "12.02.2026",
+        dateUpdated: "",
+
+        photoHeights: [],
+        recentEditNotes: "",
+        funFact: "",
+        funFactImage: "",
+        first: "",
+        firstYear: "",
+        editors: "",
+        authors: "Anthony Beckwith",
+        categories: ["Author","Anthropologist"],
+    },
 ];

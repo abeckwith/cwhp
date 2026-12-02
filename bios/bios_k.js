@@ -235,6 +235,9 @@ k_bios = [
          "I brought my truck to her shop while I was living and working in the Boston area. All women in the shop. 
          She was proud that I was a pipefitter and welder. She asked why is it that so many of us ended up so butch,
           I replied 'it's just a job that I enjoy, not a life style for me' (with a wink)."
+          </blockquote>
+          The Harvard Library has a nice collection of images of Boomer, some with her at work in her garage, here:<Br>
+          <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
         `,
         otherNotes: "",
         references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
@@ -248,6 +251,9 @@ k_bios = [
             <a class='indent' href="https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html">https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html</a><br>
             MHRS Class of 1978 Facebook post:<br>
             <a class='indent' href="https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/">https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/</a>
+            <Br>Harvard Library images:<br>
+
+          <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
             `,
 
         photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png"],
