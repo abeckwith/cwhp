@@ -220,13 +220,13 @@ function loadInfoPage(checkLinks) {
             //for sorting by birthyear:
             nameForSort = thename.firstName + " " + thename.lastName;
             dateForSort = thename.birthDate.slice(-4);
-
+            theTitle = thename.title;
             //for sorting by deathyear:
             deathDateForSort = thename.deathDate.slice(-4);
 
             //if year has 4 digits, valid year:
             if (dateForSort.length == 4)
-                birthSort.push({ theLink, dateForSort });
+                birthSort.push({ theLink, dateForSort, theTitle});
             if (deathDateForSort.length == 4)
                 deathSort.push({ theLink, deathDateForSort });
             bio_count++;
@@ -504,7 +504,7 @@ function loadInfoPage(checkLinks) {
         return 0;
     });
     //BUILD TABLE SORTED BY BIRTH YEAR
-    birthDisplay = "<table><Tr><th>YEAR</th><th>Name</th></tr>";
+    birthDisplay = "In order of year of birth:<br><table><Tr><th>YEAR</th><th>Name</th><th>Description</th></tr>";
 
     birthList.forEach((bio) => {
         birthDisplay +=
@@ -512,6 +512,8 @@ function loadInfoPage(checkLinks) {
             bio.dateForSort +
             "&nbsp;&nbsp;</td><td>" +
             bio.theLink +
+            "</td><td>"+
+            bio.theTitle
             "</td></tr>";
     });
 
