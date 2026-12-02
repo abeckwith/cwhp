@@ -1599,7 +1599,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
       Images from Eli Plenk
         `,
-        photos: ["images_bios/janet_2001.jpg", "images_bios/janet_flower.jpg"],
+        photos: ["images_bios/janet_2.jpg", "images_bios/janet_flower.jpg"],
         photoTitles: [],
         dateCreated: "01.25.2026",
         dateUpdated: "",
