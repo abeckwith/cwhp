@@ -607,7 +607,7 @@ t_bios = [
         title: `Author, anthropologist`,
         birthDate: "09.13.1931",
         birthLocation: "Cambridge, Massachusetts",
-        deathDate: "11.22.206",
+        deathDate: "11.22.2026",
         deathLocation: "Peterborough, New Hampshire",
         narrative: `
                 Elizabeth Thomas attended Smith College and Radcliffe College.
@@ -615,7 +615,7 @@ t_bios = [
         informed her first book, </i>Harmless People</i>, published in 1959.<br><br>
 
         She published her second book in 1965: <i>Warrior Herdsmen</i>, for which she made three expeditions to live among 
-        the Dodoth of Uganda. She recevied a Brandeis Creative Arts Award for the book in 1968. But the work that she 
+        the Dodoth of Uganda. She received a Brandeis Creative Arts Award for the book in 1968. But the work that she 
         is best known for is her 1993 bestseller, <i>The Hidden Life of Dogs</i>, where she wrote about cats, dogs, 
         and deer, after carefully studying their behavior. She eventually wrote more than a dozen books, including a memoir.
         <br><Br>
