@@ -251,18 +251,18 @@ k_bios = [
             <a class='indent' href="https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html">https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html</a><br>
             MHRS Class of 1978 Facebook post:<br>
             <a class='indent' href="https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/">https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/</a>
-            <Br>Harvard Library images:<br>
+            <Br>Schlesinger Library, Harvard Radcliffe Institute images:<br>
 
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
             `,
 
-        photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png"],
-        photoTitles: [],
+        photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png", "images_bios/boomer3.png"],
+        photoTitles: ['Source: Schlesinger Library, Harvard Radcliffe Institute', 'Source: Schlesinger Library, Harvard Radcliffe Institute','Source: Schlesinger Library, Harvard Radcliffe Institute'],
         dateCreated: "02.28.2026",
-        dateUpdated: "",
+        dateUpdated: "12.09.2026",
 
         photoHeights: [],
-        recentEditNotes: "",
+        recentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
         funFactImage: "images_bios/boomer.jpg",
         funFact: `
         Kennedy worked as a waitress, chamber maid, store detective, farm worker, social worker, and watchband maker 
@@ -270,7 +270,7 @@ k_bios = [
     `,
         first: "",
         firstYear: "",
-        editors: "",
+        editors: "Anthony Beckwith",
         authors: "Anthony Beckwith",
         categories: ["Businesswoman", "Auto mechanic"],
     },
