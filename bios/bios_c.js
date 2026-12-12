@@ -1508,10 +1508,10 @@ c_bios = [
         categories: ["Actress"],
     },
     {
-        carouselMember: false,
+        carouselMember: true,
         addressFound: false,
         poc: false,
-        workInProgress: true,
+        workInProgress: false,
         organization: false,
         lastName: "Crossley",
         firstName: "Callie",
@@ -1524,16 +1524,22 @@ c_bios = [
         deathDate: "",
         deathLocation: "",
         narrative: `
-           Cambridge resident Callie Crossley started her career as a journalist for radio station WREC in Memphis, Tennesee, in 1974. 
-           She later worked on the documentary "Eyes on the Prize" and as a producer for ABC's "20/20." She has been a longtime contributor and show host for local public TV and radio (WBGH) and is known nationally as a contributor
-           on PBS and CNN. For years, she brought her strong and informed voice to the WBGH programs <i>On the Media</i> (as a panelist)
-            and <i>Basic Black</i> (as a frequent host) and she currently (as of 2026) hosts <i>The Callie Crossley Show</i> on WGBH.
-            <br><Br>
-           <i>This profile is a work in progress, but you can find more about Crossley from her wikipedia page:<br>
-            <a href="https://en.wikipedia.org/wiki/Callie_Crossley">https://en.wikipedia.org/wiki/Callie_Crossley</a></i>
-            <br> <br> 
-              If you are intested in helping to tell the stories of Cambridge women like Crossley, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
-            a volunteer</a> 
+           Callie Crossley graduated in 1973 from Wellesley Colllege with an English degree. She then began
+           her career as a journalist, working for radio station WREC in Memphis, Tennesee, in 1974. 
+          In the mid-1980's, she was of the team working on the documentary "Eyes on the Prize" and later as a producer for ABC's "20/20." 
+          She has lived in Cambridge for over three decades and has been a longtime contributor and show host for local public
+           TV and radio (WBGH) and is
+           known nationally as a contributor
+           on PBS and CNN.
+           <br><Br> 
+           Crossley was a board member
+
+of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received the Wellesley College Alumnae Achievement Award. In 2017, she was
+             appointed to the Board of Trustees at Wellesley College. 
+             Among her many awards are the 2016 National Association of Black Journalists Conference for her radio documentary “Race Matters: Echoing History."
+             Crossley was a regular presence on the WBGH-Boston programs <i>On the Media</i> (as a panelist)
+            and <i>Basic Black</i> (as a frequent host) and she currently hosts <i>The Callie Crossley Show</i> on WGBH (as of 2026).
+        
             `,
         otherNotes: "",
         references: `
@@ -1545,7 +1551,18 @@ c_bios = [
 </a> <br><Br>
   Wikipedia:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Callie_Crossley">https://en.wikipedia.org/wiki/Callie_Crossley</a>
-       
+       <Br>
+        Wine Writer's Symposium:<Br>
+          <a class="indent" href="https://winewriterssymposium.org/past-speakers/callie-crossley/">https://winewriterssymposium.org/past-speakers/callie-crossley/</a>
+          <br>
+
+        Media Nation:<br>
+        <a class="indent" href="https://dankennedy.net/2016/08/19/wgbhs-callie-crossley-wins-commentary-award-from-nabj/">https://dankennedy.net/2016/08/19/wgbhs-callie-crossley-wins-commentary-award-from-nabj/</a>
+        <br>
+
+       <I>The Cambridge Chronicle</i>, 17 September 2003, 25 August 2016, 21 September 2017
+
+     
             `,
         photos: ["images_bios/Callie_Crossley.jpg"],
         photoTitles: ["Source: wikipedia"],

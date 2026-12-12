@@ -1760,10 +1760,10 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         categories: ["Photographer", "Businesswoman"],
     },
     {
-        carouselMember: false,
+        carouselMember: true,
         addressFound: false,
         poc: false,
-        workInProgress: true,
+        workInProgress: false,
         organization: false,
         lastName: "Andujar",
         firstName: "Sonia",
