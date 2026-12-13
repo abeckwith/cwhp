@@ -51,7 +51,7 @@ u_bios = [
         funFact: "",
         funFactImage: "",
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors: "",
         authors: "Anthony Beckwith",
         categories: ["Teacher", "Nurse", "Activist"],

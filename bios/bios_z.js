@@ -87,7 +87,7 @@ z_bios = [
         funFact: "",
         funFactImage: "",
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors:"Anthony Beckwith",
         authors: "Sarah Boyle",
         categories: ["Community Leader"],

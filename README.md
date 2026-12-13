@@ -125,7 +125,7 @@ OR:
 
 EXAMPLE: "First woman principal in Massachusetts"
 
-`firstYear:`
+`firstFactYear:`
 - the year that the "first" happened
 
 `editors:`

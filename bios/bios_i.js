@@ -85,7 +85,7 @@ i_bios = [
         funFact: "",
         funFactImage: "",
         firstFact: "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",
-        firstYear: "1839",
+        firstFactYear: "1839",
         editors: "Anthony Beckwith",
         authors: "CWHP volunteers",
         categories: ["Teacher/Educator"],

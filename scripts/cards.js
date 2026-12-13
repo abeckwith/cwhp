@@ -50,7 +50,7 @@ function getFirstsCards() {
                     name: n,
                     link: l,
                     description: bio.firstFact,
-                    year: bio.firstYear,
+                    year: bio.firstFactYear,
                 };
                 firstsCards.push(j);
             }

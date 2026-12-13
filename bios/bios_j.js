@@ -80,7 +80,7 @@ j_bios = [
             "attic</b> in North Carolina, reading, writing, and sewing, before fleeing in 1842 to New York City and freedom",
 
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors: "Anthony Beckwith",
         authors: "CWHP volunteers",
         categories: [
@@ -179,7 +179,7 @@ j_bios = [
         mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
-        firstYear: "1879",
+        firstFactYear: "1879",
         firstFact: "First woman elected to the Cambridge School Committee, along with Phebe Kendall",
         editors: "",
         authors: "CWHP volunteers",
@@ -276,7 +276,7 @@ j_bios = [
             'it is surely coming. Justice demands it. The spirit of the century claims the help of women in the government."</i>',
 
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors: "Anthony Beckwith",
         authors: "CWHP volunteers",
         categories: [
@@ -353,7 +353,7 @@ j_bios = [
         funFact: "",
         funFactImage: "",
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors: "",
         authors: "CWHP volunteers",
         categories: ["Businesswoman"],
@@ -411,7 +411,7 @@ j_bios = [
         funFact: "",
         funFactImage: "",
         firstFact: "",
-        firstYear: "",
+        firstFactYear: "",
         editors: "",
         authors: "Anthony Beckwith",
         categories: ["Writer"],
