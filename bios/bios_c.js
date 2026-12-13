@@ -56,7 +56,7 @@ c_bios = [
         photos: ["images_bios/neighborhood house on moore.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -143,7 +143,7 @@ c_bios = [
         photos: ["", "images_bios/cpea.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.28.2025",
+        dateEdited: "12.28.2025",
 
         photoHeights: [215],
         recentEditNotes: "",
@@ -227,7 +227,7 @@ c_bios = [
         photos: ["images_bios/CSALA_195x250.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -323,7 +323,7 @@ c_bios = [
         photos: ["images_bios/annie cannon.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.19.2026",
+        dateEdited: "02.19.2026",
 
         photoHeights: [],
         recentEditNotes: "added newspaper article quote about Cannon",
@@ -427,7 +427,7 @@ c_bios = [
         photos: ["images_bios/Cornelia_Cannon_in_~April_1948.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.11.2026",
+        dateEdited: "01.11.2026",
 
         photoHeights: [],
         recentEditNotes: "added excerpt of 1938 Cannon letter to the editor",
@@ -499,7 +499,7 @@ c_bios = [
         photos: ["images_bios/cantabrigia.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -560,7 +560,7 @@ c_bios = [
         photos: ["images_bios/The_Second_Wave_First_Issue_Cover.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -638,7 +638,7 @@ c_bios = [
         photos: ["images_bios/jeanne chall.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "11.17.2026",
+        dateEdited: "11.17.2026",
 
         photoHeights: [],
         recentEditNotes: "Added birth and death locations",
@@ -714,7 +714,7 @@ c_bios = [
         photos: ["images_bios/joycechen.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.30.2026",
+        dateEdited: "01.30.2026",
 
         photoHeights: [],
         recentEditNotes: "added 1994 Boston Globe quote",
@@ -833,7 +833,7 @@ c_bios = [
         photos: ["images_bios/Julia_Child_restore.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.14.2025",
+        dateEdited: "12.14.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -896,7 +896,7 @@ c_bios = [
         photos: ["images_bios/ccrc.png"],
         photoTitles: [],
         dateCreated: "prior to 2019",
-        dateUpdated: "12.20.2025",
+        dateEdited: "12.20.2025",
         photoPos: ["2"],
 
         photoHeights: [],
@@ -971,7 +971,7 @@ c_bios = [
         ],
         photoTitles: ["", "Cheryl Schwarz and Merry Moscato"],
         dateCreated: "00.00.2008",
-        dateUpdated: "12.20.2025",
+        dateEdited: "12.20.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1033,7 +1033,7 @@ c_bios = [
         photos: ["images_bios/clayground.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1120,7 +1120,7 @@ c_bios = [
         photos: ["images_bios/cohen.png"],
         photoTitles: ["992 Memorial Drive"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -1207,7 +1207,7 @@ c_bios = [
         photos: ["images_bios/Ada-Comstock-1905.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1302,7 +1302,7 @@ c_bios = [
         photos: ["images_bios/lucy cooke.webp"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.27.2025",
+        dateEdited: "12.27.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1384,7 +1384,7 @@ c_bios = [
         photos: ["images_bios/Cummins2.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.20.2026",
+        dateEdited: "02.20.2026",
         photoPos: [3],
 
         photoHeights: [],
@@ -1489,7 +1489,7 @@ c_bios = [
         ],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.30.2025",
+        dateEdited: "12.30.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1569,7 +1569,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         photos: ["images_bios/Callie_Crossley.jpg"],
         photoTitles: ["Source: wikipedia"],
         dateCreated: "10.12.2026",
-        dateUpdated: "12.12.2026",
+        dateEdited: "12.12.2026",
 
         photoHeights: [],
         recentEditNotes: "Added more biographical information.",
@@ -1623,7 +1623,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         photos: ["images_bios/chase_faith.jpeg"],
         photoTitles: ["Source: tributearchive.com"],
         dateCreated: "10.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",

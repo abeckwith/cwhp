@@ -66,7 +66,7 @@ k_bios = [
         photos: ["images_bios/phebe_mitchell.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.06.2025",
+        dateEdited: "04.06.2025",
         photoHeights: [],
         recentEditNotes: "",
         funFact: "",
@@ -145,7 +145,7 @@ k_bios = [
         photos: ["images_bios/Vera_K.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -259,7 +259,7 @@ k_bios = [
         photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png", "images_bios/boomer3.png"],
         photoTitles: ['Source: Schlesinger Library, Harvard Radcliffe Institute', 'Source: Schlesinger Library, Harvard Radcliffe Institute','Source: Schlesinger Library, Harvard Radcliffe Institute'],
         dateCreated: "02.28.2026",
-        dateUpdated: "12.09.2026",
+        dateEdited: "12.09.2026",
 
         photoHeights: [],
         recentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
@@ -322,7 +322,7 @@ k_bios = [
         photos: ["images_bios/Klein2.png", "images_bios/Klein.png"],
         photoTitles: ["Source: Bell-O'Dea 2026 obituary", "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003"],
         dateCreated: "11.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",

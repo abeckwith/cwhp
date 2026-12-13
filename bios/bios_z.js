@@ -80,7 +80,7 @@ z_bios = [
         photos: ["images_bios/zappala_dolores.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "11.30.2026",
+        dateEdited: "11.30.2026",
         photoPos: [],
         photoHeights: [],
         recentEditNotes:"added quote from Zappala",

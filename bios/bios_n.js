@@ -64,7 +64,7 @@ n_bios = [
         photos: ["images_bios/new_words.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
         photoPos: ["2"],
         photoHeights: ["150"],
         recentEditNotes:"",
@@ -194,7 +194,7 @@ n_bios = [
             "Chris (L) and Dar (R), North Cambridge, c.1992", "Chris (L) and Dar (R), at a 2017 demonstration in California"
         ],
         dateCreated: "05.08.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes:"",
@@ -248,7 +248,7 @@ n_bios = [
         photos: ["images_bios/norfleet_barbara.png"],
         photoTitles: ["Source: Cambridge Community Foundation"],
         dateCreated: "10.16.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -300,7 +300,7 @@ n_bios = [
         photos: ["images_bios/norton_grace.png"],
         photoTitles: ["Source: Abebooks.com"],
         dateCreated: "10.16.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -350,7 +350,7 @@ n_bios = [
         photos: ["images_bios/Norris.jpg"],
         photoTitles: ["Source: FiftyPlusAdvocate.com"],
         dateCreated: "10.16.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",

@@ -48,7 +48,7 @@ v_bios = [
         photos: ["images_bios/JuliaV.jpg"],
         photoTitles: ["Photo Courtesy of Sylvia Saavedra-Keber"],
         dateCreated: "prior to 2009",
-        dateUpdated:"04.06.2025",
+        dateEdited:"04.06.2025",
         
         photoHeights: [],
         recentEditNotes:"",
@@ -138,7 +138,7 @@ v_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated:"12.31.2025",
+        dateEdited:"12.31.2025",
         
         photoHeights: [],
         recentEditNotes:"",

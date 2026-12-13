@@ -66,7 +66,7 @@ l_bios = [
         photos: ["images_bios/Florence%20Ladd%20small.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -127,7 +127,7 @@ l_bios = [
         photos: ["images_bios/LindaLarson.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -183,7 +183,7 @@ l_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "00.00.2003",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -239,7 +239,7 @@ l_bios = [
         photos: ["images_bios/Henrietta_Swan_Leavitt.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -294,7 +294,7 @@ l_bios = [
         photos: ["images_bios/lesbian_avengers.png"],
         photoTitles: [],
         dateCreated: "00.00.2018",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["3"],
 
         photoHeights: [],
@@ -397,7 +397,7 @@ l_bios = [
         photos: ["images_bios/EdithLesley_small.jpeg"],
         photoTitles: [],
         dateCreated: "00.00.2018",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -495,7 +495,7 @@ l_bios = [
         photos: ["images_bios/lewis.png"],
         photoTitles: ["1973 Cambridge Chronicle"],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.01.2026",
+        dateEdited: "02.01.2026",
 
         photoHeights: ["500"],
         recentEditNotes: "added image from 1973 Chronicle",
@@ -589,7 +589,7 @@ l_bios = [
         photos: ["images_bios/Alice_Longfellow.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.28.2025",
+        dateEdited: "12.28.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -656,7 +656,7 @@ l_bios = [
         photos: ["images_bios/maria_lowell.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -723,7 +723,7 @@ l_bios = [
         photos: ["images_bios/Lois_Lowry.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -869,7 +869,7 @@ l_bios = [
         ],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.27.2025",
+        dateEdited: "12.27.2025",
 
         photoHeights: ["", "400"],
         recentEditNotes: "",
@@ -952,7 +952,7 @@ l_bios = [
         photos: ["images_bios/leno_mary.jpeg"],
         photoTitles: [],
         dateCreated: "12.03.2025",
-        dateUpdated: "01.01.2026",
+        dateEdited: "01.01.2026",
 
         photoHeights: [],
         recentEditNotes: "added 1997 quote from Leno about the LEAP project",

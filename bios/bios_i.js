@@ -76,7 +76,7 @@ i_bios = [
         photos: ["images_bios/ireson.png"],
         photoTitles: ["1892 Boston Evening Transcript"],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
         photoPos: [],
         photoPos: ["2"],
 

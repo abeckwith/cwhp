@@ -118,7 +118,7 @@ m_bios = [
         photos: ["images_bios/MajorsMJ_small.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2014",
-        dateUpdated: "12.27.2025",
+        dateEdited: "12.27.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -182,7 +182,7 @@ m_bios = [
         photos: ["images_bios/map_feminist.png"],
         photoTitles: [""],
         dateCreated: "00.00.2020",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: ["150"],
@@ -263,7 +263,7 @@ m_bios = [
         photos: ["images_bios/Markham_HWD.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2014",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -346,7 +346,7 @@ m_bios = [
         ],
         photoTitles: ["", "Lorna Marshall's book about the !Kung people"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.28.2025",
+        dateEdited: "12.28.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -419,7 +419,7 @@ m_bios = [
         photos: ["images_bios/mffcu.png"],
         photoTitles: ["1975 <i>Cambridge Chronicle</i>"],
         dateCreated: "00.00.2014",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: [""],
@@ -520,7 +520,7 @@ m_bios = [
         photos: ["images_bios/Genevieve%20McGlinchey%20Mathison%20small.jpeg", "images_bios/mathison2.png"],
         photoTitles: ["", "<Br>M.I.T. Radiation Lab, Cambridge, MA, 1945 <br>Source: <a href='https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/'>link</a>"],
         dateCreated: "prior to 2009",
-        dateUpdated: "11.25.2026",
+        dateEdited: "11.25.2026",
 
         photoHeights: [],
         recentEditNotes: "Added link to daughter's biography of her and added photo",
@@ -614,7 +614,7 @@ m_bios = [
         photos: ["images_bios/gail_mazur.jpg"],
         photoTitles: [],
         dateCreated: "04.04.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -694,7 +694,7 @@ m_bios = [
         photos: ["images_bios/Estelle_Merrill.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -774,7 +774,7 @@ m_bios = [
         photos: ["images_bios/AgnesMongan.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -852,7 +852,7 @@ m_bios = [
         photos: ["images_bios/moore.png"],
         photoTitles: ["Dorothea Moore is buried in Mount Auburn Cemetery"],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -945,7 +945,7 @@ by Cate McQuaid,, April 12, 2017.
         photos: ["images_bios/MaudCabot.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1056,7 +1056,7 @@ by Cate McQuaid,, April 12, 2017.
         photos: ["images_bios/kay_morrison.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1129,7 +1129,7 @@ by Cate McQuaid,, April 12, 2017.
             "Morrison co-authored this text (her married name at the time was Singer)",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "07.09.2026",
+        dateEdited: "07.09.2026",
 
         photoHeights: [],
         recentEditNotes: "updated references and added images",
@@ -1264,7 +1264,7 @@ by Cate McQuaid,, April 12, 2017.
         dateCreated: "04.17.2025",
         photoPos: ["2"],
 
-        dateUpdated: "04.30.2025",
+        dateEdited: "04.30.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1326,7 +1326,7 @@ by Cate McQuaid,, April 12, 2017.
         photos: ["images_bios/mckay.png", ""],
         photoTitles: ["The house McKay grew up in, at 7 Shepard Street"],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["230"],
         recentEditNotes: "",
@@ -1423,7 +1423,7 @@ by Cate McQuaid,, April 12, 2017.
             "Robin McCree at Tuftsm 1979",
         ],
         dateCreated: "01.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -1485,7 +1485,7 @@ by Cate McQuaid,, April 12, 2017.
             "Mason's second memoir<br>Source: Walmart Images",
         ],
         dateCreated: "10.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1536,7 +1536,7 @@ by Cate McQuaid,, April 12, 2017.
         photos: ["images_bios/Gertrude-Wright-Morgan.jpeg"],
         photoTitles: ["Source: Mt. Auburn Cemetery website"],
         dateCreated: "10.14.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -1611,7 +1611,7 @@ by Cate McQuaid,, April 12, 2017.
             'Source: Cambridge Chronicle, 24 Oct 2013<br>The Food Heroes Committee honored seven people for their work towards "fair, healthy, and sustainable food in the city"',
         ],
         dateCreated: "10.30.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["350"],
         recentEditNotes: "",
@@ -1671,7 +1671,7 @@ by Cate McQuaid,, April 12, 2017.
         photoTitles: [
             'Source: Legacy.com'],
         dateCreated: "11.07.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -1753,7 +1753,7 @@ by Cate McQuaid,, April 12, 2017.
         photoTitles: [
             'Source: The Cambridge Chronicle, June 18, 1983 ', 'Source: The Boston Globe, May 1, 2020 '],
         dateCreated: "11.22.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",

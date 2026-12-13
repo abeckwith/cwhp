@@ -125,7 +125,7 @@ for ltr in alpha:
             'references: `' + references[i] + '`,\n'+\
             'photos: ["' + images_lists[i] + '"],\n'+\
             'photoTitles:[],\n'+\
-            'dateCreated:"",dateUpdated:
+            'dateCreated:"",dateEdited:
  "",
 photoPos:[,],\n'+\
             'photoHeights: [],\n'+\

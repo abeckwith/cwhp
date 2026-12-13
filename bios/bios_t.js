@@ -76,7 +76,7 @@ t_bios = [
         photos: ["images_bios/Helen_Taussig.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.10.2026",
+        dateEdited: "01.10.2026",
 
         photoHeights: [],
         recentEditNotes: "added quote from Dr. Olivieri about Taussig",
@@ -155,7 +155,7 @@ t_bios = [
         photos: ["images_bios/katharine_taylor.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.07.2025",
+        dateEdited: "04.07.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -234,7 +234,7 @@ t_bios = [
         photos: ["images_bios/thomas.png"],
         photoTitles: [""],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -329,7 +329,7 @@ t_bios = [
         photos: ["images_bios/thompson_mary.png"],
         photoTitles: [],
         dateCreated: "prior to 2016",
-        dateUpdated: "02.04.2026",
+        dateEdited: "02.04.2026",
 
         photoHeights: [],
         recentEditNotes: "added birthdate and birthplace",
@@ -402,7 +402,7 @@ t_bios = [
         photos: ["images_bios/Ruth_Turner.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -454,7 +454,7 @@ t_bios = [
         photos: ["images_bios/tynes.png", "images_bios/tynes2.png"],
         photoTitles: ["Source: memorial service program", "Celebrating <a href='bios.html?last=Green&middle=&first=Suzanne'>Suzanne Revaleon</a>'s retirement from the Cambridge Historical Commission<br>Source: Mar 23, 2006 <i>Cambridge Chronicle</a>"],
         dateCreated: "11.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -581,7 +581,7 @@ t_bios = [
         photos: ["images_bios/taylor_edith.jpg"],
         photoTitles: ["Taylor is on the right<br>Source: The Cambridge Room website"],
         dateCreated: "11.17.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -660,7 +660,7 @@ t_bios = [
         photos: ["images_bios/elizabeth_marshall_thomas.jpg"],
         photoTitles: ["Source: AbeBooks.com"],
         dateCreated: "12.02.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",

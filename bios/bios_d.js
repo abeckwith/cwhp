@@ -43,7 +43,7 @@ d_bios = [
         photos: ["images_bios/elizabeth_dana.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.07.2025",
+        dateEdited: "04.07.2025",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -97,7 +97,7 @@ d_bios = [
         photos: ["images_bios/dandelion.png"],
         photoTitles: ["November 28, 1985 Cambridge Chronicle ad"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["200"],
         recentEditNotes:"",
@@ -170,7 +170,7 @@ d_bios = [
         photos: ["images_bios/mabel daniels.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -236,7 +236,7 @@ d_bios = [
         photos: ["images_bios/darbeloff.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.10.2026",
+        dateEdited: "01.10.2026",
 
         photoHeights: [],
         recentEditNotes:"added birth location and date info and other results of new research",
@@ -324,7 +324,7 @@ d_bios = [
         photos: ["images_bios/louise_nelson.jpg"],
         photoTitles: [],
         dateCreated: "04.06.2025",
-        dateUpdated: "01.09.2026",
+        dateEdited: "01.09.2026",
 
         photoHeights: [],
         recentEditNotes:"added 1953 quote from Darling",
@@ -405,7 +405,7 @@ d_bios = [
         photos: ["images_bios/bilitis1.png", "images_bios/bilitis2.png"],
         photoTitles: ["1984 Cambridge Chronicle", "1993 Cambridge Chronicle"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
         photoPos: ["2"],
 
         photoHeights: ["150"],
@@ -517,7 +517,7 @@ d_bios = [
         photos: ["images_bios/Henrietta Davis Bio Photo_small.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2016",
-        dateUpdated: "02.06.2026",
+        dateEdited: "02.06.2026",
 
         photoHeights: [],
         recentEditNotes:"added quote from 2015 interview",
@@ -637,7 +637,7 @@ d_bios = [
             "Photo courtesy of Deborah Silverstein. Pictured: Marcia Deihl, at center, with bandmates of the New Harmony Sisterhood Band--Katie Tolles, Kendal Hale, Pat Oullette and Deborah Silverstein.",
         ],
         dateCreated: "00.00.2014",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -706,7 +706,7 @@ d_bios = [
         photos: ["images_bios/Mary_A._Denison.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -787,7 +787,7 @@ d_bios = [
         photos: ["images_bios/der_hovanessian.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2018",
-        dateUpdated: "12.20.2025",
+        dateEdited: "12.20.2025",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -866,7 +866,7 @@ d_bios = [
         photos: ["images_bios/Helene-Deutsch.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -966,7 +966,7 @@ d_bios = [
         photos: ["images_bios/Dorothea_Dix.jpg"],
         photoTitles: ["Half-plate daguerreotype of Dorothea Dix, c. 1849"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -1033,7 +1033,7 @@ d_bios = [
         photos: ["images_bios/driscoll_small.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2018",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -1092,7 +1092,7 @@ d_bios = [
         photos: ["images_bios/Cora_Du_Bois_(cropped).jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -1178,7 +1178,7 @@ d_bios = [
         photos: ["images_bios/Louise%20Dunlap.jpg"],
         photoTitles: ["Louise Dunlap. Photo by Skip Schiel"],
         dateCreated: "00.00.2018",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -1252,7 +1252,7 @@ d_bios = [
         photos: ["images_bios/dunster.jpeg"],
         photoTitles: ["Image depicting early American women printers"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["200"],
         recentEditNotes:"",
@@ -1353,7 +1353,7 @@ d_bios = [
         photos: ["images_bios/deguglielmo.png"],
         photoTitles: [""],
         dateCreated: "02.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes:"",
@@ -1429,7 +1429,7 @@ d_bios = [
         ],
         photoTitles: ["1937: The restaurant that Jennie ran with her husband", "The Cambridge Chronicle, Sept. 15, 1994", "Musty's, 1941"],
         dateCreated: "02.16.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes:"",
@@ -1484,7 +1484,7 @@ d_bios = [
         photos: ["images_bios/Elsa_Dorfman.jpg"],
         photoTitles: ["Elsa with her Polaroid<Br>Source: wikimedia commons"],
         dateCreated: "10.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -1545,7 +1545,7 @@ d_bios = [
         dateCreated: "10.24.2026",
         
         editors: "",
-        dateUpdated: "",
+        dateEdited: "",
         recentEditNotes:"",
 
         photoHeights: [],
@@ -1601,7 +1601,7 @@ d_bios = [
         photos: ["images_bios/delouchrey1.png", "images_bios/delouchrey2.png"],
         photoTitles: ["Source: CHLS Yearbook, 1968", "Source: DeLouchrey's facebook page"],
         dateCreated: "11.19.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",

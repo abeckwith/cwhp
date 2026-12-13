@@ -45,7 +45,7 @@ g_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.17.2025",
+        dateEdited: "12.17.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -118,7 +118,7 @@ g_bios = [
         photos: ["images_bios/gilman.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -223,7 +223,7 @@ g_bios = [
             "1971 Adversitement",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.04.2026",
+        dateEdited: "02.04.2026",
 
         photoHeights: ["350", "350", "460"],
         recentEditNotes: "added images",
@@ -319,7 +319,7 @@ g_bios = [
         photos: ["images_bios/louise_gluck.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -437,7 +437,7 @@ g_bios = [
         photos: ["images_bios/MiriamGoodman1.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2014",
-        dateUpdated: "01.11.2026",
+        dateEdited: "01.11.2026",
 
         photoHeights: [],
         recentEditNotes: "added 1993 Goodman poem",
@@ -522,7 +522,7 @@ g_bios = [
         photos: ["images_bios/Alice_Bache_Gould.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -648,7 +648,7 @@ g_bios = [
         photos: ["images_bios/graham2.png", "images_bios/Saundra_Graham.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "05.31.2026",
+        dateEdited: "05.31.2026",
 
         photoHeights: [],
         recentEditNotes: "added link to video",
@@ -752,7 +752,7 @@ g_bios = [
             "Michele Scott and Renae Gray <br>Photo Courtesy of Michele Scott",
         ],
         dateCreated: "00.00.2020",
-        dateUpdated: "04.08.2025",
+        dateEdited: "04.08.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -860,7 +860,7 @@ g_bios = [
         photos: ["images_bios/suzanne_greene.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2014",
-        dateUpdated: "04.08.2025",
+        dateEdited: "04.08.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -910,7 +910,7 @@ g_bios = [
         photos: ["images_bios/gypsy.png"],
         photoTitles: ["The Gypsy Wagon Collective"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: [],
@@ -967,7 +967,7 @@ g_bios = [
         photos: ["", ""],
         photoTitles: [],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1019,7 +1019,7 @@ g_bios = [
         photos: ["", ""],
         photoTitles: [],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1116,7 +1116,7 @@ g_bios = [
         photos: ["images_bios/gittens_yvonne.jpg"],
         photoTitles: [],
         dateCreated: "12.09.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1232,7 +1232,7 @@ g_bios = [
             "M.L Goodhue, Pilgrim Hall",
         ],
         dateCreated: "02.27.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1304,7 +1304,7 @@ g_bios = [
             "Source: <i>Cambridge Tab</i>, Dec. 1, 1982",
         ],
         dateCreated: "11.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["", "400"],
         recentEditNotes: "",

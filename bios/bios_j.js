@@ -70,7 +70,7 @@ j_bios = [
         photos: ["images_bios/harriet_jacobs.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -173,7 +173,7 @@ j_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -265,7 +265,7 @@ j_bios = [
         photos: ["images_bios/grace_johnson.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.08.2025",
+        dateEdited: "04.08.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -346,7 +346,7 @@ j_bios = [
         photos: ["images_bios/AlicePalache.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -404,7 +404,7 @@ j_bios = [
         photos: ["images_bios/gishjen.jpg"],
         photoTitles: ["Source: wikipedia"],
         dateCreated: "10.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",

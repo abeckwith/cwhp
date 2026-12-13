@@ -44,7 +44,7 @@ u_bios = [
         photos: ["images_bios/ulich_elsa.jpg"],
         photoTitles: ["Source: wikipedia"],
         dateCreated: "10.16.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",

@@ -68,7 +68,7 @@ s_bios = [
         photos: ["images_bios/Saavedra.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.11.2025",
+        dateEdited: "04.11.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -179,7 +179,7 @@ s_bios = [
         photos: ["images_bios/May_Sarton.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.07.2025",
+        dateEdited: "04.07.2025",
 
         photoHeights: ["250"],
         photoPos: ["2"],
@@ -256,7 +256,7 @@ s_bios = [
 
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.17.2026",
+        dateEdited: "01.17.2026",
 
         photoHeights: [],
         recentEditNotes: "added Schelinger quote about CHLS in the 1930s",
@@ -312,7 +312,7 @@ s_bios = [
         photos: ["", ""],
         photoTitles: [],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -398,7 +398,7 @@ s_bios = [
         photos: ["images_bios/MaryRoseShea.jpg"],
         photoTitles: ["Photo Courtesy of the Shea Family"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.27.2025",
+        dateEdited: "12.27.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -522,7 +522,7 @@ s_bios = [
         photos: ["images_bios/Simmons Blue Suit_small.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2018",
-        dateUpdated: "02.01.2026",
+        dateEdited: "02.01.2026",
         photoPos: ["6"],
 
         photoHeights: [],
@@ -630,7 +630,7 @@ s_bios = [
         ],
         photoTitles: ["", "1927 Mt. Holyoke Yearbook"],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.04.2026",
+        dateEdited: "02.04.2026",
 
         photoHeights: [],
         recentEditNotes: "added image and quote from 1982 interview",
@@ -715,7 +715,7 @@ s_bios = [
         photos: ["images_bios/sprague.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.11.2026",
+        dateEdited: "01.11.2026",
 
         photoHeights: ["400"],
         recentEditNotes:
@@ -776,7 +776,7 @@ s_bios = [
         photos: ["images_bios/stevens.jpg", ""],
         photoTitles: [""],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -848,7 +848,7 @@ s_bios = [
             "Statue of Squaw Sachem Misticke, grounds of Robbins Library, Arlington, Massachusetts",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -925,7 +925,7 @@ s_bios = [
         photos: ["images_bios/scott2.png", "images_bios/scott.jpg"],
         photoTitles: [],
         dateCreated: "01.31.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1017,7 +1017,7 @@ s_bios = [
         photos: ["images_bios/squier1.png", "images_bios/squier2.png"],
         photoTitles: [],
         dateCreated: "02.04.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1115,7 +1115,7 @@ s_bios = [
             "Grolier today",
         ],
         dateCreated: "10.19.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["400", "400"],
         recentEditNotes: "",
@@ -1197,7 +1197,7 @@ s_bios = [
             "Source: AJ Spears website ",
         ],
         dateCreated: "11.01.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["", ""],
         recentEditNotes: "",

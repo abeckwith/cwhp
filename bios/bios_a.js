@@ -72,7 +72,7 @@ a_bios = [
         photoHeights: [],
 
         dateCreated: "00.00.2014",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         recentEditNotes: "",
         funFactImage: "images_bios/Barbara Ackermann small.jpeg",
@@ -165,7 +165,7 @@ a_bios = [
         ],
         photoTitles: ["", "Abbott's memoir <i>Being Little in Cambridge</i>"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.17.2025",
+        dateEdited: "12.17.2025",
 
         photoHeights: ["400", "500"],
         recentEditNotes: "",
@@ -269,7 +269,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/Mary_Manning_(writer).jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.25",
+        dateEdited: "12.23.25",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -357,7 +357,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/eliabeth cabot aggasiz.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "07.15.2025",
+        dateEdited: "07.15.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -440,7 +440,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/carol albright.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2010",
-        dateUpdated: "12.23.25",
+        dateEdited: "12.23.25",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -503,7 +503,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -562,7 +562,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -646,7 +646,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/alice james books.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.25",
+        dateEdited: "12.23.25",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -734,7 +734,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             "",
         ],
         dateCreated: "prior to 2010",
-        dateUpdated: "12.30.2025",
+        dateEdited: "12.30.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -806,7 +806,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.25",
+        dateEdited: "12.23.25",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -878,7 +878,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/rosalie anders.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -940,7 +940,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             "1940 U.S. Census for Cambridge showing Dominga as Presser at 41 Market St.",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "07.24.2025",
+        dateEdited: "07.24.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1019,7 +1019,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/linda archer.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1132,7 +1132,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/arditti.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2003",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1196,7 +1196,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1325,7 +1325,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/avakian.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.13.2025",
+        dateEdited: "12.13.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1384,7 +1384,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.15.2025",
+        dateEdited: "12.15.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1461,7 +1461,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/armstrong_barbara.png"],
         photoTitles: [],
         dateCreated: "11.19.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1602,7 +1602,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/janet_2.jpg", "images_bios/janet_flower.jpg"],
         photoTitles: [],
         dateCreated: "01.25.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1747,7 +1747,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         ],
         photoTitles: ["", "Photo by Sam Antupit"],
         dateCreated: "01.30.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["", "450", "400"],
         recentEditNotes: "",
@@ -1805,7 +1805,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         photos: ["images_bios/andujar_sonia.png"],
         photoTitles: ["Source: MassUnion website"],
         dateCreated: "10.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",

@@ -58,7 +58,7 @@ h_bios = [
         photos: ["images_bios/Isabella%20Halsted%20small.jpeg"],
         photoTitles: ["Photo of Isabella Halsted by Nancy Scanlan"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -129,7 +129,7 @@ h_bios = [
         photos: ["images_bios/Alice_Hamilton.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -207,7 +207,7 @@ h_bios = [
         ],
         photoTitles: ["", ""],
         dateCreated: "prior to 2009",
-        dateUpdated: "10.17.2026",
+        dateEdited: "10.17.2026",
 
         photoHeights: [],
         recentEditNotes: "upon her death, updated death date and birthdate",
@@ -264,7 +264,7 @@ h_bios = [
             "Bea was interviewed for the Central Square History Project in 1999",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.24.2025",
+        dateEdited: "12.24.2025",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -356,7 +356,7 @@ h_bios = [
         photos: ["images_bios/JudyHerman.jpg"],
         photoTitles: [],
         dateCreated: "00.00.2023",
-        dateUpdated: "04.07.2025",
+        dateEdited: "04.07.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -434,7 +434,7 @@ h_bios = [
         ],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.08.2025",
+        dateEdited: "04.08.2025",
 
         photoHeights: [250, 150],
         recentEditNotes: "",
@@ -504,7 +504,7 @@ h_bios = [
         photos: ["images_bios/agnes_hocking.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.05.2025",
+        dateEdited: "04.05.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -575,7 +575,7 @@ h_bios = [
             '1937 article: "Old Burying Ground in Harvard Square Shows Historic Associations"',
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: [],
@@ -684,7 +684,7 @@ h_bios = [
         ],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.30.2025",
+        dateEdited: "12.30.2025",
 
         photoHeights: ["400"],
         recentEditNotes: "",
@@ -755,7 +755,7 @@ h_bios = [
         photos: ["images_bios/Cornelia_Horsford.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -923,7 +923,7 @@ h_bios = [
         photos: ["images_bios/howe.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1025,7 +1025,7 @@ h_bios = [
         photos: ["images_bios/audrey huang.jpeg", "images_bios/huang2.JPG"],
         photoTitles: [],
         dateCreated: "04.04.2025",
-        dateUpdated: "04.04.2025",
+        dateEdited: "04.04.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1120,7 +1120,7 @@ h_bios = [
         photos: ["images_bios/Ruth_Wald.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.29.2025",
+        dateEdited: "12.29.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1205,7 +1205,7 @@ h_bios = [
         photos: ["images_bios/Anna_Vaughn_Hyatt.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.01.2026",
+        dateEdited: "01.01.2026",
 
         photoHeights: [],
         recentEditNotes: "added 2014 Art News quote about Huntington",
@@ -1327,7 +1327,7 @@ h_bios = [
         photos: ["images_bios/Hurd.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1383,7 +1383,7 @@ h_bios = [
         photos: ["", ""],
         photoTitles: [],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1491,7 +1491,7 @@ h_bios = [
         photos: ["images_bios/hazen.png"],
         photoTitles: [],
         dateCreated: "03.21.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1547,7 +1547,7 @@ h_bios = [
         photos: ["images_bios/haas_kitty.png"],
         photoTitles: ["Source: Town Talk, Belmont Media Center"],
         dateCreated: "10.18.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1628,7 +1628,7 @@ h_bios = [
         photos: ["images_bios/harvey_joy.png", "images_bios/harvey_joy2.png", "images_bios/harvey_joy3.png"],
         photoTitles: ["Source: Legacy.com", "Harvey is in the back, third from the left<Br>Source: <i>Cambridge Chronicle</i>", "Harvey on the right<Br>Source: <i>Cambridge Chronicle</i>"],
         dateCreated: "11.19.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["", "400", ""],
         recentEditNotes: "",

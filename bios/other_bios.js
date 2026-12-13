@@ -70,7 +70,7 @@
         photos: ["images_bios/constance applebee.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "07.24.2025",
+        dateEdited: "07.24.2025",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -130,7 +130,7 @@
         photos: [""],
         photoTitles: [],
         dateCreated: "00.00.2003",
-        dateUpdated: "04.12.2025",
+        dateEdited: "04.12.2025",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -194,7 +194,7 @@
         photos: ["images_bios/Hannah_Adams_portrait.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -257,7 +257,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         photos: ["images_bios/Charlotte_Cushman_(Sully,_1843).jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -311,7 +311,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         photos: ["images_bios/dantuono.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -382,7 +382,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         photos: ["images_bios/Sophia_Bennett.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.29.25",
+        dateEdited: "12.29.25",
 
         photoHeights: [],
         recentEditNotes:"",
@@ -444,7 +444,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         photos: ["images_bios/Ellen_Swallow_Richards.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated:
+        dateEdited:
  "04.07.2025",
         
         photoHeights: [],

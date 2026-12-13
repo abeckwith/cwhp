@@ -223,16 +223,16 @@ function showRecents(num) {
     all_bios.forEach((bioLetterList) => {
         //go through each name for this letter:
         bioLetterList.forEach((thename) => {
-            hasFullDate = thename.dateUpdated.substring(0, 2) != "00";
+            hasFullDate = thename.dateEdited.substring(0, 2) != "00";
             if (
-                thename.dateUpdated != "prior to 2009" &&
-                thename.dateUpdated != "" &&
+                thename.dateEdited != "prior to 2009" &&
+                thename.dateEdited != "" &&
                 hasFullDate
             ) {
                 //GET YEAR:
-                year = parseInt(thename.dateUpdated.substring(6));
-                dayNum = parseInt(thename.dateUpdated.substring(3, 5));
-                monthNum = parseInt(thename.dateUpdated.substring(0, 2));
+                year = parseInt(thename.dateEdited.substring(6));
+                dayNum = parseInt(thename.dateEdited.substring(3, 5));
+                monthNum = parseInt(thename.dateEdited.substring(0, 2));
 
                 currYear = new Date().getUTCFullYear();
                 currMonth = new Date().getMonth();
@@ -255,8 +255,8 @@ function showRecents(num) {
                     // else fnm = "";
 
                     //get rid of leading zero:
-                    formattedDate = thename.dateUpdated;
-                    if (thename.dateUpdated.charAt(0) == "0")
+                    formattedDate = thename.dateEdited;
+                    if (thename.dateEdited.charAt(0) == "0")
                         formattedDate =
                             "&nbsp;&nbsp;" + formattedDate.substring(1);
                     if (thename.recentEditNotes !== "")
@@ -631,8 +631,8 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         "</b>";
 
     lu = "";
-    if (person.dateUpdated !== "")
-        lu = "Last updated: <B>" + formatDateSlash(person.dateUpdated) + "</b>";
+    if (person.dateEdited !== "")
+        lu = "Last updated: <B>" + formatDateSlash(person.dateEdited) + "</b>";
 
     atr = "";
     edtr = "";

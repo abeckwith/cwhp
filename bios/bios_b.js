@@ -81,7 +81,7 @@ b_bios = [
             "Lucy Wilson, Susan Periale, Crystyl Mo, Neesy Callender, Latoiya Foster, Vernell Foster, Caitlin Roberts, Lucy Hammerman, Lise Brdy, Carol Strickland and Ann Brown Allen",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["4"],
 
         photoHeights: [],
@@ -204,7 +204,7 @@ b_bios = [
         photoHeights: [],
 
         dateCreated: "prior to 2009",
-        dateUpdated: "12.30.2025",
+        dateEdited: "12.30.2025",
 
         recentEditNotes: "",
         funFact: "",
@@ -301,7 +301,7 @@ b_bios = [
         photos: ["images_bios/mary louise baldwin.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -375,7 +375,7 @@ b_bios = [
         photos: ["images_bios/BarlowNov91901.png"],
         photoTitles: ["Cambridge Chronicle,November 9, 1901"],
         dateCreated: "prior to 2009",
-        dateUpdated: "11.14.2025",
+        dateEdited: "11.14.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -440,7 +440,7 @@ b_bios = [
         photos: ["images_bios/barnes.png"],
         photoTitles: ["Mary West Barnes, 1945"],
         dateCreated: "prior to 2009",
-        dateUpdated: "07.29.2025",
+        dateEdited: "07.29.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -529,7 +529,7 @@ b_bios = [
         photos: ["images_bios/mary bancroft.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -609,7 +609,7 @@ b_bios = [
         photos: ["images_bios/barron3.png", "images_bios/barron2.png"],
         photoTitles: ["", "The Cambridge Chronicle, 12 January 1967"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.30.2025",
+        dateEdited: "12.30.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -685,7 +685,7 @@ b_bios = [
         photos: ["images_bios/charlotte bates.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -762,7 +762,7 @@ b_bios = [
         photos: ["images_bios/de ama battle head shot small.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: [],
@@ -832,7 +832,7 @@ b_bios = [
         photos: ["images_bios/Bee.png"],
         photoTitles: [""],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.01.2026",
+        dateEdited: "02.01.2026",
 
         photoHeights: [],
         recentEditNotes: "added 1863 image",
@@ -932,7 +932,7 @@ b_bios = [
         photos: ["images_bios/Mabel_Hubbard_Bell.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.15.2026",
+        dateEdited: "01.15.2026",
 
         photoHeights: [],
         recentEditNotes: "filled out bio with new research",
@@ -1068,7 +1068,7 @@ b_bios = [
         photos: ["images_bios/bennett3.png", "images_bios/bennett.png"],
         photoTitles: ["", "Cambridge Chronicle, 1919"],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.31.2026",
+        dateEdited: "01.31.2026",
 
         photoHeights: ["", "190"],
         recentEditNotes:
@@ -1173,7 +1173,7 @@ b_bios = [
         photos: ["images_bios/Sara Mae Berman.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1280,7 +1280,7 @@ b_bios = [
         photos: ["images_bios/bernays2.png", "images_bios/ann bernays.webp"],
         photoTitles: ["Bernays in 1968"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1333,7 +1333,7 @@ b_bios = [
         photos: ["images_bios/grete bibring.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1432,7 +1432,7 @@ b_bios = [
         photos: ["images_bios/Elizabeth_Bishop,_1934_yearbook_portrait.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1492,7 +1492,7 @@ b_bios = [
         photos: ["images_bios/black womens oral history.avif"],
         photoTitles: ["BWOHP board members, c.1980"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1585,7 +1585,7 @@ b_bios = [
         photos: ["images_bios/Alice Stone Blackwell LOC small.jpeg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1690,7 +1690,7 @@ b_bios = [
             "April 1995 Photo of Bodecker, bottom left, in <i>the Cambridge Chronicle</i>",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
         photoPos: ["2"],
 
         photoHeights: ["250"],
@@ -1768,7 +1768,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1865,7 +1865,7 @@ b_bios = [
         photos: ["images_bios/Nadia_Boulanger_1925.jpg"],
         photoTitles: ["1925"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -1940,7 +1940,7 @@ b_bios = [
         photos: ["images_bios/bradstreet.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2000,7 +2000,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2149,7 +2149,7 @@ b_bios = [
         ],
         photoTitles: ["", "The Brass Sisters"],
         dateCreated: "00.00.2016",
-        dateUpdated: "04.06.2025",
+        dateEdited: "04.06.2025",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -2279,7 +2279,7 @@ b_bios = [
         ],
         photoTitles: ["", "The Brass Sisters"],
         dateCreated: "00.00.2016",
-        dateUpdated: "07.29.2025",
+        dateEdited: "07.29.2025",
 
         photoHeights: ["200"],
         recentEditNotes: "",
@@ -2349,7 +2349,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2426,7 +2426,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.23.2025",
+        dateEdited: "12.23.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2504,7 +2504,7 @@ b_bios = [
         ],
         photoTitles: [],
         dateCreated: "prior to 2019",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2589,7 +2589,7 @@ b_bios = [
         ],
         photoTitles: ["", "1905"],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.18.2026",
+        dateEdited: "02.18.2026",
 
         photoHeights: [],
         recentEditNotes: "added photo and quote from Brown museum",
@@ -2645,7 +2645,7 @@ b_bios = [
         photos: ["images_bios/brunt ruth 1917 chls.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.29.2026",
+        dateEdited: "01.29.2026",
 
         photoHeights: [],
         recentEditNotes:
@@ -2711,7 +2711,7 @@ b_bios = [
         photos: ["images_bios/Sara_Bull_photo.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2784,7 +2784,7 @@ b_bios = [
         photos: ["images_bios/Mary_Bunting.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2859,7 +2859,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.21.2025",
+        dateEdited: "12.21.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2912,7 +2912,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -2999,7 +2999,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "02.03.2026",
+        dateEdited: "02.03.2026",
 
         photoHeights: [],
         recentEditNotes: "added quote from racial justice award",
@@ -3061,7 +3061,7 @@ b_bios = [
             "1918 School Committee list of new teachers.<br> Caroline Butler was 21 at the time",
         ],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.24.2025",
+        dateEdited: "12.24.2025",
         photoPos: ["2"],
 
         photoHeights: ["100"],
@@ -3121,7 +3121,7 @@ b_bios = [
         photos: [""],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.06.2025",
+        dateEdited: "04.06.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -3205,7 +3205,7 @@ b_bios = [
         photos: ["images_bios/susan_butcher.jpg"],
         photoTitles: [],
         dateCreated: "06.01.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -3358,7 +3358,7 @@ b_bios = [
         photos: ["images_bios/barbarabeckwith.jpg"],
         photoTitles: [],
         dateCreated: "06.21.2025",
-        dateUpdated: "01.15.2026",
+        dateEdited: "01.15.2026",
 
         photoHeights: [],
         recentEditNotes: "added quotes from 2013 essay",
@@ -3410,7 +3410,7 @@ b_bios = [
         photos: ["", ""],
         photoTitles: [],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -3518,7 +3518,7 @@ b_bios = [
             "Source: Brywn Mawr Bookstore facebook page",
         ],
         dateCreated: "11.15.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["400"],
         recentEditNotes: "",
@@ -3599,7 +3599,7 @@ b_bios = [
             "Dedication of the Boudreau library branch in Alma's name, 1989 (Alma at center)",
         ],
         dateCreated: "12.10.2025",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -3734,7 +3734,7 @@ b_bios = [
             "Chris (L) and Dar (R), at a 2017 demonstration in California",
         ],
         dateCreated: "05.08.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -3789,7 +3789,7 @@ b_bios = [
             "Cambridge Chronicle, Feb. 8, 1919",
         ],
         dateCreated: "10.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["", "120"],
         recentEditNotes: "",

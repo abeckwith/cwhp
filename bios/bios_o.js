@@ -75,7 +75,7 @@ o_bios = [
         photos: ["images_bios/oralhistory.jpg"],
         photoTitles: ["OHC Logo <br>(Northeatern Univ. Archives)"],
         dateCreated: "prior to 2009",
-        dateUpdated: "12.20.25",
+        dateEdited: "12.20.25",
         photoPos: ["2"],
 
         photoHeights: ["250"],
@@ -167,7 +167,7 @@ o_bios = [
         photos: ["images_bios/caroline_orne.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "03.04.2026",
+        dateEdited: "03.04.2026",
 
         photoHeights: [],
         recentEditNotes:"added poem from Orne",

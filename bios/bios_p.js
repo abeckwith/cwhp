@@ -65,7 +65,7 @@ p_bios = [
         photos: ["images_bios/emily_Parsons.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.22.2026",
+        dateEdited: "04.22.2026",
 
         photoHeights: [],
         recentEditNotes: "added quote from Parsons",
@@ -145,7 +145,7 @@ p_bios = [
         photos: ["images_bios/Pappenheim.jpg"],
         photoTitles: ["Yvonne and Fritz Pappenheim"],
         dateCreated: "prior to 2009",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -221,7 +221,7 @@ p_bios = [
         photos: ["images_bios/Cecilia_Gaposchkin.jpg"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "04.07.2025",
+        dateEdited: "04.07.2025",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -328,7 +328,7 @@ p_bios = [
         photos: ["images_bios/peirce_melusina.jpeg", "images_bios/peirce.png"],
         photoTitles: [],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.31.2026",
+        dateEdited: "01.31.2026",
 
         photoHeights: [],
         recentEditNotes: "added image and quote from 1981 Chronicle",
@@ -433,7 +433,7 @@ p_bios = [
         photos: ["images_bios/piltch.jpeg"],
         photoTitles: [""],
         dateCreated: "prior to 2009",
-        dateUpdated: "01.30.2026",
+        dateEdited: "01.30.2026",
 
         photoHeights: ["200"],
         recentEditNotes: "added 1977 Chronicle quote",
@@ -538,7 +538,7 @@ p_bios = [
         photos: ["images_bios/peters.png"],
         photoTitles: [""],
         dateCreated: "01.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -632,7 +632,7 @@ p_bios = [
         ],
         photoTitles: [""],
         dateCreated: "03.06.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [""],
         recentEditNotes: "",
@@ -758,7 +758,7 @@ p_bios = [
             "Receiving the Foster McGraw Award with Ken Reeves and Hilary Clinton",
         ],
         dateCreated: "06.11.2026",
-        dateUpdated: "06.23.2026",
+        dateEdited: "06.23.2026",
 
         photoHeights: [""],
         recentEditNotes: "minor edits",
@@ -811,7 +811,7 @@ p_bios = [
         photos: ["images_bios/EvaPaddock.png"],
         photoTitles: ["Source: Cambridge Chronicle"],
         dateCreated: "10.13.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -862,7 +862,7 @@ p_bios = [
         photos: ["images_bios/OlivePierce.png"],
         photoTitles: ["Source: Register Forum article"],
         dateCreated: "10.15.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: [],
         recentEditNotes: "",
@@ -968,7 +968,7 @@ p_bios = [
         photos: ["images_bios/pastreich3.png","images_bios/pastreich2.jpg"],
         photoTitles: ["Source: Ann Pastreich", "Source: Massachusetts Department of Fire Services Facebook Post"],
         dateCreated: "11.22.2026",
-        dateUpdated: "",
+        dateEdited: "",
 
         photoHeights: ["400", "450"],
         recentEditNotes: "",

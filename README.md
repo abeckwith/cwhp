@@ -93,11 +93,11 @@ For example:
 `dateCreated:` *see birthDate and deathDate above for the date formatting structure
 - the date the bio went live
 
-`dateUpdated:` *see birthDate and deathDate above for the date formatting structure
+`dateEdited:` *see birthDate and deathDate above for the date formatting structure
 - the date the bio was added to or edited in some significant way*
 
 `recentEditNotes:`
-- a description of what the most recent update has been; this goes with the dateUpdated field
+- a description of what the most recent update has been; this goes with the dateEdited field
 - example: "Added a new photo and corrected birthdate"
 
 `funFact: `
