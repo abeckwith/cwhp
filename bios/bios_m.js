@@ -121,7 +121,7 @@ m_bios = [
         dateEdited: "12.27.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman to receive the \"Patriot's Award\" from the Ahern Family Charitable Foundation",
@@ -186,7 +186,7 @@ m_bios = [
         photoPos: ["2"],
 
         photoHeights: ["150"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -266,7 +266,7 @@ m_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/Markham_HWD.jpg",
         funFact:
             "A biologist and histochemist, in 1944 Markham became the <b>first female instructor and " +
@@ -349,7 +349,7 @@ m_bios = [
         dateEdited: "12.28.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "images_bios/marshall_lorna.jpg",
         funFact:
@@ -423,7 +423,7 @@ m_bios = [
         photoPos: ["2"],
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -523,7 +523,7 @@ m_bios = [
         dateEdited: "11.25.2026",
 
         photoHeights: [],
-        recentEditNotes: "Added link to daughter's biography of her and added photo",
+        mostRecentEditNotes: "Added link to daughter's biography of her and added photo",
         funFact: "",
         funFactImage: "",
         first: "The Naval Underwater Ordnance Station first female engineer and the first woman science department chair at Rogers High School in Newport",
@@ -617,7 +617,7 @@ m_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -697,7 +697,7 @@ m_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -777,7 +777,7 @@ m_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman to be named curator (Curator of Drawings) at Harvard's Fogg Art Museum",
@@ -855,7 +855,7 @@ m_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman intern at New York Nursery and Child's Hospital",
@@ -948,7 +948,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1059,7 +1059,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "12.23.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1132,7 +1132,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "07.09.2026",
 
         photoHeights: [],
-        recentEditNotes: "updated references and added images",
+        mostRecentEditNotes: "updated references and added images",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1267,7 +1267,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "04.30.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage:
             "images_bios/rosario%20Sari%20self-portrait%20painting_sm.jpg",
         funFact:
@@ -1329,7 +1329,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: ["230"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1426,7 +1426,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First Black female probation officer to work at the Cambridge District Court",
@@ -1488,7 +1488,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1539,7 +1539,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1614,7 +1614,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: ["350"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1674,7 +1674,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1756,7 +1756,7 @@ by Cate McQuaid,, April 12, 2017.
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "Mattes opened the <b>first ever mystery-themed bookstore</b> in the Boston area in 1983, on Friday the thirteenth."+
         " Despite the store being hit by the #77 MBTA bus in 1987 (she lived in the apartment above the store), her bookshop reopened and lasted until 2009.",
         funFactImage: "images_bios/mattes1.png",

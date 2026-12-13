@@ -48,7 +48,7 @@ g_bios = [
         dateEdited: "12.17.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -121,7 +121,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -226,7 +226,7 @@ g_bios = [
         dateEdited: "02.04.2026",
 
         photoHeights: ["350", "350", "460"],
-        recentEditNotes: "added images",
+        mostRecentEditNotes: "added images",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -322,7 +322,7 @@ g_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -440,7 +440,7 @@ g_bios = [
         dateEdited: "01.11.2026",
 
         photoHeights: [],
-        recentEditNotes: "added 1993 Goodman poem",
+        mostRecentEditNotes: "added 1993 Goodman poem",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -525,7 +525,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -651,7 +651,7 @@ g_bios = [
         dateEdited: "05.31.2026",
 
         photoHeights: [],
-        recentEditNotes: "added link to video",
+        mostRecentEditNotes: "added link to video",
         funFactImage: "images_bios/Saundra_Graham.png",
         funFact:
             "Graham was the first woman of color to be elected to the <b>Cambridge City Council</b>, who " +
@@ -755,7 +755,7 @@ g_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -863,7 +863,7 @@ g_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -914,7 +914,7 @@ g_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -970,7 +970,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1022,7 +1022,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1119,7 +1119,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1235,7 +1235,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/goodhue3.jpg",
         funFact: `
         Goodhue was a music teacher and the presdident of the Cambridge Musical Club. In 1920, she was described as 
@@ -1307,7 +1307,7 @@ g_bios = [
         dateEdited: "",
 
         photoHeights: ["", "400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "",
         funFact: ``,
         first: "",

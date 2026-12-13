@@ -81,7 +81,7 @@ i_bios = [
         photoPos: ["2"],
 
         photoHeights: ["200"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",

@@ -85,7 +85,7 @@ b_bios = [
         photoPos: ["4"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -206,7 +206,7 @@ b_bios = [
         dateCreated: "prior to 2009",
         dateEdited: "12.30.2025",
 
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "A member of the first graduating class of Bryn Mawr College",
@@ -304,7 +304,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/mary louise baldwin.jpeg",
         funFact:
             "Baldwin was the first African-American to be appointed as a <b>principal at a public school</b> in Massachusetts</b> " +
@@ -378,7 +378,7 @@ b_bios = [
         dateEdited: "11.14.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -443,7 +443,7 @@ b_bios = [
         dateEdited: "07.29.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -532,7 +532,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -612,7 +612,7 @@ b_bios = [
         dateEdited: "12.30.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -688,7 +688,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -766,7 +766,7 @@ b_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -835,7 +835,7 @@ b_bios = [
         dateEdited: "02.01.2026",
 
         photoHeights: [],
-        recentEditNotes: "added 1863 image",
+        mostRecentEditNotes: "added 1863 image",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -935,7 +935,7 @@ b_bios = [
         dateEdited: "01.15.2026",
 
         photoHeights: [],
-        recentEditNotes: "filled out bio with new research",
+        mostRecentEditNotes: "filled out bio with new research",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1071,7 +1071,7 @@ b_bios = [
         dateEdited: "01.31.2026",
 
         photoHeights: ["", "190"],
-        recentEditNotes:
+        mostRecentEditNotes:
             "added image and new research about Bennett's community involvement",
         funFact: "",
         funFactImage: "",
@@ -1176,7 +1176,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "Founded the first competitive sports club in New England for both men and women; competed on the first U.S. Women's National Nordic Team (1968); first woman to compete, unofficially in the Boston Marathon (1969)",
@@ -1283,7 +1283,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1336,7 +1336,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1435,7 +1435,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage:
             "images_bios/Elizabeth_Bishop,_1934_yearbook_portrait.jpg",
         funFact:
@@ -1495,7 +1495,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1588,7 +1588,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1694,7 +1694,7 @@ b_bios = [
         photoPos: ["2"],
 
         photoHeights: ["250"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/bodecker_sm.png",
         funFact:
             "Bodecker set up the first case management program in the country to <b>work with incarcerated women with AIDS. </b>" +
@@ -1771,7 +1771,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1868,7 +1868,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman to conduct symphony orchestras in New York, Boston and Philadelphia",
@@ -1943,7 +1943,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2003,7 +2003,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2152,7 +2152,7 @@ b_bios = [
         dateEdited: "04.06.2025",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2282,7 +2282,7 @@ b_bios = [
         dateEdited: "07.29.2025",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2352,7 +2352,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2429,7 +2429,7 @@ b_bios = [
         dateEdited: "12.23.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2507,7 +2507,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2592,7 +2592,7 @@ b_bios = [
         dateEdited: "02.18.2026",
 
         photoHeights: [],
-        recentEditNotes: "added photo and quote from Brown museum",
+        mostRecentEditNotes: "added photo and quote from Brown museum",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2648,7 +2648,7 @@ b_bios = [
         dateEdited: "01.29.2026",
 
         photoHeights: [],
-        recentEditNotes:
+        mostRecentEditNotes:
             "added birth and death dates and new info from research",
         funFact: "",
         funFactImage: "",
@@ -2714,7 +2714,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2787,7 +2787,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2862,7 +2862,7 @@ b_bios = [
         dateEdited: "12.21.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -2915,7 +2915,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3002,7 +3002,7 @@ b_bios = [
         dateEdited: "02.03.2026",
 
         photoHeights: [],
-        recentEditNotes: "added quote from racial justice award",
+        mostRecentEditNotes: "added quote from racial justice award",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3065,7 +3065,7 @@ b_bios = [
         photoPos: ["2"],
 
         photoHeights: ["100"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3124,7 +3124,7 @@ b_bios = [
         dateEdited: "04.06.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3208,7 +3208,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3361,7 +3361,7 @@ b_bios = [
         dateEdited: "01.15.2026",
 
         photoHeights: [],
-        recentEditNotes: "added quotes from 2013 essay",
+        mostRecentEditNotes: "added quotes from 2013 essay",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3413,7 +3413,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3521,7 +3521,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: ["400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3602,7 +3602,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/boudreau_alma3.png",
         funFact:
             "Boudreau grew up in Cambridge and worked at the Temple Street office of the New England " +
@@ -3737,7 +3737,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -3792,7 +3792,7 @@ b_bios = [
         dateEdited: "",
 
         photoHeights: ["", "120"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First Black female dentist in Cambridge",

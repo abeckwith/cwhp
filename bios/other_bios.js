@@ -73,7 +73,7 @@
         dateEdited: "07.24.2025",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -133,7 +133,7 @@
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -197,7 +197,7 @@
         dateEdited: "12.23.2025",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -260,7 +260,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -314,7 +314,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -385,7 +385,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
         dateEdited: "12.29.25",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -448,7 +448,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
  "04.07.2025",
         
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",

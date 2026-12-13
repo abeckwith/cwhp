@@ -83,7 +83,7 @@ z_bios = [
         dateEdited: "11.30.2026",
         photoPos: [],
         photoHeights: [],
-        recentEditNotes:"added quote from Zappala",
+        mostRecentEditNotes:"added quote from Zappala",
         funFact: "",
         funFactImage: "",
         first: "",

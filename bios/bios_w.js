@@ -39,7 +39,7 @@ w_bios = [
         dateEdited: "04.06.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -124,7 +124,7 @@ w_bios = [
         dateEdited: "04.22.2026",
 
         photoHeights: [],
-        recentEditNotes: "added quote from Wallace",
+        mostRecentEditNotes: "added quote from Wallace",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -297,7 +297,7 @@ w_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First to receieve the Jane Doe Unsung Hero Award",
@@ -381,7 +381,7 @@ w_bios = [
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman elected to the Cambridge City Council",
@@ -469,7 +469,7 @@ w_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -529,7 +529,7 @@ w_bios = [
         dateEdited: "12.14.2014",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -613,7 +613,7 @@ w_bios = [
         dateEdited: "",
 
         photoHeights: ["300"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -674,7 +674,7 @@ w_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First schoolmistress in Cambridge",
@@ -754,7 +754,7 @@ w_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -836,7 +836,7 @@ w_bios = [
         dateEdited: "12.27.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First Black woman employed by the banking department of the Commonwealth of Massachusetts",
@@ -909,7 +909,7 @@ w_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First president of the Parent-Teachers Association at Cambridge High and Latin School",
@@ -985,7 +985,7 @@ w_bios = [
         dateEdited: "04.06.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1054,7 +1054,7 @@ w_bios = [
         photoPos: ["3"],
 
         photoHeights: ["", "250"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/womensctr_sm.png",
         funFact:
             "The Women's Center was founded after a group of women <b>took over a former industrial building at 888 Memorial Drive</b>, " +
@@ -1125,7 +1125,7 @@ w_bios = [
         dateEdited: "04.11.2025",
         photoPos: ["3"],
         photoHeights: ["100"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1229,7 +1229,7 @@ w_bios = [
         dateEdited: "05.31.2026",
 
         photoHeights: ["130"],
-        recentEditNotes: "added link to video",
+        mostRecentEditNotes: "added link to video",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1298,7 +1298,7 @@ w_bios = [
         dateEdited: "",
         photoPos: ["3"],
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1355,7 +1355,7 @@ w_bios = [
         dateEdited: "",
         photoPos: ["3"],
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1496,7 +1496,7 @@ w_bios = [
         dateEdited: "",
         photoPos: [""],
         photoHeights: ["200", "", "500", "", "", "200", ""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1584,7 +1584,7 @@ w_bios = [
         dateEdited: "11.16.2026",
         photoPos: [""],
         photoHeights: ["", "150"],
-        recentEditNotes: "Added information and quotes from the Moskow book",
+        mostRecentEditNotes: "Added information and quotes from the Moskow book",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1660,7 +1660,7 @@ w_bios = [
         dateEdited: "",
         photoPos: [""],
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",

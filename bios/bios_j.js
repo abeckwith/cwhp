@@ -73,7 +73,7 @@ j_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/harriet_jacobs.jpg",
         funFact:
             "Jacobs lived in Cambridge after the Civil War, but <b>for seven years, she lived hidden from her enslavers in an " +
@@ -176,7 +176,7 @@ j_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         firstYear: "1879",
@@ -268,7 +268,7 @@ j_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/grace_johnson.png",
         funFact:
             "A member of the Massachusetts, as well as the National, Women's Suffrage Associations, " +
@@ -349,7 +349,7 @@ j_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -407,7 +407,7 @@ j_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",

@@ -79,7 +79,7 @@ o_bios = [
         photoPos: ["2"],
 
         photoHeights: ["250"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -170,7 +170,7 @@ o_bios = [
         dateEdited: "03.04.2026",
 
         photoHeights: [],
-        recentEditNotes:"added poem from Orne",
+        mostRecentEditNotes:"added poem from Orne",
         funFact: "",
         funFactImage: "",
         first: "The city of Cambridge purchased the Athenaeum and renamed it the Dana Library; Caroline Orne became its first librarian",

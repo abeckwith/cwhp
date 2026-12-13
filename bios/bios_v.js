@@ -51,7 +51,7 @@ v_bios = [
         dateEdited:"04.06.2025",
         
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         firstYear: "c.1970",
@@ -141,7 +141,7 @@ v_bios = [
         dateEdited:"12.31.2025",
         
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",

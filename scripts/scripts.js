@@ -259,10 +259,10 @@ function showRecents(num) {
                     if (thename.dateEdited.charAt(0) == "0")
                         formattedDate =
                             "&nbsp;&nbsp;" + formattedDate.substring(1);
-                    if (thename.recentEditNotes !== "")
+                    if (thename.mostRecentEditNotes !== "")
                         ren =
                             "<Br>&nbsp;&nbsp;&nbsp;&nbsp; (" +
-                            thename.recentEditNotes +
+                            thename.mostRecentEditNotes +
                             ")<Br>";
                     else ren = "";
                     // html +=
@@ -640,8 +640,8 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         atr = "<div>Author(s):<B> " + person.authors + "</b></div>";
     if (person.editors.trim() !== "")
         edtr = "<div>Editor(s): <B>" + person.editors + "</b>";
-    if (person.recentEditNotes !== "")
-        ren = "<Br>&nbsp;&nbsp;&nbsp;(" + person.recentEditNotes + ")";
+    if (person.mostRecentEditNotes !== "")
+        ren = "<Br>&nbsp;&nbsp;&nbsp;(" + person.mostRecentEditNotes + ")";
     else ren = "";
     //put it all together:
     html +=

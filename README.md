@@ -96,7 +96,7 @@ For example:
 `dateEdited:` *see birthDate and deathDate above for the date formatting structure
 - the date the bio was added to or edited in some significant way*
 
-`recentEditNotes:`
+`mostRecentEditNotes:`
 - a description of what the most recent update has been; this goes with the dateEdited field
 - example: "Added a new photo and corrected birthdate"
 

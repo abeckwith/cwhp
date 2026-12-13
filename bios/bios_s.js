@@ -71,7 +71,7 @@ s_bios = [
         dateEdited: "04.11.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -184,7 +184,7 @@ s_bios = [
         photoHeights: ["250"],
         photoPos: ["2"],
 
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -259,7 +259,7 @@ s_bios = [
         dateEdited: "01.17.2026",
 
         photoHeights: [],
-        recentEditNotes: "added Schelinger quote about CHLS in the 1930s",
+        mostRecentEditNotes: "added Schelinger quote about CHLS in the 1930s",
         funFactImage: "images_bios/Marian_Schlesinger.jpg",
         funFact:
             "Schleshinger <b>wrote two memoirs about Cambridge</b>. The first was about growing up " +
@@ -315,7 +315,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -401,7 +401,7 @@ s_bios = [
         dateEdited: "12.27.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First African American openly lesbian mayor in the country (and the first African American female mayor in Massachusetts)",
@@ -526,7 +526,7 @@ s_bios = [
         photoPos: ["6"],
 
         photoHeights: [],
-        recentEditNotes: "added 2024 Simmons quote",
+        mostRecentEditNotes: "added 2024 Simmons quote",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -633,7 +633,7 @@ s_bios = [
         dateEdited: "02.04.2026",
 
         photoHeights: [],
-        recentEditNotes: "added image and quote from 1982 interview",
+        mostRecentEditNotes: "added image and quote from 1982 interview",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -718,7 +718,7 @@ s_bios = [
         dateEdited: "01.11.2026",
 
         photoHeights: ["400"],
-        recentEditNotes:
+        mostRecentEditNotes:
             "added birth location and excerpt of letter to Boston Globe",
         funFact: "",
         funFactImage: "",
@@ -779,7 +779,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -851,7 +851,7 @@ s_bios = [
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -928,7 +928,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         firstYear: "1898",
@@ -1020,7 +1020,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
    funFactImage: "images_bios/squier1.png",
         funFact:  `Squier wrote dozens of essays for the Cambridge Chronicle with <b>remembrances of 
@@ -1118,7 +1118,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: ["400", "400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1200,7 +1200,7 @@ s_bios = [
         dateEdited: "",
 
         photoHeights: ["", ""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: `
         In the 1940s, Salvi became <b>the first Black nursing student at Cambridge City Hospital</b>.
 

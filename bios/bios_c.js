@@ -59,7 +59,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -146,7 +146,7 @@ c_bios = [
         dateEdited: "12.28.2025",
 
         photoHeights: [215],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -230,7 +230,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/CSALA_195x250.jpeg",
         funFact:
             "CSALA was the first such school to <b>offer women graduate training</b> in both architecture and landscape architecture under a single faculty",
@@ -326,7 +326,7 @@ c_bios = [
         dateEdited: "02.19.2026",
 
         photoHeights: [],
-        recentEditNotes: "added newspaper article quote about Cannon",
+        mostRecentEditNotes: "added newspaper article quote about Cannon",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -430,7 +430,7 @@ c_bios = [
         dateEdited: "01.11.2026",
 
         photoHeights: [],
-        recentEditNotes: "added excerpt of 1938 Cannon letter to the editor",
+        mostRecentEditNotes: "added excerpt of 1938 Cannon letter to the editor",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -502,7 +502,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -563,7 +563,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -641,7 +641,7 @@ c_bios = [
         dateEdited: "11.17.2026",
 
         photoHeights: [],
-        recentEditNotes: "Added birth and death locations",
+        mostRecentEditNotes: "Added birth and death locations",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -717,7 +717,7 @@ c_bios = [
         dateEdited: "01.30.2026",
 
         photoHeights: [],
-        recentEditNotes: "added 1994 Boston Globe quote",
+        mostRecentEditNotes: "added 1994 Boston Globe quote",
         funFact: "",
         funFactImage: "",
         first: "Opened the first Mandarin Chinese restaurant in New England",
@@ -836,7 +836,7 @@ c_bios = [
         dateEdited: "12.14.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -900,7 +900,7 @@ c_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -974,7 +974,7 @@ c_bios = [
         dateEdited: "12.20.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1036,7 +1036,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/clayground2.png",
         funFact:
             "Clayground was a <b>women-owned pottery business and collective, " +
@@ -1123,7 +1123,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1210,7 +1210,7 @@ c_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman elected chair of the board of a Harvard Teaching Hospital",
@@ -1305,7 +1305,7 @@ c_bios = [
         dateEdited: "12.27.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1388,7 +1388,7 @@ c_bios = [
         photoPos: [3],
 
         photoHeights: [],
-        recentEditNotes: "added references and photos",
+        mostRecentEditNotes: "added references and photos",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1492,7 +1492,7 @@ c_bios = [
         dateEdited: "12.30.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage:
             "images_bios/Jane_Curtin_at_the_41st_Emmy_Awards_cropped_and_altered.jpg",
         funFact:
@@ -1572,7 +1572,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         dateEdited: "12.12.2026",
 
         photoHeights: [],
-        recentEditNotes: "Added more biographical information.",
+        mostRecentEditNotes: "Added more biographical information.",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1626,7 +1626,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First African American teacher at Shady Hill School in Cambridge",

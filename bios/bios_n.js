@@ -67,7 +67,7 @@ n_bios = [
         dateEdited: "04.12.2025",
         photoPos: ["2"],
         photoHeights: ["150"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFactImage: "images_bios/new_words_sm.png",
         funFact: 
             "A feminist bookstore in Inman Square for 28 years, which hosted readings and " +
@@ -197,7 +197,7 @@ n_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -251,7 +251,7 @@ n_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -303,7 +303,7 @@ n_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -353,7 +353,7 @@ n_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",

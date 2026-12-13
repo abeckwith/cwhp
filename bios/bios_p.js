@@ -68,7 +68,7 @@ p_bios = [
         dateEdited: "04.22.2026",
 
         photoHeights: [],
-        recentEditNotes: "added quote from Parsons",
+        mostRecentEditNotes: "added quote from Parsons",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -148,7 +148,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -224,7 +224,7 @@ p_bios = [
         dateEdited: "04.07.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/Cecilia_Gaposchkin_sm.jpg",
         funFact:
             "In 1925, Payne Gaposchkin earned a Ph.D. in astronomy at Radcliffe College, the <b>first person to obtain a Ph.D. in this subject</b> from either Harvard or Radcliffe." +
@@ -331,7 +331,7 @@ p_bios = [
         dateEdited: "01.31.2026",
 
         photoHeights: [],
-        recentEditNotes: "added image and quote from 1981 Chronicle",
+        mostRecentEditNotes: "added image and quote from 1981 Chronicle",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -436,7 +436,7 @@ p_bios = [
         dateEdited: "01.30.2026",
 
         photoHeights: ["200"],
-        recentEditNotes: "added 1977 Chronicle quote",
+        mostRecentEditNotes: "added 1977 Chronicle quote",
         funFactImage: "images_bios/piltch.jpeg",
         funFact:
             "During World War II, Piltch became and <b>air raid warden</b> and while attending " +
@@ -541,7 +541,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -635,7 +635,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/pian2.png",
         funFact: `Pian was an ethnomusicologist who got her Ph.D. in East Asian Languages and Music in 1960. 
         She also edited and translated her mother's 1945 book “How to Cook and Eat in Chinese.” 
@@ -761,7 +761,7 @@ p_bios = [
         dateEdited: "06.23.2026",
 
         photoHeights: [""],
-        recentEditNotes: "minor edits",
+        mostRecentEditNotes: "minor edits",
         funFact: "",
         funFactImage: "",
         first: "First Black certified nurse practitioner in Cambridge",
@@ -814,7 +814,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -865,7 +865,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -971,7 +971,7 @@ p_bios = [
         dateEdited: "",
 
         photoHeights: ["400", "450"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "Pastreich became the <b>first woman hired as a professional firefighter in Massachusetts</b>, but only after filing and winning"+
         " a sex discrimintation lawsuit that took two years to settle.",
         funFactImage: "images_bios/pastreich3.png",

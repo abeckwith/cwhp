@@ -61,7 +61,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/hazen.png",
         funFact: `   Because several of her brothers were enlisted at the time, Fannie <b>insisted that she be
         able to serve as a nurse in the Civil War </b>and was accepted after repeated rejections because of her young
@@ -132,7 +132,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First female professor of pathology, Women's Medical School of Northwestern University",
@@ -210,7 +210,7 @@ h_bios = [
         dateEdited: "10.17.2026",
 
         photoHeights: [],
-        recentEditNotes: "upon her death, updated death date and birthdate",
+        mostRecentEditNotes: "upon her death, updated death date and birthdate",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -267,7 +267,7 @@ h_bios = [
         dateEdited: "12.24.2025",
 
         photoHeights: ["200"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -359,7 +359,7 @@ h_bios = [
         dateEdited: "04.07.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -437,7 +437,7 @@ h_bios = [
         dateEdited: "04.08.2025",
 
         photoHeights: [250, 150],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -507,7 +507,7 @@ h_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -579,7 +579,7 @@ h_bios = [
         photoPos: ["2"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -687,7 +687,7 @@ h_bios = [
         dateEdited: "12.30.2025",
 
         photoHeights: ["400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "Published a short story in the first issue of The Colored American Magazine",
@@ -758,7 +758,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -926,7 +926,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/howe_sm.jpg",
         funFact:
             'In 1876, when Howe was just 12 years old, the workers building the Sanders Theatre in Cambridge named Howe <b>"the little superintendent"</b>' +
@@ -1028,7 +1028,7 @@ h_bios = [
         dateEdited: "04.04.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1123,7 +1123,7 @@ h_bios = [
         dateEdited: "12.29.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First woman tenured as professor of biology at Harvard",
@@ -1208,7 +1208,7 @@ h_bios = [
         dateEdited: "01.01.2026",
 
         photoHeights: [],
-        recentEditNotes: "added 2014 Art News quote about Huntington",
+        mostRecentEditNotes: "added 2014 Art News quote about Huntington",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1330,7 +1330,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "One of nine students to enroll in the first graduate level law school for women in America; in 1920, she became the first female attorney in the Boston Legal Aid Society",
@@ -1386,7 +1386,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1494,7 +1494,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/hazen.png",
         funFact: `
         Because several of her brothers were enlisted at the time, Fannie <b>insisted that she be
@@ -1550,7 +1550,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1631,7 +1631,7 @@ h_bios = [
         dateEdited: "",
 
         photoHeights: ["", "400", ""],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",

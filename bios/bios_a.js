@@ -74,7 +74,7 @@ a_bios = [
         dateCreated: "00.00.2014",
         dateEdited: "12.23.2025",
 
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/Barbara Ackermann small.jpeg",
         funFact:
             "Ackermann was the <b>first woman</b> to serve as the <b>mayor of the City of Cambridge</b>. As a city councilor, she helped put a stop to " +
@@ -168,7 +168,7 @@ a_bios = [
         dateEdited: "12.17.2025",
 
         photoHeights: ["400", "500"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -272,7 +272,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.25",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -360,7 +360,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "07.15.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First president of Radcliffe College",
@@ -443,7 +443,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.25",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -506,7 +506,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -565,7 +565,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -649,7 +649,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.25",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -737,7 +737,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.30.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -809,7 +809,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.25",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -881,7 +881,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -943,7 +943,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "07.24.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/doffer.png",
         funFact:
             "In 1919, at the age of 15, Andrade was working in New Bedford as a <b>cotton mill doffer</b>, replacing bobbins or spindles from a spinning frame as they ran out.<br>" +
@@ -1022,7 +1022,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1135,7 +1135,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.23.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1199,7 +1199,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1328,7 +1328,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.13.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1387,7 +1387,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "12.15.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1464,7 +1464,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1605,7 +1605,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1750,7 +1750,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: ["", "450", "400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1808,7 +1808,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",

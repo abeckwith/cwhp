@@ -79,7 +79,7 @@ t_bios = [
         dateEdited: "01.10.2026",
 
         photoHeights: [],
-        recentEditNotes: "added quote from Dr. Olivieri about Taussig",
+        mostRecentEditNotes: "added quote from Dr. Olivieri about Taussig",
         funFact: "",
         funFactImage: "",
         first: "First female president of the American Heart Association ",
@@ -158,7 +158,7 @@ t_bios = [
         dateEdited: "04.07.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -237,7 +237,7 @@ t_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -332,7 +332,7 @@ t_bios = [
         dateEdited: "02.04.2026",
 
         photoHeights: [],
-        recentEditNotes: "added birthdate and birthplace",
+        mostRecentEditNotes: "added birthdate and birthplace",
         funFactImage: "images_bios/thompson_mary_sm.png",
         funFact:
             "Thompson was one of the <b>first Black women to practice denistry</b> in the Boston area, running a dental " +
@@ -405,7 +405,7 @@ t_bios = [
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "First female scientist in the world to utilize the deep submergence research vehicle known as ALVIN",
@@ -457,7 +457,7 @@ t_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -584,7 +584,7 @@ t_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "Taylor was the <b>first female Cambridge police officer</b>, starting as a policewoman in 1919.",
         funFactImage: "images_bios/taylor_edith.jpg",
         first: "First female police officer in the city of Cambridge",
@@ -663,7 +663,7 @@ t_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",

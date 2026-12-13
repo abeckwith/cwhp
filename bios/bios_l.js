@@ -69,7 +69,7 @@ l_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
   funFactImage: "images_bios/Florence%20Ladd%20small.jpeg",
         funFact: 
             "The director of the Bunting Institute at Radcliffe College, Ladd's first novel, <i>Sarah's Psalm</i>, " +
@@ -130,7 +130,7 @@ l_bios = [
         dateEdited: "04.12.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -186,7 +186,7 @@ l_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -242,7 +242,7 @@ l_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -298,7 +298,7 @@ l_bios = [
         photoPos: ["3"],
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -400,7 +400,7 @@ l_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "images_bios/EdithLesley_small2.jpeg",
         funFact:
             "After working for a time as a kindergarten teacher in Cambridge, " +
@@ -498,7 +498,7 @@ l_bios = [
         dateEdited: "02.01.2026",
 
         photoHeights: ["500"],
-        recentEditNotes: "added image from 1973 Chronicle",
+        mostRecentEditNotes: "added image from 1973 Chronicle",
         funFact: "",
         funFactImage: "",
         first: "first woman of color in the first class of the Red Cross Nurses' Aides.",
@@ -592,7 +592,7 @@ l_bios = [
         dateEdited: "12.28.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -659,7 +659,7 @@ l_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -726,7 +726,7 @@ l_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -872,7 +872,7 @@ l_bios = [
         dateEdited: "12.27.2025",
 
         photoHeights: ["", "400"],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -955,7 +955,7 @@ l_bios = [
         dateEdited: "01.01.2026",
 
         photoHeights: [],
-        recentEditNotes: "added 1997 quote from Leno about the LEAP project",
+        mostRecentEditNotes: "added 1997 quote from Leno about the LEAP project",
         funFactImage: "images_bios/leno_mary.jpeg",
         funFact:
             'A long-time social activist and photographer, Leno also created "S.L.U.T."(Senior Lesbian Urban Transport), a' +

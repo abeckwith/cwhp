@@ -46,7 +46,7 @@ d_bios = [
         dateEdited: "04.07.2025",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -100,7 +100,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: ["200"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -173,7 +173,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -239,7 +239,7 @@ d_bios = [
         dateEdited: "01.10.2026",
 
         photoHeights: [],
-        recentEditNotes:"added birth location and date info and other results of new research",
+        mostRecentEditNotes:"added birth location and date info and other results of new research",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -327,7 +327,7 @@ d_bios = [
         dateEdited: "01.09.2026",
 
         photoHeights: [],
-        recentEditNotes:"added 1953 quote from Darling",
+        mostRecentEditNotes:"added 1953 quote from Darling",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -409,7 +409,7 @@ d_bios = [
         photoPos: ["2"],
 
         photoHeights: ["150"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -520,7 +520,7 @@ d_bios = [
         dateEdited: "02.06.2026",
 
         photoHeights: [],
-        recentEditNotes:"added quote from 2015 interview",
+        mostRecentEditNotes:"added quote from 2015 interview",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -640,7 +640,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -709,7 +709,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -790,7 +790,7 @@ d_bios = [
         dateEdited: "12.20.2025",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -869,7 +869,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "Wrote \"The Psychology of Women's Sexual Functions,\" the first psychoanalytic study of women by a woman",
@@ -969,7 +969,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1036,7 +1036,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1095,7 +1095,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1181,7 +1181,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1255,7 +1255,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: ["200"],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1356,7 +1356,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1432,7 +1432,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [""],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1487,7 +1487,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -1546,7 +1546,7 @@ d_bios = [
         
         editors: "",
         dateEdited: "",
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
 
         photoHeights: [],
         funFact: "",
@@ -1604,7 +1604,7 @@ d_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",

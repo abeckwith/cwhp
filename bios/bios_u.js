@@ -47,7 +47,7 @@ u_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes:"",
+        mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",

@@ -68,7 +68,7 @@ k_bios = [
         dateCreated: "prior to 2009",
         dateEdited: "04.06.2025",
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         firstYear: "1879",
@@ -148,7 +148,7 @@ k_bios = [
         dateEdited: "04.05.2025",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
         first: "",
@@ -262,7 +262,7 @@ k_bios = [
         dateEdited: "12.09.2026",
 
         photoHeights: [],
-        recentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
+        mostRecentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
         funFactImage: "images_bios/boomer.jpg",
         funFact: `
         Kennedy worked as a waitress, chamber maid, store detective, farm worker, social worker, and watchband maker 
@@ -325,7 +325,7 @@ k_bios = [
         dateEdited: "",
 
         photoHeights: [],
-        recentEditNotes: "",
+        mostRecentEditNotes: "",
         funFactImage: "",
         funFact: ``,
         first: "",
