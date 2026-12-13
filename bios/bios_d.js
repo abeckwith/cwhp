@@ -1497,10 +1497,10 @@ d_bios = [
         categories: ["Photographer", "Author"],
     },
      {
-        carouselMember: false,
+        carouselMember: true,
         addressFound: false,
         poc: false,
-        workInProgress: true,
+        workInProgress: false,
         organization: false,
         lastName: "Dunn",
         firstName: "Elizabeth",
@@ -1514,17 +1514,13 @@ d_bios = [
         deathLocation: "Cambridge, Massachusetts",
         narrative: `
           Elizabeth "Betsy" Dunn was a feminist and Democratic party activist, who was raised in Cambridge and worked
-           at Harvard and MIT. Dunn lived at 27 Walker Street in Cambridge and became an activist in the 1970s and dedicated
+           at Harvard and MIT. Dunn lived at 27 Walker Street in Cambridge and became an activist in the 1970s, dedicating
             herself to furthering women's rights. 
-           Dunn worked at the State House for the Mass. League of Women Voters and worked with NOW, the National Organization 
+           Dunn worked at the State House for the Massachusetts League of Women Voters and worked with NOW, the National Organization 
            for Women, on passing the ERA (Equal Rights Amendment). Dunn worked tirelessly for women's issues while raising her 
            three children, as well as working on research in mathematics and conducting studies in sociology and economics.  
-           <Br><Br>
-               <i>  This profile is a work in progress.
-        You can learn more about Dunn from her obituary:<br>
-        <a href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/elizabeth-dunn-obituary?id=9724327">https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/elizabeth-dunn-obituary?id=9724327</a><br><br>
-        </i>If you are intested in helping to tell the stories of Cambridge women like Betsy Dunn, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
-     a volunteer</a> 
+    
+             
             `,
         otherNotes: "",
         references: `
@@ -1544,17 +1540,20 @@ d_bios = [
                     `,
         photos: ["images_bios/dunn_betsy.jpeg", "images_bios/dunn_betsy.png"],
         photoTitles: ["Source: FindAGrave", "Dunn's headstone in Wilton, New Hampshire"],
+        
+        authors: "Anthony Beckwith",
         dateCreated: "10.24.2026",
+        
+        editors: "",
         dateUpdated: "",
+        recentEditNotes:"",
 
         photoHeights: [],
-        recentEditNotes:"",
         funFact: "",
         funFactImage: "",
         first: "",
         firstYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
+   
         categories: ["Activist", "Mathematician"],
     },
        {
