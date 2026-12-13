@@ -56,7 +56,8 @@ deathLocation: "",
             is the point which is so important for you as an immigrant, to really continue
             to contribute to your society here.&#8221;</blockquote>
             `,
-references: `Oral interview by Sarah Boyer.<br>
+
+        references: `Oral interview by Sarah Boyer.<br>
         Image from <i>Community Training and Assistance Center</i>:<br>
         <a class='indent' href="https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/" >https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/</a>
         `,
@@ -166,7 +167,8 @@ deathLocation: "York, Maine",
                 Woman and Poet</i> by Constance Hunting, was published by the National Poetry
             Foundation. In 1996, a plaque commemorating her life and work was erected on
             the grounds of the main branch of the Cambridge Public Library. `,
-references: ` May Sarton, <i>I Knew a Phoenix</i>,<i>Plant
+
+        references: ` May Sarton, <i>I Knew a Phoenix</i>,<i>Plant
                 Dreaming Deep</i>, <i>A World of Light</i>. <br>Constance Hunting <i>May Sarton:
                 Woman and Poet</i>.
                 <br><br>National Poetry Foundation, 1982; <i>Great Women Writers</i>.
@@ -244,7 +246,8 @@ deathLocation: "Cambridge, Massachusetts",
             details about her life in Cambridge, this time as an adult.
 
 `,
-references: `Marian Cannon Schlesinger, <i>Snatched from Oblivion</i>,
+
+        references: `Marian Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             (Little Brown, 1979).<br>
             Arthur Schlesinger, Jr. <i>A Life in the 20th Century: Innocent Beginnings,
                 1917-1950</i>. Houghton Mifflin, 2000.<br>
@@ -307,7 +310,8 @@ deathLocation: "Cambridge, Massachusetts",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           
         
              `,
@@ -391,7 +395,8 @@ deathLocation: "Cambridge, Massachusetts",
             "To be near Mary was to have a web of community wound around you. [She was] a really beautiful person."<br>
             - Vice Mayor Marjorie Decker, 2005, Vice Mayor of Cambridge at the time,
             </blockquote>`,
-references: `Oral interview by Sarah Boyer. <br>For information
+
+        references: `Oral interview by Sarah Boyer. <br>For information
             on the Simplex Steering Committee, see <i>The Tech</i>, 1990.<br>
             Christopher
             Montgomery, &#8220;Boston project creates new niche,&#8221; <i>Cleveland Plain
@@ -508,7 +513,8 @@ deathLocation: "",
             officiated by Rev. Leslie Sterling, Reverend Irene Monroe, and Simmons&rsquo; daughter, Jada D. Simmons who,
             like her mother, is a Justice of the Peace. </p>
         `,
-references: `
+
+        references: `
             MIT Oral history interview with Joe McMaster, video and transcript, Feb. 25, 2016:<br>
             <a class='indent'
                 href="https://infinitehistory.mit.edu/video/denise-simmons">https://infinitehistory.mit.edu/video/denise-simmons</a> <br>
@@ -622,7 +628,8 @@ deathLocation: "Ellensburg, Washington",
             to the state of Washington to be near her daughter.
         
         `,
-references: `
+
+        references: `
             Obituary, <i>Resonance</i> June 2006.<br>
             Oral interview in Schlesinger Library.<br>
             DMS<i>E News</i> (MIT). April 2001. <br>
@@ -717,7 +724,8 @@ deathLocation: "Cambridge, Massachusetts",
              She won the Massachusetts Women's Political Caucus's
             Abigail Adams award in 1988. <br><br>She died of brain cancer in Cambridge. Her papers
             are held at Schlesinger Library, Radcliffe Institute.`,
-references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
+
+        references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
             Library, Radcliffe Institute.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
             Birthdate from <i>U.S. Social Security Death Index</i>, 1935-2014.<br>
@@ -783,7 +791,8 @@ deathLocation: "Chicago, Illinois",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           <i>Cambridge City Directory</i>, 1903.<br>
           Image from Harvard University Plate Stacks:<br>
           <a class='indent' href="https://platestacks.cfa.harvard.edu/women-at-hco/mabel-cushman-stevens">
@@ -854,7 +863,8 @@ deathLocation: "Medford, Massachusetts",
             In 1644, she signed a treaty of submission to the English, agreeing to place
             her land and people under the control of the Massachusetts Bay Colony. She died
             around 1650 and is buried somewhere in what is now Medford.`,
-references: ` Benjamin Bussey Thatcher, <i>Indian Biography</i>.
+
+        references: ` Benjamin Bussey Thatcher, <i>Indian Biography</i>.
             New York (1832); Lucius R. Paige. <i>History of Cambridge 1630-1877</i>, Boston
             1877.
             <br>Menotomy Journal timeline.
@@ -925,7 +935,8 @@ deathLocation: "Cambridge, Massachusetts",
           a placard in her honor. (The first family of color to reside at 28 Union was that of Peter Charles Woods and his
         wife, Virginia Welford Woods, who lived there from 1887-1894.) 
         `,
-references: ` 
+
+        references: ` 
                 <i>The Dighton Herald</i> (Dighton, Kansas), Aug. 18, 1898.<br>
         <i>The Cambridge Tribune</i>,  2 July 1898.<br>
         <i>Final Landmark Designation Report Alberta Scott House</i>, Sarah Burks, Cambridge Historical Commission, June 30, 2021:<br>
@@ -1030,7 +1041,8 @@ deathLocation: "Weymouth, Massachusetts",
         the Stop & Shop companies and it was only upon her retirement that she studied with the Famous Writers 
         School and began writing her nostalgia pieces, eventually leading to her memoir.
         `,
-references: ` 
+
+        references: ` 
             Squier, Dorothy. <i>A Lighthearted Look at Growing Up: Treasured Memories of Cambridge.</i> Cambridge Public Library, 1993 (available at the <a href="https://www.cambridgema.gov/Departments/cambridgepubliclibrary/Locations/mainlibrary/cambridgeroom">Cambridge Room</a>, main branch, Cambridge Public Library).<br>
             Image source: <i>Treasured Memories of Cambridge</i>, 1993.<br>
             <i>The Boston Globe</i>, Dec 16, 1971.<br>
@@ -1118,7 +1130,8 @@ deathLocation: "Brookline, Massachusetts",
           able to create: <a href="https://www.youtube.com/watch?v=v6K6zXTkLcY">https://www.youtube.com/watch?v=v6K6zXTkLcY</a>
 
         `,
-references: ` 
+
+        references: ` 
          
         TributeArchive obituary:<Br>
         <a class="indent" href="https://www.tributearchive.com/obituaries/24620687/louisa-solano/">https://www.tributearchive.com/obituaries/24620687/louisa-solano/</a>
@@ -1202,7 +1215,8 @@ deathLocation: "Cambridge, Massachusetts",
         at the Cambridge Public Library
 
         `,
-references: ` 
+
+        references: ` 
 
         <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 June 1936<br>
         <i>The Cambridge Chronicle</i>, 13 May 1932, 10 June 1932, 8 June 1944, 30 January 1964, 15 February 1968<br>

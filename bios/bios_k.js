@@ -41,7 +41,8 @@ deathLocation: "Belmont, Massachusetts",
             at MIT. From 1882 until his death in 1941 he worked for the renowned New York
             architectural firm of McKim, Mead &amp; White.
             `,
-references: `
+
+        references: `
             Cambridge Vital Records; City of Cambridge Annual
             Reports.<br>
             Federal Census.<br>
@@ -132,7 +133,8 @@ deathLocation: "Providence, Rhode Island",
             In 1987, she was awarded an honorary doctoral degree by Mount Holyoke College.
             She retired from MIT as professor <i>emerita</i> in 1994. Her papers are at
             MIT Library archives. `,
-references: `<i> Notable Women in the Physical Sciences</i>.
+
+        references: `<i> Notable Women in the Physical Sciences</i>.
             Benjamin F. Shearer and Barbara S. Shearer (eds). Westport, CN,. 1997<br>
              Interview,
             Oral History Project, MIT archives; Vera Kistiakowsky Papers, MIT Library archives.<br>
@@ -242,7 +244,8 @@ deathLocation: "Troy, New Hampshire",
           The Harvard Library has a nice collection of images of Boomer, some with her at work in her garage, here:<Br>
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
         `,
-references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
+
+        references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
         15 October 1998.<br>
 
             <i>Cambridge Civic Journal</i>, In Memoriam:<br>
@@ -314,7 +317,8 @@ deathLocation: "Boston, Massachusetts",
         If 
         you are intested in helping to tell the stories of Cambridge women like Leslee Klein, consider <a href="nominations.html">joining us as a volunteer</a>.
         </i>`,
-references: `
+
+        references: `
         Bell-O'Dea obituary:<Br>
         <A class="indent" href="https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy">https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy</a>
         <Br><Br>

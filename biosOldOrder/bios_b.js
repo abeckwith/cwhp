@@ -70,6 +70,7 @@ b_bios = [
             
             `,
         otherNotes: "",
+        
         references: ` <i>MIT Tech Talk</i>, May 17 2000. <br>
         Iris Fanger,
             &#8220;Women's Work Informs Back Porch Project&#8221<br> <i>Dance Magazine</i>,
@@ -195,6 +196,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` 
             <i>Notable American Women: The Modern Period</i> (1980).<br>
             NobelPrize.org:<br>
@@ -301,6 +303,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>Notable American Women</i> (1609-1950) Vol I.<br> 
         Baldwin school<br>
         <a class='indent' href="https://baldwin.cpsd.us/">https://baldwin.cpsd.us/</a>
@@ -386,6 +389,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>The Boston Globe</i>, November 9, 1901.<br>
         <i>
         The Cambridge Chronicle</i>, November 9, 1901.
@@ -454,6 +458,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>The Boston Globe</i>, June 25, 1999.<br>
         <i>The Cambridge Chronicle</i>,  17 June 1999.
         <br><i>Cambridge City Directory</i>, 1965.<br>
@@ -549,6 +554,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Biographical article, Mary Bancroft papers, Schlesinger
             Library, Radcliffe Institute.<br>
             <i>Cambridge City Directory</i>, 1905.<br>
@@ -633,6 +639,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `<i>Cambridge Chronicle:</i><br>
         Jun. 16, 1966<br>Jan. 12, 1967<br>
         June 8, 1995<br>June 12, 1997<br>
@@ -712,6 +719,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Houghton Library archives under Rog&eacute; (Henry
             Wadsworth Longfellow collection)<br>
             <i>Appleton encyclopedia</i><br>
@@ -799,6 +807,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Information from De Ama Battle and the Art of Black
             Dance &amp; Music information sheet.
         `,
@@ -872,6 +881,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Mary Towle Palmer. <i>The Story of the Bee</i>.
             Riverside Press, Cambridge 1924 (held in Schlesinger Library, Radcliffe).
             <br>
@@ -967,6 +977,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `
             Bell Family Papers, Library of Congress, Washington DC, Lilias M Toward.
             <br><i>Mabel Bell: Alexander's Silent Partner</i> (Methuen, 1984).
@@ -1109,6 +1120,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Ozeline (Pearson) Wise papers and biographical information,
             Schlesinger Library. An oral biography is included in the <i>Black Women Oral
                 History
@@ -1223,6 +1235,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `
 
             Tony Chamberlain. &#8220;Berman, a women's movement unto herself with 3 unofficial
@@ -1329,6 +1342,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` David Walton, &#8220;Gotham when they were Young&#8221;
 
             <i>New York Times</i> June 9, 2002.<br>
@@ -1399,6 +1413,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.
                 <br><i>Cambridge City Directory</i>, 1972.
@@ -1498,6 +1513,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` &quot;Elizabeth Bishop&quot;. The Academy of American
             Poets &#8211; Elizabeth Bishop. Date accessed 30 November 2005<br>
             <a class='indent'
@@ -1569,6 +1585,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `<a
                 href="https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project" >https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project</a>
         `,
@@ -1660,6 +1677,7 @@ b_bios = [
             </blockquote>
             `,
         otherNotes: "",
+        
         references: `
             Cambridge Historical Commission (files), Obituary from <i>Cambridge Chronicle</i>.<br>
             <i>Notable American Women</i> (1607-1950) Vol I.
@@ -1772,6 +1790,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>The Boston Globe </i>September 3, 2007, obituary.<br>
             <i>Cambridge Chronicle</i>, obituary, August 23, 2007.<br>
             <i>The Cambridge Chronicle</i>, 20 April 1995.<br>
@@ -1857,6 +1876,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Ogilvie, Marilyn. <i>A Dame full of Vim and Vigor.</i>
             1998.<br>
             Ogilvie, Marilyn and Joy Harvey. <i>Biographical Dictionary of Women
@@ -1950,6 +1970,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `Abeel,
             Daphne, Ed. <i>Cambridge in the Twentieth Century</i>, Cambridge MA: Cambridge
             Historical
@@ -2038,6 +2059,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `Hannah Winthrop, <i>Historic Guide to Cambridge</i>,
             1907<br><i>The Oxford Companion to Women's Writing in the United States</i>
             (1995).
@@ -2103,6 +2125,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `<i>The Boston Globe </i>July 17, 2005.
         <br><i>Cambridge City Directory</i>, 1971.<br>
         Legacy.com obituary:<br>
@@ -2241,6 +2264,7 @@ b_bios = [
             recipes.<br>
             `,
         otherNotes: "",
+        
         references: `Marilynn Brass, Sheila Brass. <i>Heirloom Baking
                 with the Brass Sisters: more than 100 years of recipes discovered from family
                 cookbooks, original journals, scraps of paper, and grandmother's kitchen.</i>
@@ -2379,6 +2403,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `Marilynn Brass, Sheila Brass.
         <i>&nbsp;Heirloom Baking with the Brass Sisters: more than 100 years of recipes discovered from family 
         cookbooks, original journals, scraps of paper, and grandmother&apos;s kitchen</i>. New York, NY: Black
@@ -2467,6 +2492,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.<br>
                 <i>Massachusetts, Death Index</i>, 1970-2003.<br>
@@ -2543,6 +2569,7 @@ b_bios = [
         See also <a href="bios.html?ln=WomensCenter&mN=&fN=">Women's Educational Center</a>
             `,
         otherNotes: "",
+        
         references: `Annie Popkin (doctoral dissertation on Bread and
             Roses, Brandeis University).<br>
             Annie Popkin. &quot;Bread and Roses&quot;: An Early Movement in the Development
@@ -2631,6 +2658,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:
             <a href="https://historycambridge.org/self-guided-tours/self-guided-tour-mapping-feminist-cambridge-inman-square-1970s-1990s/" >
             https://historycambridge.org/self-guided-tours/self-guided-tour-mapping-feminist-cambridge-inman-square-1970s-1990s/</a><br>
@@ -2713,6 +2741,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>Notable American Women, Modern Period</i> (Belnap
             Press: 1980).<br>
             Photo from wikipedia.com:<br>
@@ -2785,6 +2814,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, Oct. 20, 1999, 4 December 1975
         <br><I>Cambridge City Directory</i>, 1954<br>
         <i>Cambridge High and Latin yearbook</i>, 1917<br>
@@ -2857,6 +2887,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>Dictionary of Wisconsin History (Ole Bull)</i>.<br>
             Sara C. Bull, <i>Ole Bull: A Memoir</i> (1883)<br>&#8220The Bull-Curtis Collection
             Guide,&#8221; Cambridge Historical Society Library.
@@ -2932,6 +2963,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists.</i> Routledge Press, 2000. <br>Obituary in <i>Harvard
                 Gazette</i>, 1998.
@@ -3015,6 +3047,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `<i>Cambridge Chronicle</i>, May 7, 1959, January 29, 1991, September 30, 1999.
         <br><i>The Boston Globe</i>
         Thu, Sep 30, 1999, page 77.
@@ -3074,6 +3107,7 @@ b_bios = [
             
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>,  16 April 1953, 12 August 1999.
 
         `,
@@ -3164,6 +3198,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `
         <i>Cambridge Chronicle</i> 8 January 1970,  April 3, 2002, 14 July 1983, 22 September 1983, 8 March 1984, 14 February 1985, July 22, 1999.<br>
         <i>Massachusetts, U.S., Death Index</i>, 1970-2003.<br>
@@ -3227,6 +3262,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: `<i>Cambridge Chronicle</i>, 2 February, 2000.
         <br><i>Cambridge City Directory</i>, 1972.<br>
         <i>The Cambridge Tribune</i>, 23 November 1918.<br>
@@ -3295,6 +3331,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, Sept. 16, 1999.<br>
         <i>US Census</i> 1910, 1941.<br>
         King Institute at Stanford University:
@@ -3374,6 +3411,7 @@ b_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Bernstein, V. Susan Butcher, Pioneer in Sled Dog Racing. (August 17, 2006). New York
         Times. <br>Retrieved 7/4/2020 from
         <a href="https://www.nytimes.com/2006/08/07/sports/07butcher.html" >
@@ -3541,6 +3579,7 @@ b_bios = [
        
             `,
         otherNotes: "",
+        
         references: `Source: in-person interview and email exchange with Anthony Beckwith
         <br>Slave Narrative Essay at BarbaraBeckwith.net:<br>
         <a class='indent' href="https://www.barbarabeckwith.net/2013/10/01/why-read-slave-narratives-2/">https://www.barbarabeckwith.net/2013/10/01/why-read-slave-narratives-2/</a>
@@ -3601,6 +3640,7 @@ b_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           <i>Cambridge City Directory</i>, 1908.
         
@@ -3680,6 +3720,7 @@ b_bios = [
        
             `,
         otherNotes: "",
+        
         references: `
         "Elizabeth Eaton Butterfield, 65, Founder of Bryn Mawr Book Sale" (July 14,
         1978)
@@ -3797,6 +3838,7 @@ b_bios = [
        
             `,
         otherNotes: "",
+        
         references: `
             <i>Cambridge Chronicle</i>:<br>30 July 1910<br>9 May 1925<br>24 September 1927<br>22 August 1930
             <br>9 February 1950<br>24 May 1962<br>14 June 1979<br>5 October 1989<br>
@@ -3927,6 +3969,7 @@ b_bios = [
        
             `,
         otherNotes: "",
+        
         references: `
          City of Cambridge Peace Commission Awardees:<Br>
          <a class='indent' href="https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf">https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf</a>
@@ -3988,6 +4031,7 @@ b_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         <i>The Cambridge Chronicle</i>, 8 February 1919 (Dentist advertisement)<br><Br>
 

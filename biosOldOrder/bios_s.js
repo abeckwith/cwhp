@@ -64,6 +64,7 @@ s_bios = [
             to contribute to your society here.&#8221;</blockquote>
             `,
         otherNotes: "",
+        
         references: `Oral interview by Sarah Boyer.<br>
         Image from <i>Community Training and Assistance Center</i>:<br>
         <a class='indent' href="https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/" >https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/</a>
@@ -176,6 +177,7 @@ s_bios = [
             Foundation. In 1996, a plaque commemorating her life and work was erected on
             the grounds of the main branch of the Cambridge Public Library. `,
         otherNotes: "",
+        
         references: ` May Sarton, <i>I Knew a Phoenix</i>,<i>Plant
                 Dreaming Deep</i>, <i>A World of Light</i>. <br>Constance Hunting <i>May Sarton:
                 Woman and Poet</i>.
@@ -257,6 +259,7 @@ s_bios = [
 
 `,
         otherNotes: "",
+        
         references: `Marian Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             (Little Brown, 1979).<br>
             Arthur Schlesinger, Jr. <i>A Life in the 20th Century: Innocent Beginnings,
@@ -323,6 +326,7 @@ s_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           
         
@@ -409,6 +413,7 @@ s_bios = [
             - Vice Mayor Marjorie Decker, 2005, Vice Mayor of Cambridge at the time,
             </blockquote>`,
         otherNotes: "",
+        
         references: `Oral interview by Sarah Boyer. <br>For information
             on the Simplex Steering Committee, see <i>The Tech</i>, 1990.<br>
             Christopher
@@ -528,6 +533,7 @@ s_bios = [
             like her mother, is a Justice of the Peace. </p>
         `,
         otherNotes: "",
+        
         references: `
             MIT Oral history interview with Joe McMaster, video and transcript, Feb. 25, 2016:<br>
             <a class='indent'
@@ -644,6 +650,7 @@ s_bios = [
         
         `,
         otherNotes: "",
+        
         references: `
             Obituary, <i>Resonance</i> June 2006.<br>
             Oral interview in Schlesinger Library.<br>
@@ -741,6 +748,7 @@ s_bios = [
             Abigail Adams award in 1988. <br><br>She died of brain cancer in Cambridge. Her papers
             are held at Schlesinger Library, Radcliffe Institute.`,
         otherNotes: "",
+        
         references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
             Library, Radcliffe Institute.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
@@ -809,6 +817,7 @@ s_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           <i>Cambridge City Directory</i>, 1903.<br>
           Image from Harvard University Plate Stacks:<br>
@@ -882,6 +891,7 @@ s_bios = [
             her land and people under the control of the Massachusetts Bay Colony. She died
             around 1650 and is buried somewhere in what is now Medford.`,
         otherNotes: "",
+        
         references: ` Benjamin Bussey Thatcher, <i>Indian Biography</i>.
             New York (1832); Lucius R. Paige. <i>History of Cambridge 1630-1877</i>, Boston
             1877.
@@ -955,6 +965,7 @@ s_bios = [
         wife, Virginia Welford Woods, who lived there from 1887-1894.) 
         `,
         otherNotes: "",
+        
         references: ` 
                 <i>The Dighton Herald</i> (Dighton, Kansas), Aug. 18, 1898.<br>
         <i>The Cambridge Tribune</i>,  2 July 1898.<br>
@@ -1062,6 +1073,7 @@ s_bios = [
         School and began writing her nostalgia pieces, eventually leading to her memoir.
         `,
         otherNotes: "",
+        
         references: ` 
             Squier, Dorothy. <i>A Lighthearted Look at Growing Up: Treasured Memories of Cambridge.</i> Cambridge Public Library, 1993 (available at the <a href="https://www.cambridgema.gov/Departments/cambridgepubliclibrary/Locations/mainlibrary/cambridgeroom">Cambridge Room</a>, main branch, Cambridge Public Library).<br>
             Image source: <i>Treasured Memories of Cambridge</i>, 1993.<br>
@@ -1154,6 +1166,7 @@ s_bios = [
 
         `,
         otherNotes: "",
+        
         references: ` 
          
         TributeArchive obituary:<Br>
@@ -1240,6 +1253,7 @@ s_bios = [
 
         `,
         otherNotes: "",
+        
         references: ` 
 
         <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 June 1936<br>

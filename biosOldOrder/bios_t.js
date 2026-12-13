@@ -64,6 +64,7 @@ t_bios = [
             Academy of Sciences in 1973. She died in Pennsylvania in an automobile accident
             at the age of eighty-seven.`,
         otherNotes: "",
+        
         references: ` Marilyn Ogilvie and Joy Harvey, <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge, 2000.
                 <br> Phyllis J. Read and Bernard
@@ -149,6 +150,7 @@ t_bios = [
             with Agnes and William Ernest Hocking. 
             `,
         otherNotes: "",
+        
         references: `
             &#8220;Learning without drudgery&#8221; <i>Time</i> magazine February 10, 1947.<br>
             Edward Yeomans. <i>Shady Hill School: The First Fifty Years</i> Cambridge,
@@ -231,6 +233,7 @@ t_bios = [
                 World Records</i>). She died shortly before her ninety-second birthday, and
             a memorial service was held at Christ Church, Cambridge. `,
         otherNotes: "",
+        
         references: `
             Dorritt, Hoffleit, &#8220;In Memory of Helen Meriwether Lewis Thomas, August
             21 1905-August 6 1997.&#8221; <i>Journal of the Association of Variable Star
@@ -327,6 +330,7 @@ t_bios = [
             So this is what I did."
             </blockquote>`,
         otherNotes: "",
+        
         references: `
             Oral history of Mary Crutchfield Thompson in Black Women Oral History Project,
             conducted by Schlesinger Library, Radcliffe and in the Sophia Smith Collection,
@@ -415,6 +419,7 @@ t_bios = [
             of Malacology. Before her death, she received many awards and honorary degrees
             and served as consultant to many scientific organizations. `,
         otherNotes: "",
+        
         references: ` <i>
                 Harvard Gazette</i>, May 2001.<br>
             Obituary on sciencenetwork.com.<br>
@@ -471,6 +476,7 @@ t_bios = [
 
         `,
         otherNotes: "",
+        
         references: ` 
 
         <i>The Cambridge Chronicle</i>, 27 November 2002, 23 March 2006.<Br>
@@ -585,6 +591,7 @@ t_bios = [
 
         `,
         otherNotes: "",
+        
         references: ` 
 
         <i>Cambridge City Directory</i>, 1926.<br>
@@ -670,6 +677,7 @@ t_bios = [
 
         `,
         otherNotes: "",
+        
         references: ` 
 
    

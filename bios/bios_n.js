@@ -46,7 +46,8 @@ deathLocation: "",
             <br><br> The
             New Words Bookstore archive, describing its first years, has been deposited
             at Schlesinger Library, Radcliffe Institute.`,
-references: ` Center for New Words site &#8220;History&#8221;.
+
+        references: ` Center for New Words site &#8220;History&#8221;.
             <br>
             &#8220;From the Schlesinger Library&#8221; <i>Radcliffe Quarterly</i>, Winter
             2003.<br>
@@ -174,7 +175,8 @@ deathLocation: "Pomona, California",
 
        
             `,
-references: `
+
+        references: `
          City of Cambridge Peace Commission Awardees:<Br>
          <a class='indent' href="https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf">https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf</a>
          <br>  
@@ -236,7 +238,8 @@ deathLocation: "Connecticut",
             If you are intested in helping to tell the stories of Cambridge women like Barbara Norfleet, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
        Cambridge Community Foundation:<br>
        <A class="indent" href="https://cambridgecf.org/cultural-visionary-barbara-norfleet/">https://cambridgecf.org/cultural-visionary-barbara-norfleet/</a>
        <br><Br>
@@ -290,7 +293,8 @@ deathLocation: "Cambridge, Massachusetts",
            <i>This profile is a work in progress. <Br>If you are intested in helping to tell the stories of Cambridge women like Grace Norton, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         <i>Boston Evening Globe</i>, Wed, May 05, 1926<br><br>
         Harvard Univeristy Library:<br>
         <a class="indent" href="https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830">https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830</a>
@@ -345,7 +349,8 @@ deathLocation: "",
            <i>This profile is a work in progress. <Br>If you are intested in helping to tell the stories of Cambridge women like Judy Norris, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         FiftyPlus Advocate:<Br>
         <a class="indent" href="https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/">https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/</a>
         <br><Br>

@@ -59,6 +59,7 @@ l_bios = [
             from which her son, Michael Ladd, a poet and performer, graduated. She lives
             in Cambridge, Massachusetts, and Flavigny-sur-Ozerain in Burgundy, France.`,
         otherNotes: "",
+        
         references: `
             Wilma Slaight, &#8220;Florence Ladd&#8221; <i>Wellesley 125th anniversary</i>,
             August 28, 2000:<br>
@@ -125,6 +126,7 @@ l_bios = [
             czar&#8221; for the paper. A poet as well as a journalist, she has
             read her poetry at Stone Soup in Cambridge.`,
         otherNotes: "",
+        
         references: `
             Doug Holder &#8220;Farewell, to the editor of <i>Spare Change </i>Newspaper
             in Cambridge, MA.&#8221;.<br>
@@ -185,6 +187,7 @@ l_bios = [
             in her home for working parents, helping to raise between fifty and seventy-five
             children who went on to hold responsible positions in the community.`,
         otherNotes: "",
+        
         references: `
             Interview by Sandra Pullman, 2003.<br>
             <i>U.S. Census</i> 1950.<br>
@@ -248,6 +251,7 @@ l_bios = [
             She worked at the observatory until her death from cancer at fifty-two. 
             `,
         otherNotes: "",
+        
         references: ` <i>
                 Notable American Women</i>, Vol 2.<br>
             Ogilvie and Harvey, <i>Biographical Dictionary of Women in Science</i> (2000).<br>
@@ -308,6 +312,7 @@ l_bios = [
             weekly sponsored by the Cambridge Somerville Elder Services. 
             `,
         otherNotes: "",
+        
         references: `NOTE: The Lesbian Avengers archive is housed at The History Project:<br>
             <a class='indent' href="https://www.historyproject.org" >www.historyproject.org</a><i>.<br>
             </i>Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
@@ -408,6 +413,7 @@ l_bios = [
             and programs, the institution Edith Lesley founded was renamed Lesley University
             in 2000. `,
         otherNotes: "",
+        
         references: `
             &quot;Edith Lesley Wolfard,&quot; <i>American Women: The Official Who's Who
                 Among the Women of the Nation, vol. II, 1937-38.</i> Los Angeles: American
@@ -517,6 +523,7 @@ l_bios = [
             of the Cambridge-Somerville Council of Elders and a member of the Cambridge
             City Republican Party Committee.`,
         otherNotes: "",
+        
         references: `
          
             Nomination received from Mayor Kenneth Reeves' office.<br>
@@ -614,6 +621,7 @@ l_bios = [
         </blockquote>
             `,
         otherNotes: "",
+        
         references: `
             Alice M. Longfellow. <i>An account of a visit to Hiawatha's people </i>(1901): <br>
             
@@ -688,6 +696,7 @@ l_bios = [
             her lifetime, her husband published a memorial volume of Maria's poems
             in 1855. `,
         otherNotes: "",
+        
         references: ` <i>
                 Notable American Women, Vol II</i>; Vernon, Hope Jillson.<br>
             <i>The Poems of Maria Lowell</i>, with unpublished letters and a biography.
@@ -757,6 +766,7 @@ l_bios = [
             Lowry moved to Boston and then to West Cambridge, spending weekends in her
             19th-century farmhouse in New Hampshire.`,
         otherNotes: "",
+        
         references: `
             &quot;Lowry, Lois.&quot; <i>Contemporary Authors</i>. Ed. Susan M. Trosky. Detroit: Gale
             Research, Inc., 1994.<br>
@@ -902,6 +912,7 @@ l_bios = [
             <br><br>
             <i>The May 2, 1914 Suffragist Parade that Luscomb helped inspire participation in:</i>`,
         otherNotes: "",
+        
         references: `
             Sharon Hartman Strom, <i>Political Woman: Florence Luscomb and the Legacy of
                 Radical Reform</i>, Philadelphia, 2001.<br>
@@ -998,6 +1009,7 @@ l_bios = [
         Switzerland with the help of Dignitas. 
         `,
         otherNotes: "",
+        
         references: `
         CCTV Instagram post, Sept. 7, 2025:<br>
         <a  class='indent'  href="https://www.instagram.com/p/DOTEMspDly9/" >https://www.instagram.com/p/DOTEMspDly9/</a>.<br>

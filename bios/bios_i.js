@@ -59,7 +59,8 @@ deathLocation: "Cambridge, Massachusetts",
             flowered dress of Adeline Ireson from 1839 and included a history of the early
             school. The Historical Commission holds a silhouette of her as a young woman.
             `,
-references: ` &#8221;Miss Ireson's Fifty Years of Service&#8221;.
+
+        references: ` &#8221;Miss Ireson's Fifty Years of Service&#8221;.
             Records of the First Class of the First State Normal School of Lexington Boston,
             1903 pp; 204-208; Files of the Historical Commission, Cambridge MA.
             <br>150th commemoration

@@ -43,7 +43,8 @@ deathLocation: "Cambridge, Massachusetts",
             in the Charles Hopkinson collection in the Smithsonian Archives of American
             Art. The Curtis family papers, in the Schlesinger Library, include some material
             written by her mother. `,
-references: `
+
+        references: `
             Charles Hopkinson collection, Smithsonian Archives of American Art.<br>
             Papers, 1797-1991 of the Curtis family, Schlesinger Library<i>.<br>
                 Cambridge Chronicle</i>, October 21, 1993.<br>
@@ -115,7 +116,8 @@ deathLocation: "Hadlyme, Connecticut",
             After her retirement, she continued to be active in both
             national and local groups and to support liberal causes. She was awarded many
             honorary degrees in her retirement years.`,
-references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
+
+        references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
          Barbara
             Sicherman. <i>Alice Hamilton M.D.: A life in Letters</i>. Harvard University
             Press, 1984.<br>
@@ -192,7 +194,8 @@ deathLocation: "Cambridge, Massachusetts",
              <blockquote>
              "Hamilton had become an icon for women in science and technology, especially in the few years since a 
              now-famous photo, showing her next to a printout of her MIT team's Appolo code, began circulating online.</blockquote>  `,
-references: ` Earlham College press release March 4, 2005; NASA
+
+        references: ` Earlham College press release March 4, 2005; NASA
             Office of Logic Design &#8220;About Margaret Hamilton.&quot;.<br> 
             <a class='indent'
                 href="http://klabs.org/home_page/hamilton.htm">http://klabs.org/home_page/hamilton.htm</a><br>
@@ -259,7 +262,8 @@ deathLocation: "Cambridge, Massachusetts",
             a school lunch cashier in the city's schools. Bea had six children, three
             of whom died tragically; 10 grandchildren, and 2 great-grandchildren.<br>
             `,
-references: ` Oral interview by Sarah Boyer.
+
+        references: ` Oral interview by Sarah Boyer.
         <br><i>The Cambridge Chronicle</i>, 7 January 1999.
 
         `,
@@ -354,7 +358,8 @@ deathLocation: "",
             Press, 1981), and Trauma and Recovery (Basic Books, 1992). 
             Her new book, <i>Truth and Repair: How Trauma Survivors Envision Justice</i>, was published
             in March, 2023. `,
-references: `
+
+        references: `
             Harry Kreisler, &quot;Conversations with History Interview with Judith Lewis
             Herman,&quot; at Berkeley.edu.<br>
             Radcliffe alumni awards website.<br>
@@ -428,7 +433,8 @@ deathLocation: "Cambridge, Massachusetts",
             Hiatt died of cancer at Chilton Hospice , Cambridge. Her papers are held at
             Columbia University, Union Theological Seminary, Archive of Women in Theological
             Scholarship. `,
-references: ` <i>The Witness</i> magazine Monday, July 15,
+
+        references: ` <i>The Witness</i> magazine Monday, July 15,
             2002.<br>
              <i>Cambridge Chronicle</i>, June 5 2002. 
              <br>Biographical note, Archive of
@@ -509,7 +515,8 @@ deathLocation: "Cambridge, Massachusetts",
             is also a folder in the WEH papers from Cambridge Historical Society (Massachusetts), &#8220; Correspondence
             with WEH, 1950&#8221; with a letter from Agnes Hocking concerning the history
             of the Shady Hill School.`,
-references: ` Finding aid and list of archives, William Ernest Hocking papers, Houghton
+
+        references: ` Finding aid and list of archives, William Ernest Hocking papers, Houghton
             Library Harvard University.<br>
             Image used wth permission from Shady Hill School: <br>
             <a class='indent' href="https://www.shs.org/" >https://www.shs.org/</a>
@@ -581,7 +588,8 @@ deathLocation: "",
             at the end of March 1660 against John Gibson and his daughter Rebecca Stearns
             for defamation. 
             `,
-references: `Lucius R.Paige. <i>A History of Cambridge 1630
+
+        references: `Lucius R.Paige. <i>A History of Cambridge 1630
                 -1877 with a Genealogical Register</i> Boston, Cambridge 1877, 856-863.<br>
                 <i>The Cambridge Chronicle</i>, 7 October 1937.
 
@@ -687,7 +695,8 @@ deathLocation: "Cambridge, Massachusetts",
             
             She was living at 19 Jay Street in Cambridge at the time of her death.
             `,
-references: `<i>The Unruly Voice: Rediscovering Pauline Elizabeth
+
+        references: `<i>The Unruly Voice: Rediscovering Pauline Elizabeth
                 Hopkins</i>. Ed. John C. Gruesser. Urbana: U of Illinois P, 1996. <br>
                 Cambridge
             Public Library website &#8220;Penwomen of Cambridge Past: Biographies of
@@ -767,7 +776,8 @@ deathLocation: "Cambridge, Massachusetts",
             Shelter Island, Long Island. Her family letters are in Rensselaer Polytechnic
             Institute Library archives. Twelve letters to Franz Boas are in American Philosophical
             Society Boas collection (Philadelphia).`,
-references: ` Horsford family papers, Rensselaer Polytechnic
+
+        references: ` Horsford family papers, Rensselaer Polytechnic
             Institute Library.<br>
             <i>Cambridge Chronicle</i>, July 2, 1998.<br>
             Image from wikipedia:<br>
@@ -912,7 +922,8 @@ deathLocation: "Cambridge, Massachusetts",
             13, 1964 just twelve days short of her hundredth birthday. She is buried at
             Mount Auburn Cemetery, Cambridge.
             `,
-references: `
+
+        references: `
         Photo by Florence Maynard, courtesy
             MIT Museum. <br>
             
@@ -1042,7 +1053,8 @@ deathLocation: "",
         
         
         `,
-references: ` 
+
+        references: ` 
         Interview with Audrey Huang, April 2, 2025.<br>
         <i>Belmont Voice</i> article, Oct. 13, 2024.<br>
         Alma Boudreau obit, <i>Cambridge Chronicle</i>, May 18, 1995.<br>
@@ -1135,7 +1147,8 @@ deathLocation: "Cambridge, Massachusetts",
         Liberties Union presented her with the Luther Knight Macnair award for her work
         on bioethics.
             `,
-references: ` Benjamin F. Shearer and Barbara Smith Shearer <i>Notable
+
+        references: ` Benjamin F. Shearer and Barbara Smith Shearer <i>Notable
                 Women in the Life Sciences</i>. Westport CN 1996.; R. Hubbard and E. Wald.<br>
             &#8220;George Wald Memorial Talk&#8221; in <i>Rhodopsin and Photransduction</i>,
             pp. 5-20. Chichester: [Novartis Foundation Symposium 224].
@@ -1225,7 +1238,8 @@ deathLocation: "Connecticut",
             </blockquote>
 
 `,
-references: `<i>Notable American Women, Modern Period</i>;
+
+        references: `<i>Notable American Women, Modern Period</i>;
             <i>Encyclopedia Britannica</i>, <i>Wikipedia</i>.<br>
             Image from wikipedia:<br>
              <a class='indent' href="https://en.wikipedia.org/wiki/Anna_Hyatt_Huntington" >https://en.wikipedia.org/wiki/Anna_Hyatt_Huntington</a>
@@ -1351,7 +1365,8 @@ deathLocation: "Cambridge, Massachusetts",
             sometimes brusque manner concealed her warm and generous heart, and she will
             be long remembered with deep admiration by those of us who were privileged to
             have known her.&#8221;`,
-references: ` 
+
+        references: ` 
          Photo courtesy of the Hurd family.
        <br>Marjorie Hurd Papers, Schlesinger Library, Radcliffe
             Institute for Advanced Study, Harvard University; Radcliffe College alumni files;
@@ -1414,7 +1429,8 @@ deathLocation: "Framingham, Massachusetts",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           <i>Cambridge City Directory</i>, 1894.
         
              `,
@@ -1516,7 +1532,8 @@ deathLocation: "Cambridge, Massachusetts",
         predeceased by her husband Charles. Fannie Titus Hazen was 89 years old.
                 <Br><br>
 `,
-references: ` 
+
+        references: ` 
         <i>Our Army Nurses : Unteresting Sketches and Photographs of Over One Hundred
         of the Noble Women Who Served in Hospitals and on Battlefields During Our Late Civil War,
         1861-65</i>: Holland, Mary Gardner:<Br>
@@ -1580,7 +1597,8 @@ deathLocation: "",
       <Br><Br>If you are intested in helping to tell the stories of Cambridge women like Kitty Haas, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         Cambridge Day Aug. 25, 2026: <br>
         <a class="indent" href="https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/">https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/</a>
         <Br><Br>
@@ -1661,7 +1679,8 @@ deathLocation: "Everett, Massachusetts",
          of Charles Darwin's works, was published in 1997. With Marilyn Ogilvie, she edited the widely regarded 
          <i>Biographical Dictionary of Women in Science</i>, which profiled over 3,000 women scientists in two volumes.
         `,
-references: `
+
+        references: `
         2026 <i>Correspondence from Sarah Burks</i>, Cambridge Historical Commission.<br>
         <i>The Cambridge Chronicle</i>, 29 June 1944, 5 October 1944, 16 June 1955.<Br>
         Legacy.com obituary:<br>

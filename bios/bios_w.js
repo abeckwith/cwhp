@@ -22,7 +22,8 @@ deathLocation: "Cambridge, Massachusetts",
              Avenue in Cambridge. The Cambridge City Council passed a resolution
             in recognition of her life and achievements on April 2, 2001.<br>
             `,
-references: ` <i>City Council resolution</i>, April 2, 2001.<br>
+
+        references: ` <i>City Council resolution</i>, April 2, 2001.<br>
         <i>Cambridge Chronicle</i>, November 1, 1924.<br>
         <I>The Boston Globe</i>, May 30, 1946.<br>
         <I>Cambridge City Directory</i>, 1965.<br>
@@ -107,7 +108,8 @@ deathLocation: "Cambridge, Massachusetts",
             presented in honor of the immigrant Cambridge women who work for social justice,
             on International Women's Day, March 8, 2012.
             `,
-references: `
+
+        references: `
             Obituary <i>The Boston Globe</i>, January 5, 2010.<br>
             Family information.<br>
             <i>The Cambridge Chronicle</i>, 18 June 1987.<br>
@@ -280,7 +282,8 @@ deathLocation: "",
                     Nominated by Chris Womendez
         </p>
         `,
-references: `
+
+        references: `
        
             Personal Interview by Sandra Pullman, January 2003.<br>
             Betsy Warrior's work on battered women is cited in R Emerson Dobash, <i>Women,
@@ -364,7 +367,8 @@ deathLocation: "Cambridge, Massachusetts",
             elected to the Cambridge City Council. She served a single two-year term. She
             died at home in 1948, aged 86 years. 
        `,
-references: `
+
+        references: `
     Image frp, the Cambridge Tribune, March 31, 1923.<br>
             St. Lawrence University website, 
             pages from the Sesquicentennial celebration. <br>
@@ -452,7 +456,8 @@ deathLocation: "Boston, Massachusetts",
             She is buried in Mount Auburn Cemetery, Cambridge. Her papers are held in the
             Wellesley College Archives.
             `,
-references: ` <i>
+
+        references: ` <i>
             Appleton's Encyclopedia</i>.
             <br>
             Reitzes, Lisa B. &#8220;The Political Voice of the Artist: Anne Whitney's &quot;Roma&quot;
@@ -528,7 +533,8 @@ deathLocation: "Cambridge, Massachusetts",
             home residents. In the summer of 2004, the corner across the street from her
             house was dedicated to Toni and Irvin Williams.<br>
             `,
-references: `Photo courtesy of Toni Williams.
+
+        references: `Photo courtesy of Toni Williams.
        
             <br>Oral interview by Sarah Boyer.<Br>
             <i>Cambridge City Directory</i>, 1926.
@@ -613,7 +619,8 @@ deathLocation: "",
             its history. <i>The Window Shop: Safe Harbor for Refugees, 1939-1972</i>,
             was written by by Ellen Miller, Ilse Heyman and Dorothy Dahl, and published
             in 2007 by iUniverse. It is available in bookstores.`,
-references: ` Finding aid, The Window Shop Papers, Schlesinger
+
+        references: ` Finding aid, The Window Shop Papers, Schlesinger
             Library, Radcliffe Institute<br> Eleanor Roosevelt, &#8220;My Day&#8221;, May 30,
             1950; Ellen Miller, Ilse Heyman, Dorothy Dahl<i>The Window Shop: Safe Harbor
                 for Refugees, 1939-1972</i>, Diesel books, 2007.<br>
@@ -674,7 +681,8 @@ deathLocation: "Cambridge, Massachusetts",
      
          
             `,
-references: ` <i>An Historic Guide to Cambridge</i>, Appendix &#8220;Edward
+
+        references: ` <i>An Historic Guide to Cambridge</i>, Appendix &#8220;Edward
             Winship&#8221;.<br>
             <i>Massachusetts Town and Vital Records</i>, 1620-1988 for Joanna Winship.<br>
 
@@ -759,7 +767,8 @@ deathLocation: "Cambridge, Massachusetts",
              A portrait 
             of her in her late thirties, painted
             by John Singleton Copley, is held in the Metropolitan Museum of New York.`,
-references: ` Mercy Otis Warren letters, Mass Historical Society.<br>
+
+        references: ` Mercy Otis Warren letters, Mass Historical Society.<br>
             Kate Davies., <i>Catharine Macaulay and Mercy Otis Warren: The Revolutionary
                 Atlantic and the Politics of Gender.</i> (New York: Oxford University Press,
             2005).<br>
@@ -843,7 +852,8 @@ deathLocation: "Cambridge, Massachusetts",
             to the <i>Black Women Oral History Project</i> of Schlesinger Library. Ozeline Wise
             died in 1988 and left her papers, as well as those of her sister and her father,
             to Schlesinger Library.`,
-references: ` Ozeline (Pearson) Wise papers and biographical information, Schlesinger
+
+        references: ` Ozeline (Pearson) Wise papers and biographical information, Schlesinger
             Library. <br>Ozeline (Pearson) Wise interview, <i>Black Women Oral History Project</i> of
             Schlesinger Library.<br>
             <i>Cambridge City Directory</i>, 1965.<br>
@@ -921,7 +931,8 @@ deathLocation: "Cambridge, Massachusetts",
             After Wise's
             retirement from the City Council, she worked at the Cambridge Housing Authority
             for many years. Her papers are held at Schlesinger Library, Radcliffe Institute.`,
-references: ` <i>Cambridge Chronicle</i>, August 12,1999.
+
+        references: ` <i>Cambridge Chronicle</i>, August 12,1999.
         <br>Schlesinger
             Library biography and guide to Pearl Katz Wise papers.<br>
             <i>Cambridge City Directory</i>, 1930 & 1965.<br>
@@ -1001,7 +1012,8 @@ deathLocation: "Cambridge, Massachusetts",
             chapter of the National Organization of Women.
             
             <br><br>Alice Wolf lived at 48 Huron Avenue for more than 40 years. `,
-references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
+
+        references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
                 Wikipedia.com entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Wolf" >https://en.wikipedia.org/wiki/Alice_Wolf</a><br><br>
             <i>The Cambridge Chronicle</i>,  9 May 1991.
@@ -1070,7 +1082,8 @@ deathLocation: "",
             Resources, and Transition House, a shelter for women and children. Archives
             from 1971 to 1988 are held at Northeastern University Library.</p>
         `,
-references: `Finding
+
+        references: `Finding
             Aid, Northeastern University Library Archives; Annie Popkin Papers, Schlesinger
             Library; Central Square Women's Walking Tour.
             <br>Logo image from Aug. 15, 2025 Facebook post:<br>
@@ -1145,7 +1158,8 @@ deathLocation: "",
             minutes, photos, fliers, and audiotapes of performances and press releases.
 
             `,
-references: ` Dominique Tremblay, finding aid for the Women's
+
+        references: ` Dominique Tremblay, finding aid for the Women's
             Coffeehouse Records, prepared October 2006. Northeastern University Library.
            
             <br>Image from <i>Concordia University Press</i>:<br>
@@ -1251,7 +1265,8 @@ deathLocation: "",
             </blockquote>
             Watch a <a href="https://bostonlocaltv.org/catalog/V_3YWDHR580M76IGB">1977 interview</a> about the Health Center.
             `,
-references: `
+
+        references: `
             NOTE: The Women&rsquo;s Community Health Center archive is housed at Schlesinger Library, Radcliffe Institute.<br>
             <i>The Cambridge Chronicle</i>, 12 April 1979, 7 September 1981.
 <br>
@@ -1323,7 +1338,8 @@ deathLocation: "",
             University started the first law communes in Central Square, Cambridge, later joined by The Women&rsquo;s
             Law Collective. Radical Boston College law students met informally in a church in Boston&rsquo;s South End
             while another law collective was formed in Dorchester.&quot; `,
-references: ` Written by Kimm Topping, printed in Mapping Feminist
+
+        references: ` Written by Kimm Topping, printed in Mapping Feminist
             Cambridge guidebook, 2019:
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
             https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
@@ -1386,7 +1402,8 @@ deathLocation: "",
             women's school of its type in the United States. The archive of the school,
             as well as its library, is held in the Special Collections of the Library at
             Northeastern University, Boston.`,
-references: `Special Collections, Northeastern University, Boston.
+
+        references: `Special Collections, Northeastern University, Boston.
             Online guide.<br>
             The Women's History Tour of Cambridge.<br>
             <i>The Cambridge Chronicle</i>, 29 May 1986.
@@ -1501,7 +1518,8 @@ deathLocation: "Cambridge, Massachusetts",
         <hr>
         Below are more images of Lee Shee Wong's daughters:
           `,
-references: `
+
+        references: `
         
         <i>Cambridge City Directory</i>, 1954.<br>
 
@@ -1603,7 +1621,8 @@ deathLocation: "Cambridge, Massachusetts",
         Emma married William Henry Whitney in her parents' living room on February 18, 1868 and the couple had four children together. 
         She is buried at Mt. Auburn Cemetery in Cambridge.
                 `,
-references: `
+
+        references: `
        <i>The Cambridge Chronicle</i>, Volume 143, Number 50, 14 December 1989.<br><br>
         <i>Cambridge City Directory</i>, 1965. <br><Br>
         Short preview of the book:<br>
@@ -1692,7 +1711,8 @@ deathLocation: "Cambridge, Massachusetts",
         A detailed article on White's life can be found at the 
         <a href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">Mt. Auburn Cemetery website</a>.
                 `,
-references: `
+
+        references: `
      
         Rice University CaMP Anthropology article:<Br>
         <a class="indent" href="https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/">https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/</a>

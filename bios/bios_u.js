@@ -24,7 +24,8 @@ deathLocation: "Cambridge, Massachusetts",
            <Br>If you are intested in helping to tell the stories of Cambridge women like Elsa Ulich, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         <i>Cambridge City Directory</i>, 1941<Br>
         <i>The Cambridge Chronicle</i>, 5 Jan 1939, 28 Apr 1939<Br><Br>
         Biographical Dictionary of Swedish Women (SKBL):<Br>

@@ -37,7 +37,8 @@ deathLocation: "Cambridge, Massachusetts",
             In 1992, she was living at 38 Plymouth Street in Cambridge. On her death,
             a resolution was passed in her honor by the Cambridge City Council.
             `,
-references: `Nomination materials from Sylvia S. Keber.<br>
+
+        references: `Nomination materials from Sylvia S. Keber.<br>
         <i>Cambridge Chronicle</i>, January 31 1985.
         `,
 categories: ["Activist"],
@@ -128,7 +129,8 @@ deathLocation: "",
             </blockquote>
 
 `,
-references: `
+
+        references: `
         2004 learner.og profile.<br>
         2004 Kennedy Center artist detail. 
         <br> <i>The Boston Globe</i>, Apr 01, 2001, p.238.<br>

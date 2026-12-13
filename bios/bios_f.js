@@ -40,7 +40,8 @@ deathLocation: "",
             photography and more recently as Person of the Year from TAB Community Newspaper 
             in 1998. The Cambridge Lavender Alliance awarded her a Community Recognition 
             Award in 2003, and CCTV recognized her with an award in 2008. `,
-references: ` Personal information, biographical information 
+
+        references: ` Personal information, biographical information 
             in Susan Fleischmann, &#8220;TV Station: How To Create An Award-Winning Public 
             Access Station&#8221;.<br> 
             <i>Be the Media</i>, online book:
@@ -113,7 +114,8 @@ deathLocation: "",
             
           
   `,
-references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
+
+        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
         <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
         <br>Ad listing:<i>The Cambridge Chronicle</i>, 21 March 1974.<br>
         Photo of building: Cambridge Historical Commission archives.
@@ -195,7 +197,8 @@ deathLocation: "",
       and Woods Hole. She has been politically active in the life of Cambridge
       throughout
       her residency in the city.`,
-references: ` Karma Kitaj <i>Women Who Could . . . and Did: 
+
+        references: ` Karma Kitaj <i>Women Who Could . . . and Did: 
       Lives of 26 Exemplary Artists and Scientists</i>. (2002).<br>
       Cynthia R. Daniels, &#8221;Between Fathers and Fetuses: The Social Construction of Male Reproduction 
       and the Politics of Fetal Harm.&#8221; Signs, Vol. 22, No. 3 (Spring, 1997),
@@ -281,7 +284,8 @@ deathLocation: "Brookline, Massachusetts",
     cancer at the age of 61 on May 18, 1951 and is buried in Sleepy Hollow Cemetery 
     in Concord.
   `,
-references: ` 
+
+        references: ` 
     Nomination by Robin Hein<br>Source: Cambridge newspapers.<br>
     Image from picyrl.com:<br>
      <a class='indent' href="https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d">https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d</a>
@@ -375,7 +379,8 @@ In
     settlement house in 1902. The Margaret Fuller Neighborhood House is still actively 
     serving the local community today, assisting over 1,500 people each year with 
     educational, support, outreach, and community services.`,
-references: `<i>Notable American Women</i> (1607-1950) Vol 
+
+        references: `<i>Notable American Women</i> (1607-1950) Vol 
     I.
     <br>Robert N Hudspeth, <i>The Letters of Margaret Fuller </i>Vol 1-V (1988).<br>
     Margaret Fuller Neighborhood House website:<br> 
@@ -458,7 +463,8 @@ deathLocation: "Cambridge, Massachusetts",
          Her death was attributed to "heart trouble." The couple had been living at 99 Howard Street at the time. The CWHP could 
         not find a photograph of Goldie, but have included one of her daughter Elsie May Franks.
     `,
-references: `
+
+        references: `
 
         <i>The Cambridge Chronicle</i>, 5 March 1910.<br>
         <i>The Boston Globe</i>, Sep 4 1906, Oct 16, 1908, Sep 24, 1909, Mar 22, 1916.<br>
@@ -536,7 +542,8 @@ deathLocation: "Cambridge, Massachusetts",
          
          
     `,
-references: `
+
+        references: `
         <i>The Boston Phoenix</i>, June 19, 1973.<br>
         <i>The Boston Globe</i>, Feb. 19, 1976, Oct 16, 1980,  April 27, 1991,  Sep 07, 1997.<br>
         <i>The Cambridge Chronicle</i>, 11 January 1973, 19 February 1976.<Br>

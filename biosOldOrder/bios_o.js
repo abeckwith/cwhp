@@ -62,6 +62,7 @@ o_bios = [
             interviews with 72 African American women from
             Cambridge.`,
         otherNotes: "",
+        
         references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019:<br>
              <a class='indent' 
@@ -162,6 +163,7 @@ o_bios = [
             lived in her family home at 107 Auburn Street until her death in 1905. She is
             buried in Mount Auburn Cemetery with the rest of her family. `,
         otherNotes: "",
+        
         references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
             obituary of Caroline F. Orne. <br>
             <i>Cambridge Chronicle</i>, February 11, 1905.<br>

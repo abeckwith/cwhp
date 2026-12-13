@@ -56,7 +56,8 @@ deathLocation: "Kennet Square, Pennsylvania",
             in 1965. Along with many other honors, she was elected a member of the National
             Academy of Sciences in 1973. She died in Pennsylvania in an automobile accident
             at the age of eighty-seven.`,
-references: ` Marilyn Ogilvie and Joy Harvey, <i>Biographical
+
+        references: ` Marilyn Ogilvie and Joy Harvey, <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge, 2000.
                 <br> Phyllis J. Read and Bernard
             L. Witlieb,<i> The Book of Women's Firsts</i>, New York: Random House,
@@ -138,7 +139,8 @@ deathLocation: "Cambridge, Massachusetts",
             her papers were given to the Schlesinger Library which included her correspondence
             with Agnes and William Ernest Hocking. 
             `,
-references: `
+
+        references: `
             &#8220;Learning without drudgery&#8221; <i>Time</i> magazine February 10, 1947.<br>
             Edward Yeomans. <i>Shady Hill School: The First Fifty Years</i> Cambridge,
             Massachusetts: Windflower Press, 1979.<br>
@@ -218,7 +220,8 @@ deathLocation: "Cambridge, Massachusetts",
             engines by commercial airlines (earning a listing in the <i>Guinness Book of
                 World Records</i>). She died shortly before her ninety-second birthday, and
             a memorial service was held at Christ Church, Cambridge. `,
-references: `
+
+        references: `
             Dorritt, Hoffleit, &#8220;In Memory of Helen Meriwether Lewis Thomas, August
             21 1905-August 6 1997.&#8221; <i>Journal of the Association of Variable Star
                 Observers ( JAAVSO)</i> 28: 40-46, 2000;. <br>
@@ -312,7 +315,8 @@ deathLocation: "Cape Cod, Massachusetts",
             "After I came back with the bright idea that this is what I wanted, my mother said, "You can do it if you want to.
             So this is what I did."
             </blockquote>`,
-references: `
+
+        references: `
             Oral history of Mary Crutchfield Thompson in Black Women Oral History Project,
             conducted by Schlesinger Library, Radcliffe and in the Sophia Smith Collection,
             Smith College Northampton Mass.:<br>
@@ -398,7 +402,8 @@ deathLocation: "Cambridge, Massachusetts",
             of Harvard's first tenured women professors as the Alexander Agassiz Professor
             of Malacology. Before her death, she received many awards and honorary degrees
             and served as consultant to many scientific organizations. `,
-references: ` <i>
+
+        references: ` <i>
                 Harvard Gazette</i>, May 2001.<br>
             Obituary on sciencenetwork.com.<br>
             <i>Cambridge City Directory</i>, 1965.<br>
@@ -452,7 +457,8 @@ deathLocation: "Cambridge, Massachusetts",
          highest honor, the Clorae Evereteze Human Sercie Award. In 2002, she was recognized in a YWCA tribute to oustanding women.
 
         `,
-references: ` 
+
+        references: ` 
 
         <i>The Cambridge Chronicle</i>, 27 November 2002, 23 March 2006.<Br>
         Legacy.com obit:<br>
@@ -564,7 +570,8 @@ deathLocation: "Nova Scotia, Canada",
 
 
         `,
-references: ` 
+
+        references: ` 
 
         <i>Cambridge City Directory</i>, 1926.<br>
         A<i>ncestry.com</i> member tree.<br>
@@ -647,7 +654,8 @@ deathLocation: "Peterborough, New Hampshire",
         Thomas' mother was the anthropologist <a href="https://cwhp.cambridgema.gov/bios.html?last=Marshall&middle=Jean&first=Lorna">Lorna Jean Marshall</a>.
 
         `,
-references: ` 
+
+        references: ` 
 
    
 

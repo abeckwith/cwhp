@@ -58,6 +58,7 @@ p_bios = [
             After her death, her father published her correspondence detailing her experiences
             as a war nurse, <i>Memoir of Emily Elizabeth Parsons </i>(1880). `,
         otherNotes: "",
+        
         references: `<i>Notable American Women</i> (1950).<br>
         <i>Biographical
                 Dictionary of Women Scientists</i> (2000).<br>
@@ -143,6 +144,7 @@ p_bios = [
             and a peace activist, in his role as book editor of the <i>Scientific American</i>.
             She died in Cambridge at the age of ninety-five.`,
         otherNotes: "",
+        
         references: `Avi Steinberg in <i>The Boston Globe</i>, July 19, 2005.<br>
             <i>Monthly Review</i>, December 1995.<br>
             <i>Cambridge City Directory</i>, 1968.<br>
@@ -221,6 +223,7 @@ p_bios = [
             needed to find a balance between their professional and home life. She died
             in 1979.`,
         otherNotes: "",
+        
         references: `Cecilia Payne-Gaposchkin: <i>The Dyers Hand: An
                 Autobiography and Other Recollections.</i> Cambridge, UK: Cambridge University
             Press, 1984.<br>
@@ -324,6 +327,7 @@ p_bios = [
             <br><br>She died in Watertown
             in 1923 at the age of 87 and is buried in Mt. Auburn Cemetery.`,
         otherNotes: "",
+        
         references: `
             Dolores Hayden, <i>The Grand Domestic Revolution: A History of Feminist Designs
                 for American Homes, Neighborhoods, and Cities</i> (Cambridge: MIT Press, 1981).<br>
@@ -442,6 +446,7 @@ p_bios = [
             by the Senior Volunteer Clearinghouse with an award in recognition of her volunteer
             work at the library.`,
         otherNotes: "",
+        
         references: ` Oral interview by Sarah Boyer.<br>
             &quot;A Century of Shalom &#8211; History: A History of the Organized Jewish
             Community in Cambridge,&quot;.<br>
@@ -553,6 +558,7 @@ p_bios = [
        </blockquote>
                 `,
         otherNotes: "",
+        
         references: ` Oral interview with Peters' son, Matthew Peters.<br>
         Legacy.com written by Matthew Peters:<br>
          <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318">
@@ -651,6 +657,7 @@ p_bios = [
                 
                 `,
         otherNotes: "",
+        
         references: ` 
         Ohio State University remembrances:<Br>
         <a class='indent' href="https://u.osu.edu/chinoperlnotes/2013/12/10/rulan-chao-pian/">https://u.osu.edu/chinoperlnotes/2013/12/10/rulan-chao-pian/</a><Br>
@@ -775,6 +782,7 @@ p_bios = [
                 
                 `,
         otherNotes: "",
+        
         references: ` 
         Photos courtesy of Paula Paris<br>
             <i>U.S. Census</i>, 1950.<br>
@@ -842,6 +850,7 @@ p_bios = [
      a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         <i>The Cambridge Chronicle</i>, 6 February 1992 & 29 August 2013.<br><Br>
         JewishBoston.com:<Br>
@@ -898,6 +907,7 @@ p_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         2016 Obituary on Legacy.com:<Br>
             <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/olive-pierce-obituary?id=16532236">https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/olive-pierce-obituary?id=16532236</a><Br>
@@ -990,6 +1000,7 @@ p_bios = [
         more than 180,000 members, and the other enforces mininum wage laws in San Francisco.
             `,
         otherNotes: "",
+        
         references: `
         Phone interview with Ann Pastreich by Anthony Beckwith, November, 2026.<br>
         <i>City of Cambridge phone directory</i>, 1993, 2000.<br>

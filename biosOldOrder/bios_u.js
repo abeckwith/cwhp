@@ -32,6 +32,7 @@ u_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         <i>Cambridge City Directory</i>, 1941<Br>
         <i>The Cambridge Chronicle</i>, 5 Jan 1939, 28 Apr 1939<Br><Br>

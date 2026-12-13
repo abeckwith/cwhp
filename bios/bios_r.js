@@ -79,7 +79,8 @@ deathLocation: "Cambridge, Massachusetts",
             <br><br>The de Grummond Children's Literature Collection at the
             University of Southern Mississppi, Hattiesburg holds the H. A. and Margret Rey
             Papers.`,
-references: `
+
+        references: `
             Dinitia Smith, &#8220;How Curious George Escaped the Nazis&#8221; NY Times September
             13, 2005.<br>
             Louise Borden, <i>The Journey That Saved Curious George: The True Wartime Escape
@@ -155,7 +156,8 @@ deathLocation: "Tucson, Arizona",
             honorary degree. <br><br>
             
             Roe died in Tucson Arizona in 1991.`,
-references: `<i>
+
+        references: `<i>
                 New York Times</i> Anne Roe obit June 4, 1991.<br>
             Super, Donald E., &#8220;Anne Roe 1904-1991&#8221;, <i>The Counseling Psychologist</i>,
             Vol. 20, No. 4, 734-736 (1992).<br>
@@ -252,7 +254,8 @@ deathLocation: "Cambridge, Massachusetts",
             homes in Cambridge including 86 Sparks Street and 74 Avon Hill Street. Her residence
             was 8 Craigie Circle, in Cambridge, when she died on March 1, 1964 at the age of
             eighty-two.`,
-references: `<i>
+
+        references: `<i>
             </i>Nomination and family information provided by George Roorbach.<br>
             Obituary, <i>The Boston Herald</i>, March 2, 1964.<br>
             Obituary, <i>Boston Traveler</i>, March 2, 1964.<br>
@@ -332,7 +335,8 @@ deathLocation: "Tucson, Arizona",
             
             <br><br>Dr. Rubinow died there four years later, seven
             months before Orlov's own death. `,
-references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
+
+        references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
             article by Bryan Marquard, <i>Boston Globe</i>, January 25, 2007.<br>
             Obituary, <i>Cambridge Chronicle</i>
             (under Betty A. Rubinow) January 22, 2007.<br>
@@ -385,7 +389,8 @@ deathLocation: "Waltham, Massachusetts",
         and the Mount Auburn (Collins) Branch of the library. She is buried in the North Cambridge Catholic Cemetery. 
         A collection at the Cambridge Room contains her papers and photographs that Ronchetti at work.    
         `,
-references: ` 
+
+        references: ` 
         Photograph collection:
         <br>
         <a class="indent" href="https://www.digitalcommonwealth.org/search/commonwealth:q237mb88f">https://www.digitalcommonwealth.org/search/commonwealth:q237mb88f</a>
@@ -464,7 +469,8 @@ deathLocation: "Cambridge, Massachusetts",
         </li><li><b>January, 1994:</b> Regan presented "Telling Stories with Fabric, Etc." at the children's room of the Cambridge Public Library.
         </li><li><b>March, 1994:</b> Regan had a show at the Blacksmith Poetry House on Brattle Street entitled "Subversive Stitchery."</li></ul>
         `,
-references: ` 
+
+        references: ` 
        Ancestry.com results for <i>U.S. Phone and Address Directories</i>, 1995-1997, 1998-2002<Br>
         <i>The Boston Globe</i>, October 21, 1993<Br>
         <i>The Buffalo News</i>, Jan 30, 2016<Br>

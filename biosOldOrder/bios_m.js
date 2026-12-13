@@ -107,6 +107,7 @@ m_bios = [
             to receive the award.
         `,
         otherNotes: "",
+        
         references: `
             Veterans Services Department, City of Cambridge.<br>
             January 4, 2011 Massachusetts Assoc. of Women Veterans Honors<br>
@@ -181,6 +182,7 @@ m_bios = [
             disability. A need still remains to address the intersections of all identity groups and their contributions
             to the feminist movement.`,
         otherNotes: "",
+        
         references: ` <i>
                 Mapping Feminist Cambridge</i> guidebook, 2019, with support from the Cambridge Women's Commission and
             the Mapping Feminist Cambridge Advisory Committee. <a
@@ -262,6 +264,7 @@ m_bios = [
             She died of breast cancer at the age of 49. Her husband, George F. Markham,
             died on October 25, 2009 at the age of 100.`,
         otherNotes: "",
+        
         references: `
             <i>
                 Harvard Annual Reports</i>, 1952-1953.<br>
@@ -345,6 +348,7 @@ m_bios = [
             early as 1959, in her late twenties, Thomas published a study of the group,
             <i>The Harmless People</i>, which was highly praised.  `,
         otherNotes: "",
+        
         references: `
             Boston Globe obituary July 24, 2002; Lorna Marshall
             notebooks 1943-1996, Peabody Museum, Harvard University.<br>
@@ -432,6 +436,7 @@ m_bios = [
             free time.&rdquo; (Spain, 2011)
             `,
         otherNotes: "",
+        
         references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
@@ -539,6 +544,7 @@ m_bios = [
             <a href="https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/">here</a
         `,
         otherNotes: "",
+        
         references: `
             Desrosiers, Marian. Nomination to the Cambridge Women's Heritage Proect.<br>
             Farragher, Thomas. &#8220;Genevieve M. Mathison, 93; pioneering scientist helped
@@ -631,6 +637,7 @@ m_bios = [
    
         `,
         otherNotes: "",
+        
         references: `
             Interview with Gail Mazur March 30, 2025, by Anthony Beckwith.<br>
         Wikipedia entry on Gail Mazur:<Br>
@@ -721,6 +728,7 @@ m_bios = [
             later. She and her husband were listed as living at 45 Bellevue Avenue in Cambridge
             in the 1904 edition of the<i> Blue Book of Cambridge</i>.`,
         otherNotes: "",
+        
         references: `
             Julia Ward Howe, Editor, <i>Representative Women of New England</i>, 1904.<br>
             Jennie Cunningham Croly, <i>The History of the Woman's Club Movement
@@ -806,6 +814,7 @@ m_bios = [
                 <br><br>Her papers
                 are held in the Harvard Art Museum archives, Harvard University.`,
         otherNotes: "",
+        
         references: `
                 Biography of Agnes Mongan, Agnes Mongan papers,
                 Harvard Art Museum Archives.<br>
@@ -888,6 +897,7 @@ m_bios = [
             in Cambridge. She died
             eleven years later, at 101.`,
         otherNotes: "",
+        
         references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
             Obituary (as Dorothea Moore Burkhard) <i>AAP</i> (American Academy of Pediatrics) <i>News</i> Vol.
             12 No.
@@ -984,6 +994,7 @@ m_bios = [
              from a faint on a humid summer day."
              </blockquote>. `,
         otherNotes: "",
+        
         references: `
             <i>Cambridge Chronicle</i>, 14 May 1964 & 27 May, 1999.<br>
             Oral Interview
@@ -1079,6 +1090,7 @@ by Cate McQuaid,, April 12, 2017.
             in 1988 leaving her with her daughter, Anne Smyth, four grandchildren and two
             great grandchildren. (New York Times, 1988.) `,
         otherNotes: "",
+        
         references: `
             Books and Writers website, <i>Robert (Lee) Frost (1874-1963)</i>. 2002. Found on
             May 31, 2008
@@ -1170,6 +1182,7 @@ by Cate McQuaid,, April 12, 2017.
             cancer in 2002. After Philip Morrison's death in 2005, a website was set
             up to bring together recollections of the couple.`,
         otherNotes: "",
+        
         references: `
         Read more about Phylis here: <br>
         <a class='indent' a href="https://www.setileague.org/admin/phylis.htm">https://www.setileague.org/admin/phylis.htm</a><Br>
@@ -1313,6 +1326,7 @@ by Cate McQuaid,, April 12, 2017.
             
         `,
         otherNotes: "",
+        
         references: `
           Wikipedia profile:<br><a class='indent' href="https://en.wikipedia.org/wiki/Rosario_Morales" >https://en.wikipedia.org/wiki/Rosario_Morales</a>.
           <br>
@@ -1393,6 +1407,7 @@ by Cate McQuaid,, April 12, 2017.
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           Image from GoogleMaps.
         
@@ -1480,6 +1495,7 @@ by Cate McQuaid,, April 12, 2017.
 
         `,
         otherNotes: "",
+        
         references: ` 
           Interview with Robin McCree found at the Cambridge Black History Project:<br> 
           <a class='indent' href="https://vimeo.com/725359798">https://vimeo.com/725359798</a><br>
@@ -1550,6 +1566,7 @@ by Cate McQuaid,, April 12, 2017.
             a volunteer</a> 
             `,
         otherNotes: "",
+        
         references: `
         Legacy.com obituary:<br>
             <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965">https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965</a></i>
@@ -1613,6 +1630,7 @@ by Cate McQuaid,, April 12, 2017.
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         Sangamon County History:<br>
         <a class="indent" href="https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/">https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/</a><br>
@@ -1683,6 +1701,7 @@ by Cate McQuaid,, April 12, 2017.
 
         Murray received the Peace & Justice award from the City of Cambridge  in 1995.            `,
         otherNotes: "",
+        
         references: `
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892">https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892</a>
@@ -1750,6 +1769,7 @@ by Cate McQuaid,, April 12, 2017.
 
                  `,
         otherNotes: "",
+        
         references: `
      
         <i>U.S., Index to Public Records</i>, 1990.<br>
@@ -1839,6 +1859,7 @@ by Cate McQuaid,, April 12, 2017.
         That same year, Mattes left Cambridge and moved to Bennington, Vermont. In 2016, she received the Robert B. Parker Award at New England Mobile Book Fair.
                  `,
         otherNotes: "",
+        
         references: `
      
        

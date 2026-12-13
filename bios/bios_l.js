@@ -51,7 +51,8 @@ deathLocation: "",
             2007, she was appointed as chair of the Board of Trustees of Hampshire College,
             from which her son, Michael Ladd, a poet and performer, graduated. She lives
             in Cambridge, Massachusetts, and Flavigny-sur-Ozerain in Burgundy, France.`,
-references: `
+
+        references: `
             Wilma Slaight, &#8220;Florence Ladd&#8221; <i>Wellesley 125th anniversary</i>,
             August 28, 2000:<br>
             http://www.wellesley.edu/Anniversary/ladd.html (no longer available)<br>
@@ -115,7 +116,8 @@ deathLocation: "",
             <br><br>In 2002, she interviewed Philip Mangano, Bush's &#8220;homelessness
             czar&#8221; for the paper. A poet as well as a journalist, she has
             read her poetry at Stone Soup in Cambridge.`,
-references: `
+
+        references: `
             Doug Holder &#8220;Farewell, to the editor of <i>Spare Change </i>Newspaper
             in Cambridge, MA.&#8221;.<br>
              <i>Cambridge Chronicle</i>, January 29, 2002.<br>
@@ -173,7 +175,8 @@ deathLocation: "Cambridge, Massachusetts",
             of the church. For many years she provided an inexpensive childcare service
             in her home for working parents, helping to raise between fifty and seventy-five
             children who went on to hold responsible positions in the community.`,
-references: `
+
+        references: `
             Interview by Sandra Pullman, 2003.<br>
             <i>U.S. Census</i> 1950.<br>
             Correponsdence with Robert Layne.<br>
@@ -234,7 +237,8 @@ deathLocation: "Cambridge, Massachusetts",
             foundation for the theory of the &#8220;big bang&#8221; origin of the universe.
             She worked at the observatory until her death from cancer at fifty-two. 
             `,
-references: ` <i>
+
+        references: ` <i>
                 Notable American Women</i>, Vol 2.<br>
             Ogilvie and Harvey, <i>Biographical Dictionary of Women in Science</i> (2000).<br>
             <i>The Boston Globe,</i> February 1, 2005.<br>
@@ -292,7 +296,8 @@ deathLocation: "",
             parade. Across the street at S&amp;S, another Cambridge restaurant staple, an LGBTQ+ seniors group meets
             weekly sponsored by the Cambridge Somerville Elder Services. 
             `,
-references: `NOTE: The Lesbian Avengers archive is housed at The History Project:<br>
+
+        references: `NOTE: The Lesbian Avengers archive is housed at The History Project:<br>
             <a class='indent' href="https://www.historyproject.org" >www.historyproject.org</a><i>.<br>
             </i>Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>.
@@ -390,7 +395,8 @@ deathLocation: "Boston, Massachusetts",
             Institute of Boston in 1999. Reflecting the breadth of its academic mission
             and programs, the institution Edith Lesley founded was renamed Lesley University
             in 2000. `,
-references: `
+
+        references: `
             &quot;Edith Lesley Wolfard,&quot; <i>American Women: The Official Who's Who
                 Among the Women of the Nation, vol. II, 1937-38.</i> Los Angeles: American
             Publishing Inc., 1937, p. 751.<br>
@@ -496,7 +502,8 @@ deathLocation: "Cambridge, Massachusetts",
             retirement, she worked as a warden for the Election Commission, as a member
             of the Cambridge-Somerville Council of Elders and a member of the Cambridge
             City Republican Party Committee.`,
-references: `
+
+        references: `
          
             Nomination received from Mayor Kenneth Reeves' office.<br>
             <i>Cambridge Vital Records</i>.<br>
@@ -591,7 +598,8 @@ deathLocation: "Cambridge, Massachusetts",
             beautiful lake, the islands, the sweet fragrance of the forest, and the kind and devoted hosts."
         </blockquote>
             `,
-references: `
+
+        references: `
             Alice M. Longfellow. <i>An account of a visit to Hiawatha's people </i>(1901): <br>
             
             &nbsp&nbsp&nbsp&nbsp&nbsp;<a href="https://archive.org/details/songofhiawathawi0000henr/page/n13/mode/2up">https://archive.org/details/songofhiawathawi0000henr/page/n13/mode/2up</a>.
@@ -663,7 +671,8 @@ deathLocation: "Cambridge, Massachusetts",
             home in Cambridge. Although only sixteen of her poems were published during
             her lifetime, her husband published a memorial volume of Maria's poems
             in 1855. `,
-references: ` <i>
+
+        references: ` <i>
                 Notable American Women, Vol II</i>; Vernon, Hope Jillson.<br>
             <i>The Poems of Maria Lowell</i>, with unpublished letters and a biography.
             Providence, Rhode Island: Brown University Press, 1936. <br>
@@ -730,7 +739,8 @@ deathLocation: "",
             mental illness, and the Holocaust. She is best known for her &#8220;Anastasia&#8221; series. <br>
             Lowry moved to Boston and then to West Cambridge, spending weekends in her
             19th-century farmhouse in New Hampshire.`,
-references: `
+
+        references: `
             &quot;Lowry, Lois.&quot; <i>Contemporary Authors</i>. Ed. Susan M. Trosky. Detroit: Gale
             Research, Inc., 1994.<br>
             Smith, Amanda. &quot;PW Interviews: Lois Lowry.&quot; <i>Publisher Weekly</i>. 21
@@ -873,7 +883,8 @@ deathLocation: "Watertown, Massachusetts",
             
             <br><br>
             <i>The May 2, 1914 Suffragist Parade that Luscomb helped inspire participation in:</i>`,
-references: `
+
+        references: `
             Sharon Hartman Strom, <i>Political Woman: Florence Luscomb and the Legacy of
                 Radical Reform</i>, Philadelphia, 2001.<br>
             Rollins, Ann, <i>Women's History Tour of Cambridge</i>, Ribe: Cambridge,
@@ -967,7 +978,8 @@ deathLocation: "Cambridge, Massachusetts",
         of History and Culture. After living with her diagnosis of Alzheimer's for many years, in 2025 Mary chose to die in 
         Switzerland with the help of Dignitas. 
         `,
-references: `
+
+        references: `
         CCTV Instagram post, Sept. 7, 2025:<br>
         <a  class='indent'  href="https://www.instagram.com/p/DOTEMspDly9/" >https://www.instagram.com/p/DOTEMspDly9/</a>.<br>
         Image from legacy.com:<br><a class='indent'  href="https://www.legacy.com/us/obituaries/legacyremembers/mary-leno-obituary?id=59453208" >

@@ -33,6 +33,7 @@ d_bios = [
             only after her death. Her papers are useful in reflecting the life of a middle-class
             woman of a well-known family. `,
         otherNotes: "",
+        
         references: ` 
             Finding aid, Elizabeth Ellery Dana Personal Papers,
             Longfellow House archives. Cambridge.<br>
@@ -98,6 +99,7 @@ d_bios = [
             entered elementary school. <br>
             `,
         otherNotes: "",
+        
         references: `<i>Teaching Tolerance</i> magazine, Number
             24, Fall 2003.
             <br><i>Cambridge Chronicle</i>, 30 Nov 1972.
@@ -171,6 +173,7 @@ d_bios = [
             
             <br><br>Her papers are held at Schlesinger Library, Radcliffe Institute.`,
         otherNotes: "",
+        
         references: ` <i>
                 Notable American Women, Modern Period</i>
             (1980).<br>
@@ -243,6 +246,7 @@ d_bios = [
         Tribute to Women Award in 1993. 
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, May 4, 1961, 4 February 1965, 10 January 1974, Jan 17, 2001.
         <br>Image from <i>The Boston Globe</i>Sept. 13, 1993.
         <br><i>U.S., Social Security Applications and Claims Index</i>, 1936-2007.
@@ -331,6 +335,7 @@ d_bios = [
         Cambridge Police Department for her groundbreaking role and excellence as a police officer.
             `,
         otherNotes: "",
+        
         references: ` 
 
         <i>Cambridge Chronicle</i>,  17 December 1953, 30 March 1967, 3 May 1977, 18 October 1979.<br>
@@ -420,6 +425,7 @@ d_bios = [
             Gittings.<br>
             `,
         otherNotes: "",
+        
         references: `Gallo, Marcia M. <i>Different Daughters: A history
                 of the Daughters of
                 Bilitis and the Birth of the Lesbian Rights Movement</i>, Carroll &amp; Graf, 2006.<br>
@@ -536,6 +542,7 @@ d_bios = [
         
         `,
         otherNotes: "",
+        
         references: `
             Henrietta Davis website bio:<br>
             <a  class='indent'  href="http://www.henriettadavis.org">http://www.henriettadavis.org</a> <br>
@@ -638,6 +645,7 @@ d_bios = [
                 Cambridge organizations throughout her career.
                 `,
         otherNotes: "",
+        
         references: `
                 Deihl, Marcia. &ldquo;Marcia Deihl Home.&rdquo; Marcia-Mellow-D Blogspot. 2013<br> 
                 &nbsp;&nbsp;&nbsp;&nbsp;<a
@@ -742,6 +750,7 @@ d_bios = [
             Fourteen months before her death she came back to Cambridge to live in the house
             of her brother Dr. R. R. Andrews, where she died.`,
         otherNotes: "",
+        
         references: `<i>American Women Writers</i> (1979).<br>
             <i>Boston
                 Evening Transcript</i>, October 17, 1911.
@@ -820,6 +829,7 @@ d_bios = [
             
             She died in Cambridge, Massachusetts in 2018.`,
         otherNotes: "",
+        
         references: `
             Sally Cragin, &#8220;Worcester-born poet Diana Der-Hovanessian visits the old
             neighborhood,&#8221.<br>
@@ -907,6 +917,7 @@ d_bios = [
             in 1982 in Cambridge at the age of 97. Her papers, including some correspondence
             with Freud, are deposited at Schlesinger Library.`,
         otherNotes: "",
+        
         references: `
             Sayers, J. <i>Mothers of Psychoanalysis</i>.
             New York, 1991. <br>
@@ -1009,6 +1020,7 @@ d_bios = [
             at the age of eighty-five and was buried in Mount Auburn Cemetery,
             Cambridge.`,
         otherNotes: "",
+        
         references: `Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.<br>
             <i>Notable American
@@ -1086,6 +1098,7 @@ d_bios = [
             <br><br>Her work is included in a variety of museum collections
             including the Metropolitan Museum and Whitney Museum. `,
         otherNotes: "",
+        
         references: `
             Charles Hagen, &#8220;Review/Art.<br>
             When the Outside World Is Danger <i>New York Times</i> December 27, 1991.<br>
@@ -1150,6 +1163,7 @@ d_bios = [
             <br><br>She returned to Brookline at the end of
             her life where she died at the age of 88.`,
         otherNotes: "",
+        
         references: `
             Ogilvie, Marilyn and Joy Harvey. Biographical Dictionary
             of Women Scientists. Routledge Press, 2000.<br>
@@ -1237,6 +1251,7 @@ d_bios = [
             a member of the Order of Interbeing formed by Vietnamese Buddhist teacher Thich
             Nhat Hanh to link and support peacemakers. `,
         otherNotes: "",
+        
         references: `
             Information from Skip Schiel and Louise Dunlap.<br>
             Louise Dunlap, &#8220;Hiroshima Flame Interfaith Pilgrimage&#8221; <i>Peacework</i>
@@ -1317,6 +1332,7 @@ d_bios = [
             who took over the supervision of the printing business upon her death in 1643.
             The Glover children later sued Dunster for a share of the estate. `,
         otherNotes: "",
+        
         references: `
             Hudak, Leona M. <i>Early American Women Printers
                 and Publishers 1639-1820</i>, The Scarecrow Press, Inc.
@@ -1418,6 +1434,7 @@ d_bios = [
         Frances DeGuglielmo Tingle was a social worker in Cambridge.
         </ul>`,
         otherNotes: "",
+        
         references: `
            <i>The Cambridge Sentinel</i>, 3 January 1920, 10 December 1938.<br>
             <i>The Cambridge Chronicle</i>, 9 October 1947, 9 January 1969, 13 February 2002.<br>
@@ -1503,6 +1520,7 @@ d_bios = [
          room at the Main Branch was named after him in 1996.<br><Br>
         `,
         otherNotes: "",
+        
         references: `
                 <i>The Cambridge Tribune</i>, 12 October 1929.<br>
         <i>The Cambridge Chronicle</i>, 19 November 1936, 18 January 1940, 27 January 1944, 26 September 1946, 
@@ -1564,6 +1582,7 @@ d_bios = [
      a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         WBUR profile:<br>
        <Br><a class="indent" href="https://www.wbur.org/news/2017/07/14/b-side-elsa-dorfman-errol-morris">https://www.wbur.org/news/2017/07/14/b-side-elsa-dorfman-errol-morris</a>
@@ -1621,6 +1640,7 @@ d_bios = [
              
             `,
         otherNotes: "",
+        
         references: `
         <i>Cambridge City Directory</i>, 1972<br><br>
 
@@ -1687,6 +1707,7 @@ d_bios = [
         a resolution honoring her upon her death. 
             `,
         otherNotes: "",
+        
         references: `
        <i>Cambridge High and Latin Yearbook</i>, 1968.<br>
         <i>The Cambridge Chronicle</i>, 15 June 1989.<br>

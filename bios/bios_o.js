@@ -54,7 +54,8 @@ deathLocation: "",
             across identities and documenting everyday people. The Black Women&rsquo;s Oral History Project included
             interviews with 72 African American women from
             Cambridge.`,
-references: `
+
+        references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019:<br>
              <a class='indent' 
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -152,7 +153,8 @@ deathLocation: "",
                 to Cambridge</i> in 1907, it included an account of her publications. Orne
             lived in her family home at 107 Auburn Street until her death in 1905. She is
             buried in Mount Auburn Cemetery with the rest of her family. `,
-references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
+
+        references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
             obituary of Caroline F. Orne. <br>
             <i>Cambridge Chronicle</i>, February 11, 1905.<br>
             Orne family biographies and landmark

@@ -62,6 +62,7 @@ a_bios = [
         University professor of German, who died in 2011.
             `,
         otherNotes: "",
+        
         references: `The Political Graveyard: Index to Politicians:<br>
         <a class='indent' href="https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN"
         >https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN</a>
@@ -155,6 +156,7 @@ a_bios = [
             was a friend of Longfellow and a writer of children's stories.  
         `,
         otherNotes: "",
+        
         references: ` University of New Hampshire special collections
             biographical note<br>
             Review of Abbott's autobiography in <i>Time Magazine</i>, Oct 05, 1936.<br>
@@ -268,6 +270,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` <i>The Boston Globe</i>, Jun. 27, 1999.
         <br><i>New York Times</i> June 27, 1999.<br>
             Samuel Beckett Collection, University of Texas, Austin.
@@ -364,6 +367,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` <i>Notable American Women</i> (1609-1950) Vol
             I. <br>
             <i>Dictionary of American Biography</i>, 1928.
@@ -447,6 +451,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             at Harvard University Extension School for several years. She is married to attorney Birge Albright
             and lives in Cambridge.`,
         otherNotes: "",
+        
         references: `Wikipedia entry for Carol Bonomo Albright:<br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Carol_Bonomo_Albright">https://en.wikipedia.org/wiki/Carol_Bonomo_Albright</a>
 
@@ -522,6 +527,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` <i>The Boston Globe</i>, Mar. 11, 2001.
         <br><i>New York Times</i>,
             (paid notice) Mar. 7, 2001.<br>
@@ -586,6 +592,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, Feb. 18, 2000.
         <br>Paid death
             notice of Judge Bailey Aldrich, September 29, 2002.
@@ -667,6 +674,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
         `,
         otherNotes: "",
+        
         references: `
         <br>
         Judith Rosen, "Alice James Books at 30", <i>Publishers Weekly</i>,
@@ -762,6 +770,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: `<i>The Boston Globe</i>, Sept. 9, 2009.
         <br>Image from <i>The Boston Globe</i>, Sept. 9, 2009.<br>
             <i>Massachusetts, Death Index</i>, 1970-2003.<br>
@@ -847,6 +856,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         and the two of them worked together on housing issues in Cambridge. 
 `,
         otherNotes: "",
+        
         references: `
             <i>Cambridge Chronicle</i>, April 15, 1993,  Sept 10, 1998.
 
@@ -922,6 +932,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: `Cambridge Energy Alliance bio:<br>
         <a class='indent' href="https://masspeaceaction.org/mapaef-board/">https://masspeaceaction.org/mapaef-board/</a>
             <br>
@@ -988,6 +999,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         Dominga died at home in Cambridge after a brief illness at the age of 95.
             `,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, Nov. 17, 1999.<br>
         <i>Ancestry.com</i> Naturalization records.<br>
         <i>U.S. Census</i> records.<br>
@@ -1068,6 +1080,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` &#8220;Palliative Care&#8221;, <i>Religion and Ethics Newsweekly</i>,
         PBS Episode 245, July 9, 1999.<br>
         <a class='indent'
@@ -1189,6 +1202,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: ` Based on a personal interview by Sandra Pullman,
             2003.<br>Further information from Jewish Women's Archive &#8220;Women who
             Dared&#8221; exhibit online.<br>
@@ -1263,6 +1277,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: `Summary based on personal interview by Sandra Pullman,
             2003.<br>
         `,
@@ -1378,6 +1393,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: `Jefferson Park Tenant Task Force/Information
             from Mary Russell.<br>
             Cambridge City Council meeting notes:<br>
@@ -1460,6 +1476,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
             `,
         otherNotes: "",
+        
         references: `<i>Cambridge Chronicle</i>, June 7, 1973 & October 2, 2000 & May 4, 2006.<br>
         <i>Cambridge City Directory</i>, 1972.
         <i>U.S. Census</i>, 1950
@@ -1542,6 +1559,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
     
         `,
         otherNotes: "",
+        
         references: `
         <i>The Boston Globe</i>, obituary, September 8, 2013, page B9.<br>
         <i>The Cambridge Chronicle</i>, 26 June 2002.
@@ -1677,6 +1695,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
     
         `,
         otherNotes: "",
+        
         references: `
         Kendall Square weekly <i>Fax</i>, 10 November 1987, 11 April 1989.<br>
         <i>Barnard College Yearbook</i>, 1973<br>
@@ -1827,6 +1846,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
     
         `,
         otherNotes: "",
+        
         references: `
         <i>The Hartford Courant</i>, 19 Oct 1934<Br>
         <i>The Cambridge Chronicle</i>, 15 May 1986, 25 February 1999, 25 March 1999, 29 July 2004.<br>
@@ -1889,6 +1909,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
        Mel King Institute:<Br>
        <a class="indent" href="https://www.melkinginstitute.org/sonia-andujar-spotlight">https://www.melkinginstitute.org/sonia-andujar-spotlight</a>

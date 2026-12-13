@@ -108,6 +108,7 @@ y_bios = [
             honored by the Jane Fund, the abortion Fund in Central Massachusetts that raises funds for those seeking
             abortion. `,
         otherNotes: "",
+        
         references: `
             Arvind Dilawar, &ldquo;Advocates For Self-managed Abortions Are Preparing For a Post-Roe World&rdquo;,
             <i>Pacific Standard</i>, 7/12/2019,<br> <a class='indent' 
@@ -223,6 +224,7 @@ y_bios = [
          exile and a personal displacement."</blockquote>
         `,
         otherNotes: "",
+        
         references: `Sergio Parussa. <i>I Would Have Liked to Flee
             to Patagonia: Conversations with Anna Yona Bridges: A Jewish Feminist Journal</i>
         Autumn 2005, Vol. 10, No. 2: Pages 10-27.
@@ -300,6 +302,7 @@ y_bios = [
   
     `,
         otherNotes: "",
+        
         references: `YWCA
         papers, Schlesinger Library, Radcliffe Institute<br><i>YWCA of Cambridge</i> website:<br>
         <a class='indent' href="https://ywcacam.org/">https://ywcacam.org/</a>

@@ -70,6 +70,7 @@ z_bios = [
         References:
         `,
         otherNotes: "",
+        
         references: `From a Sarah Boyer oral interview.<br>
         Blessed Sacrament Color Guards:<br> <a class='indent' href="https://blessedsaccg.com/history/" >https://blessedsaccg.com/history/</a> 
         (this includes a photograph of the Zappala family)<br>

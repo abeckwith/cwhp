@@ -45,6 +45,7 @@ v_bios = [
             a resolution was passed in her honor by the Cambridge City Council.
             `,
         otherNotes: "",
+        
         references: `Nomination materials from Sylvia S. Keber.<br>
         <i>Cambridge Chronicle</i>, January 31 1985.
         `,
@@ -138,6 +139,7 @@ v_bios = [
 
 `,
         otherNotes: "",
+        
         references: `
         2004 learner.og profile.<br>
         2004 Kennedy Center artist detail. 

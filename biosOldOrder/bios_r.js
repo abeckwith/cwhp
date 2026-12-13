@@ -87,6 +87,7 @@ r_bios = [
             University of Southern Mississppi, Hattiesburg holds the H. A. and Margret Rey
             Papers.`,
         otherNotes: "",
+        
         references: `
             Dinitia Smith, &#8220;How Curious George Escaped the Nazis&#8221; NY Times September
             13, 2005.<br>
@@ -165,6 +166,7 @@ r_bios = [
             
             Roe died in Tucson Arizona in 1991.`,
         otherNotes: "",
+        
         references: `<i>
                 New York Times</i> Anne Roe obit June 4, 1991.<br>
             Super, Donald E., &#8220;Anne Roe 1904-1991&#8221;, <i>The Counseling Psychologist</i>,
@@ -264,6 +266,7 @@ r_bios = [
             was 8 Craigie Circle, in Cambridge, when she died on March 1, 1964 at the age of
             eighty-two.`,
         otherNotes: "",
+        
         references: `<i>
             </i>Nomination and family information provided by George Roorbach.<br>
             Obituary, <i>The Boston Herald</i>, March 2, 1964.<br>
@@ -346,6 +349,7 @@ r_bios = [
             <br><br>Dr. Rubinow died there four years later, seven
             months before Orlov's own death. `,
         otherNotes: "",
+        
         references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
             article by Bryan Marquard, <i>Boston Globe</i>, January 25, 2007.<br>
             Obituary, <i>Cambridge Chronicle</i>
@@ -401,6 +405,7 @@ r_bios = [
         A collection at the Cambridge Room contains her papers and photographs that Ronchetti at work.    
         `,
         otherNotes: "",
+        
         references: ` 
         Photograph collection:
         <br>
@@ -482,6 +487,7 @@ r_bios = [
         </li><li><b>March, 1994:</b> Regan had a show at the Blacksmith Poetry House on Brattle Street entitled "Subversive Stitchery."</li></ul>
         `,
         otherNotes: "",
+        
         references: ` 
        Ancestry.com results for <i>U.S. Phone and Address Directories</i>, 1995-1997, 1998-2002<Br>
         <i>The Boston Globe</i>, October 21, 1993<Br>

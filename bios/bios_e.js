@@ -65,7 +65,8 @@ deathLocation: "Cambridge, Massachusetts",
             at 21 Francis Avenue in Cambridge). 
            
             `,
-references: ` Phyllis J. Read and Bernard L. Witlieb, <i>The
+
+        references: ` Phyllis J. Read and Bernard L. Witlieb, <i>The
                 Book of Women's Firsts</i> (1992); &#8220;Changing the Face of Medicine&#8221;
             National Library of Medicine web site. <br>
             <a class='indent'
@@ -138,7 +139,8 @@ deathLocation: "Cambridge, Massachusetts",
             the corner of Walden and Garden streets, was dedicated to Zelma Olivia Evelyn
             and her late husband, Frank Louis Evelyn, on June 13, 2009. They had lived at 300 Walden Street
             for many years.`,
-references: ` <i>Cambridge Chronicle, </i>January 20, 2005.<br>
+
+        references: ` <i>Cambridge Chronicle, </i>January 20, 2005.<br>
             Cambridge Public Library <i>Annual Report</i> FY99.
             <br>Image from <i>The Boston Globe</i>, Aug. 17, 2011.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
@@ -225,7 +227,8 @@ deathLocation: "",
             and has been a part of the Cambridge Committee to Raise the Minimum Wage.<br><br>
             Watch some <a href="https://bostonlocaltv.org/catalog/BPL_HAEN4MXSID7PQAV"> video footage of the 888 Memorial Drive event</a>
             from the early 1970's on WHDH TV, `,
-references: `
+
+        references: `
             Tess Ewing staff biography (autobiographical statement), College of Public and
             Community Service, UMass Boston.
             <br>
@@ -299,7 +302,8 @@ deathLocation: "Cambridge, Massachusetts",
         School of Graduate Biomedical Sciences and a scholarship in her name.
 
            `,
-references: `
+
+        references: `
         Obituary from <i>The Boston Globe</i>, June 1943.<br>
         Photo Source NIH US National Library of Medicine, Public Domain.<br><br>
 
@@ -377,7 +381,8 @@ deathLocation: "Lynn, Massachusetts",
             a volunteer</a> </i>
 
            `,
-references: `
+
+        references: `
         <i>The Boston Globe</i>, Dec. 13, 1963.<Br>
         <i>Cambridge City Directory</i>, 1944.<Br>
         Naturalization records Sept. 26, 1931.<Br>

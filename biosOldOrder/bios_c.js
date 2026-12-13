@@ -50,6 +50,7 @@ c_bios = [
             relocated to the Margaret Fuller House at 71 Cherry Street.
             `,
         otherNotes: "",
+        
         references: `<i>George Wright Collection</i> at the Cambridge Historical
             Society<br>37th
             Annual Report of Cambridge Social Union.
@@ -142,6 +143,7 @@ c_bios = [
             part of MWSA and appears to have been the forerunner of the Cambridge League
             of Women Voters, formed after women's votes were secured nationally.`,
         otherNotes: "",
+        
         references: ` Schlesinger Library Archive finding aids for the
             Cambridge Political Equality Association and for Grace A Johnson.<br>
                <i>The Cambridge Tribune</i>,  30 January 1909.<br>
@@ -224,6 +226,7 @@ c_bios = [
             held at Smith College and include student transcripts and faculty reports as
             well as other documents and exhibitions.`,
         otherNotes: "",
+        
         references: `Dorothy May Anderson, <i>Women, Design and the
                 Cambridge School</i>. Cambridge School of Architecture and Landscape Architecture
             records at Smith College 
@@ -327,6 +330,7 @@ c_bios = [
             on her subject.
             `,
         otherNotes: "",
+        
         references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
             Marilyn and Joy Harvey. <i>Biographical Dictionary of Women Scientists</i>,
             (2000).<br>
@@ -435,6 +439,7 @@ c_bios = [
           
           `,
         otherNotes: "",
+        
         references: `Marion Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             Little Brown (1997).<br>
             Cambridge Public Library &#8220;Penwomen of Cambridge Past: Biographies
@@ -507,6 +512,7 @@ c_bios = [
             in the city and contributed a &#8220;Cantabrigia free bed&#8221; to the Cambridge
             Hospital.`,
         otherNotes: "",
+        
         references: `
             <i>27th Annual report of Cambridge Social Union</i> October 31, 1889, p 12,
             (see George Wright Collection at The Cambridge Historical Society).
@@ -586,6 +592,7 @@ c_bios = [
             1974, Female Liberation disbanded as a result of conflicts between members who
             belonged to the Socialist Workers Party and the majority who did not. `,
         otherNotes: "",
+        
         references: ` Cell 16 archives, Northwestern Library, Women's
             Movement Archives.Files include administrative files and artwork of the magazines
             as well as copies of <i>The Second Wave</i>.
@@ -666,6 +673,7 @@ c_bios = [
             Her final book, <i>The Academic Achievement Challenge: What Really Works in
                 Classrooms</i>, was published after her death in 2000.`,
         otherNotes: "",
+        
         references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
             <a
                 href="http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html" >http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html</a><br>
@@ -749,6 +757,7 @@ c_bios = [
             </blockquote>
             `,
         otherNotes: "",
+        
         references: ` <i>Boston</i> <i>Globe</i>, May 19, 1994.
             
         <br>Wikipedia entry:<br>
@@ -861,6 +870,7 @@ c_bios = [
             The papers of Julia
             Child (1920-1993) are in the Schlesinger Library at Radcliffe. `,
         otherNotes: "",
+        
         references: ` Schlesinger Library, Julia Child collection guide.<br>
             <i>Treasury of Women's Quotations</i> by Carolyn Warner, Prentice Hall,
             Englewood Cliffs, NJ, 1992.<br>
@@ -936,6 +946,7 @@ c_bios = [
             and became independent with a Rockefeller Foundation grant.<br>
             `,
         otherNotes: "",
+        
         references: `Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:<br>
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf
@@ -1009,6 +1020,7 @@ c_bios = [
             and much of the menu.
             `,
         otherNotes: "",
+        
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
@@ -1088,6 +1100,7 @@ c_bios = [
           
             `,
         otherNotes: "",
+        
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -1172,6 +1185,7 @@ c_bios = [
             a number of companies including Curtis Realty, Inc., Cober Realty Inc., Hemenway
             Investment Co., Melrose Realty Co. Inc., and the Strathcona Realty Trust.`,
         otherNotes: "",
+        
         references: `
             Charles M. Sullivan, <i>Old Cambridge </i>manuscript. MIT press.<br>
             Jacob Rader Marcus, The American Jewish Woman, 1654-1980 (1981) p. 117.<br>
@@ -1272,6 +1286,7 @@ c_bios = [
             are held in the Radcliffe College archives in Schlesinger Library 
             `,
         otherNotes: "",
+        
         references: `<i>Notable American Women, Modern Period</i><br>
             Ada Louise Comstock papers, Smith College.<br>Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Ada_Comstock">https://en.wikipedia.org/wiki/Ada_Comstock</a>
@@ -1368,6 +1383,7 @@ c_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` 
             Vermont Women's History Project, Vermont Historical Society<br> The painted portrait is listed as &#8220;Lucy
             Ainsworth Cooke.&#8221;.<br>
@@ -1450,6 +1466,7 @@ c_bios = [
             in December 2006.
             `,
         otherNotes: "",
+        
         references: ` &#8220;Sister Rose Marie Cummins&#8221;, Environmental
             Quality Commission Earth Day, Earth Day 2006.<br> 
            
@@ -1560,6 +1577,7 @@ c_bios = [
             Danny Kaye Humanitarian Award for this work. <br>
             `,
         otherNotes: "",
+        
         references: `
             <i>Cambridge Chronicle</i>. Sept 6, 2000.<br>
             hollywood.com.<br>
@@ -1635,6 +1653,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         
             `,
         otherNotes: "",
+        
         references: `
       
         Crossley's webpage:<Br>
@@ -1712,6 +1731,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         Tribute Archive obituary:<Br>
        <a class="indent" href="https://www.tributearchive.com/obituaries/32751383/faith-chase">https://www.tributearchive.com/obituaries/32751383/faith-chase</a><Br>

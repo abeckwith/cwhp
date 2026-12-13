@@ -57,6 +57,7 @@ j_bios = [
             life. She is buried in Mount Auburn Cemetery.
             `,
         otherNotes: "",
+        
         references: ` <i>Incidents in the Life of a Slave Girl, Written
                 by
                 Herself </i>(London 1861) reprinted as <i>Harriet Jacobs, Incidents in the
@@ -169,6 +170,7 @@ j_bios = [
             <br><br>She died at home on 14 May 1902 age 89 years and was buried at Mount
             Auburn Cemetery. `,
         otherNotes: "",
+        
         references: `<i>Virtual American Biographies</i> <br>
        http://www.famousamericans.net/sarahspraguejacobs (no longer available)<br>
             <i>Appleton's Encylcopedia of American Biography</i> (1888)
@@ -267,6 +269,7 @@ j_bios = [
             Centennial Congress and after the Second World War, she supported the United
             Nations.`,
         otherNotes: "",
+        
         references: ` Grace A Johnson papers, Schlesinger Library, Radcliffe
             Institute. <br>http://oasis.lib.harvard.edu/oasis/deliver/~sch01027 (no longer available)<br>
         
@@ -353,6 +356,7 @@ j_bios = [
             of directors from 1951. Some of her correspondence and information about her
             early life is in the Schlesinger Library in the Palache family papers.`,
         otherNotes: "",
+        
         references: `
             Palache family papers, Schlesinger Library, finding guide.<br>
             &#8220;A P. Jones&#8221; <i>New York Times</i> obituary June 13, 1989.<br>
@@ -414,6 +418,7 @@ j_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         <i>The Cambridge Chronicle</i>, Volume 167, Number 44, 29 August 2013<br><Br>
         Wikipedia page:

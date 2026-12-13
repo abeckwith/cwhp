@@ -51,6 +51,7 @@ h_bios = [
             Art. The Curtis family papers, in the Schlesinger Library, include some material
             written by her mother. `,
         otherNotes: "",
+        
         references: `
             Charles Hopkinson collection, Smithsonian Archives of American Art.<br>
             Papers, 1797-1991 of the Curtis family, Schlesinger Library<i>.<br>
@@ -125,6 +126,7 @@ h_bios = [
             national and local groups and to support liberal causes. She was awarded many
             honorary degrees in her retirement years.`,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
          Barbara
             Sicherman. <i>Alice Hamilton M.D.: A life in Letters</i>. Harvard University
@@ -204,6 +206,7 @@ h_bios = [
              "Hamilton had become an icon for women in science and technology, especially in the few years since a 
              now-famous photo, showing her next to a printout of her MIT team's Appolo code, began circulating online.</blockquote>  `,
         otherNotes: "",
+        
         references: ` Earlham College press release March 4, 2005; NASA
             Office of Logic Design &#8220;About Margaret Hamilton.&quot;.<br> 
             <a class='indent'
@@ -273,6 +276,7 @@ h_bios = [
             of whom died tragically; 10 grandchildren, and 2 great-grandchildren.<br>
             `,
         otherNotes: "",
+        
         references: ` Oral interview by Sarah Boyer.
         <br><i>The Cambridge Chronicle</i>, 7 January 1999.
 
@@ -370,6 +374,7 @@ h_bios = [
             Her new book, <i>Truth and Repair: How Trauma Survivors Envision Justice</i>, was published
             in March, 2023. `,
         otherNotes: "",
+        
         references: `
             Harry Kreisler, &quot;Conversations with History Interview with Judith Lewis
             Herman,&quot; at Berkeley.edu.<br>
@@ -446,6 +451,7 @@ h_bios = [
             Columbia University, Union Theological Seminary, Archive of Women in Theological
             Scholarship. `,
         otherNotes: "",
+        
         references: ` <i>The Witness</i> magazine Monday, July 15,
             2002.<br>
              <i>Cambridge Chronicle</i>, June 5 2002. 
@@ -529,6 +535,7 @@ h_bios = [
             with WEH, 1950&#8221; with a letter from Agnes Hocking concerning the history
             of the Shady Hill School.`,
         otherNotes: "",
+        
         references: ` Finding aid and list of archives, William Ernest Hocking papers, Houghton
             Library Harvard University.<br>
             Image used wth permission from Shady Hill School: <br>
@@ -603,6 +610,7 @@ h_bios = [
             for defamation. 
             `,
         otherNotes: "",
+        
         references: `Lucius R.Paige. <i>A History of Cambridge 1630
                 -1877 with a Genealogical Register</i> Boston, Cambridge 1877, 856-863.<br>
                 <i>The Cambridge Chronicle</i>, 7 October 1937.
@@ -711,6 +719,7 @@ h_bios = [
             She was living at 19 Jay Street in Cambridge at the time of her death.
             `,
         otherNotes: "",
+        
         references: `<i>The Unruly Voice: Rediscovering Pauline Elizabeth
                 Hopkins</i>. Ed. John C. Gruesser. Urbana: U of Illinois P, 1996. <br>
                 Cambridge
@@ -793,6 +802,7 @@ h_bios = [
             Institute Library archives. Twelve letters to Franz Boas are in American Philosophical
             Society Boas collection (Philadelphia).`,
         otherNotes: "",
+        
         references: ` Horsford family papers, Rensselaer Polytechnic
             Institute Library.<br>
             <i>Cambridge Chronicle</i>, July 2, 1998.<br>
@@ -940,6 +950,7 @@ h_bios = [
             Mount Auburn Cemetery, Cambridge.
             `,
         otherNotes: "",
+        
         references: `
         Photo by Florence Maynard, courtesy
             MIT Museum. <br>
@@ -1073,6 +1084,7 @@ h_bios = [
         
         `,
         otherNotes: "",
+        
         references: ` 
         Interview with Audrey Huang, April 2, 2025.<br>
         <i>Belmont Voice</i> article, Oct. 13, 2024.<br>
@@ -1169,6 +1181,7 @@ h_bios = [
         on bioethics.
             `,
         otherNotes: "",
+        
         references: ` Benjamin F. Shearer and Barbara Smith Shearer <i>Notable
                 Women in the Life Sciences</i>. Westport CN 1996.; R. Hubbard and E. Wald.<br>
             &#8220;George Wald Memorial Talk&#8221; in <i>Rhodopsin and Photransduction</i>,
@@ -1261,6 +1274,7 @@ h_bios = [
 
 `,
         otherNotes: "",
+        
         references: `<i>Notable American Women, Modern Period</i>;
             <i>Encyclopedia Britannica</i>, <i>Wikipedia</i>.<br>
             Image from wikipedia:<br>
@@ -1389,6 +1403,7 @@ h_bios = [
             be long remembered with deep admiration by those of us who were privileged to
             have known her.&#8221;`,
         otherNotes: "",
+        
         references: ` 
          Photo courtesy of the Hurd family.
        <br>Marjorie Hurd Papers, Schlesinger Library, Radcliffe
@@ -1454,6 +1469,7 @@ h_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           <i>Cambridge City Directory</i>, 1894.
         
@@ -1558,6 +1574,7 @@ h_bios = [
                 <Br><br>
 `,
         otherNotes: "",
+        
         references: ` 
         <i>Our Army Nurses : Unteresting Sketches and Photographs of Over One Hundred
         of the Noble Women Who Served in Hospitals and on Battlefields During Our Late Civil War,
@@ -1625,6 +1642,7 @@ h_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         Cambridge Day Aug. 25, 2026: <br>
         <a class="indent" href="https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/">https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/</a>
@@ -1708,6 +1726,7 @@ h_bios = [
          <i>Biographical Dictionary of Women in Science</i>, which profiled over 3,000 women scientists in two volumes.
         `,
         otherNotes: "",
+        
         references: `
         2026 <i>Correspondence from Sarah Burks</i>, Cambridge Historical Commission.<br>
         <i>The Cambridge Chronicle</i>, 29 June 1944, 5 October 1944, 16 June 1955.<Br>

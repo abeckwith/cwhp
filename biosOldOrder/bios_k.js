@@ -49,6 +49,7 @@ k_bios = [
             architectural firm of McKim, Mead &amp; White.
             `,
         otherNotes: "",
+        
         references: `
             Cambridge Vital Records; City of Cambridge Annual
             Reports.<br>
@@ -141,6 +142,7 @@ k_bios = [
             She retired from MIT as professor <i>emerita</i> in 1994. Her papers are at
             MIT Library archives. `,
         otherNotes: "",
+        
         references: `<i> Notable Women in the Physical Sciences</i>.
             Benjamin F. Shearer and Barbara S. Shearer (eds). Westport, CN,. 1997<br>
              Interview,
@@ -253,6 +255,7 @@ k_bios = [
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
         `,
         otherNotes: "",
+        
         references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
         15 October 1998.<br>
 
@@ -328,6 +331,7 @@ k_bios = [
         you are intested in helping to tell the stories of Cambridge women like Leslee Klein, consider <a href="nominations.html">joining us as a volunteer</a>.
         </i>`,
         otherNotes: "",
+        
         references: `
         Bell-O'Dea obituary:<Br>
         <A class="indent" href="https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy">https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy</a>

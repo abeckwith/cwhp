@@ -53,6 +53,7 @@ a_bios = [
         Service, and Joan Carrington. In 1946, she married Paul Ackermann, a Boston
         University professor of German, who died in 2011.
             `,
+        
         references: `The Political Graveyard: Index to Politicians:<br>
         <a class='indent' href="https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN"
         >https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN</a>
@@ -143,6 +144,7 @@ a_bios = [
             Episcopal Church and edited a journal <i>Literary World</i>. Her grandfather, Jacob Abbott,
             was a friend of Longfellow and a writer of children's stories.  
         `,
+        
         references: ` University of New Hampshire special collections
             biographical note<br>
             Review of Abbott's autobiography in <i>Time Magazine</i>, Oct 05, 1936.<br>
@@ -254,6 +256,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             of California, San Diego.
 
             `,
+        
         references: ` <i>The Boston Globe</i>, Jun. 27, 1999.
         <br><i>New York Times</i> June 27, 1999.<br>
             Samuel Beckett Collection, University of Texas, Austin.
@@ -348,6 +351,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             died in 1907 at the age of seventy-five."
 
             `,
+        
         references: ` <i>Notable American Women</i> (1609-1950) Vol
             I. <br>
             <i>Dictionary of American Biography</i>, 1928.
@@ -429,6 +433,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             Albright taught Italian-American studies courses
             at Harvard University Extension School for several years. She is married to attorney Birge Albright
             and lives in Cambridge.`,
+        
         references: `Wikipedia entry for Carol Bonomo Albright:<br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Carol_Bonomo_Albright">https://en.wikipedia.org/wiki/Carol_Bonomo_Albright</a>
 
@@ -502,6 +507,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
              983 Memorial Drive. 
 
             `,
+        
         references: ` <i>The Boston Globe</i>, Mar. 11, 2001.
         <br><i>New York Times</i>,
             (paid notice) Mar. 7, 2001.<br>
@@ -564,6 +570,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             of Cambridge.
 
             `,
+        
         references: ` <i>Cambridge Chronicle</i>, Feb. 18, 2000.
         <br>Paid death
             notice of Judge Bailey Aldrich, September 29, 2002.
@@ -643,6 +650,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         feminist women poets in the 1980s.
 
         `,
+        
         references: `
         <br>
         Judith Rosen, "Alice James Books at 30", <i>Publishers Weekly</i>,
@@ -736,6 +744,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             died.
 
             `,
+        
         references: `<i>The Boston Globe</i>, Sept. 9, 2009.
         <br>Image from <i>The Boston Globe</i>, Sept. 9, 2009.<br>
             <i>Massachusetts, Death Index</i>, 1970-2003.<br>
@@ -819,6 +828,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         Her second husband was Bill Cunningham, who was also (and continues to be) a fierce housing advocate
         and the two of them worked together on housing issues in Cambridge. 
 `,
+        
         references: `
             <i>Cambridge Chronicle</i>, April 15, 1993,  Sept 10, 1998.
 
@@ -892,6 +902,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         measurement that talks about preservation and replenishment of the environment as an indicator."</blockquote>
 
             `,
+        
         references: `Cambridge Energy Alliance bio:<br>
         <a class='indent' href="https://masspeaceaction.org/mapaef-board/">https://masspeaceaction.org/mapaef-board/</a>
             <br>
@@ -956,6 +967,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         
         Dominga died at home in Cambridge after a brief illness at the age of 95.
             `,
+        
         references: ` <i>Cambridge Chronicle</i>, Nov. 17, 1999.<br>
         <i>Ancestry.com</i> Naturalization records.<br>
         <i>U.S. Census</i> records.<br>
@@ -1034,6 +1046,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         makes sense no matter what the circumstances for those with the right attitude.&#8221; 
 
             `,
+        
         references: ` &#8220;Palliative Care&#8221;, <i>Religion and Ethics Newsweekly</i>,
         PBS Episode 245, July 9, 1999.<br>
         <a class='indent'
@@ -1153,6 +1166,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             and University where she taught for 30 years. 
 
             `,
+        
         references: ` Based on a personal interview by Sandra Pullman,
             2003.<br>Further information from Jewish Women's Archive &#8220;Women who
             Dared&#8221; exhibit online.<br>
@@ -1225,6 +1239,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             work, the volunteers have received a variety of awards for public service.
 
             `,
+        
         references: `Summary based on personal interview by Sandra Pullman,
             2003.<br>
         `,
@@ -1337,6 +1352,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             on Putnam Avenue, before moving to Jefferson Park.
 
             `,
+        
         references: `Jefferson Park Tenant Task Force/Information
             from Mary Russell.<br>
             Cambridge City Council meeting notes:<br>
@@ -1417,6 +1433,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             Louise's father George Azevedo was a Korean War veteran and house painter.
 
             `,
+        
         references: `<i>Cambridge Chronicle</i>, June 7, 1973 & October 2, 2000 & May 4, 2006.<br>
         <i>Cambridge City Directory</i>, 1972.
         <i>U.S. Census</i>, 1950
@@ -1497,6 +1514,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
     
         `,
+        
         references: `
         <i>The Boston Globe</i>, obituary, September 8, 2013, page B9.<br>
         <i>The Cambridge Chronicle</i>, 26 June 2002.
@@ -1630,6 +1648,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
        
     
         `,
+        
         references: `
         Kendall Square weekly <i>Fax</i>, 10 November 1987, 11 April 1989.<br>
         <i>Barnard College Yearbook</i>, 1973<br>
@@ -1778,6 +1797,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
     
         `,
+        
         references: `
         <i>The Hartford Courant</i>, 19 Oct 1934<Br>
         <i>The Cambridge Chronicle</i>, 15 May 1986, 25 February 1999, 25 March 1999, 29 July 2004.<br>
@@ -1838,6 +1858,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             If you are intested in helping to tell the stories of Cambridge women like Sonia Andujar, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
+        
         references: `
        Mel King Institute:<Br>
        <a class="indent" href="https://www.melkinginstitute.org/sonia-andujar-spotlight">https://www.melkinginstitute.org/sonia-andujar-spotlight</a>

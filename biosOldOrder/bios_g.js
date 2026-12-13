@@ -40,6 +40,7 @@ g_bios = [
             her 90th birthday at the church where she was the oldest member. At her death,
             the City of Cambridge memorialized her passing.`,
         otherNotes: "",
+        
         references: ` Oral interview by Sarah Boyer.<br>
         <i>City of Cambridge
             vital statistics</i>, Cambridge City Clerk's office.<br>
@@ -117,6 +118,7 @@ g_bios = [
             emphasized historical events from the period of the Revolutionary War.
             `,
         otherNotes: "",
+        
         references: `Moss, Elizabeth. <i>Domestic Novelists in the Old
                 South</i>. Louisiana: Louisiana State University Press, 1992.
                 <br> Haberly, David.
@@ -214,6 +216,7 @@ g_bios = [
             Women&rsquo;s Center. Elizabeth and Freada collaborated with the Feminist Alliance Against Rape which
             published national bi-monthly newsletters.`,
         otherNotes: "",
+        
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019:<br>
            <a class='indent'
@@ -311,6 +314,7 @@ g_bios = [
             American Poets and in the fall of 2003, she was designated the twelfth Poet
             Laureate Consultant in Poetry at the Library of Congress. `,
         otherNotes: "",
+        
         references: `
             <br>
             &quot;Louise Gluck&quot; The Academy of American Poets &#8211; Louise Gluck&quot;
@@ -443,6 +447,7 @@ g_bios = [
             commentary was mounted at the Griffin Museum of Photography on May 12, 2009.
             `,
         otherNotes: "",
+        
         references: `
             Obituary, <i>The Boston Globe</i>, , May 14, 2008. <br>
             Bryan Marquard. &#8220;Miriam Goodman, 69; poet also nurtured others' art&#8221;
@@ -541,6 +546,7 @@ g_bios = [
             The event was organized by Kathleen E. LeMieux, who is currently writing a biography
             of Alice Bache Gould for publication. `,
         otherNotes: "",
+        
         references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
             Alice Bache Gould'papers Guidie to the Collection.<br>
             &#8220;Alice in Seville&#8221; Time magazine July 7, 1952.<br>
@@ -669,6 +675,7 @@ g_bios = [
             <br><Br>
             Watch a <a href="https://bostonlocaltv.org/catalog/V_B8UZAUZIDWD0OLN">1988 WGBH <i>10 O'Clock News</i></a> piece with Graham.`,
         otherNotes: "",
+        
         references: `
             Graham and Parks Alternative School web site<br>
             <i>Metropolis Magazine</i>, Harvard inc., 2001.<br>
@@ -766,6 +773,7 @@ g_bios = [
             her entire career and life to helping others, especially women, African Americans and fellow
             Cantabrigians.</span>`,
         otherNotes: "",
+        
         references: `
             <span >Graves, Helen. &ldquo;Second Time Around
                 is Sweet For Renae Gray,&rdquo; </span>Boston Herald, 3/1/2008, <a
@@ -891,6 +899,7 @@ g_bios = [
             Mrs. Green died February 10, 2012 at the age of
             99. `,
         otherNotes: "",
+        
         references: `
             Cambridge <i>Tab</i> Feb. 25, 1999.<br>
             <i>4word</i> article, November 2003, &quot;A Conversation with Suzanne Revaleon
@@ -950,6 +959,7 @@ g_bios = [
             
             `,
         otherNotes: "",
+        
         references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
@@ -1013,6 +1023,7 @@ g_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           
         
@@ -1070,6 +1081,7 @@ g_bios = [
         </center>
 `,
         otherNotes: "",
+        
         references: ` 
           
         
@@ -1164,6 +1176,7 @@ g_bios = [
 
 `,
         otherNotes: "",
+        
         references: ` 
           Oral interview by Anthony Beckwith, December 8, 2025.<br>
         MIT Black History article: <br>
@@ -1274,6 +1287,7 @@ g_bios = [
 
 `,
         otherNotes: "",
+        
         references: ` 
             Clipping of Wright and Mary Louise Goodhue courtesy of Riverside Church Archives.<Br>
        
@@ -1357,6 +1371,7 @@ g_bios = [
         Gifford lived at 15 Hilliard Street, just outside of Harvard Square.
 `,
         otherNotes: "",
+        
         references: ` 
         <i>The Cambridge Tab</i>, 1 December 1982.<br>
         <i>The Cambridge Chronicle</i>, 1 December 1983.<br>

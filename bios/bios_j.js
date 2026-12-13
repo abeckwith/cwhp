@@ -49,7 +49,8 @@ deathLocation: "Washington, DC",
             her
             life. She is buried in Mount Auburn Cemetery.
             `,
-references: ` <i>Incidents in the Life of a Slave Girl, Written
+
+        references: ` <i>Incidents in the Life of a Slave Girl, Written
                 by
                 Herself </i>(London 1861) reprinted as <i>Harriet Jacobs, Incidents in the
                 Life of a
@@ -158,7 +159,8 @@ deathLocation: "Cambridge, Massachusetts",
             
             <br><br>She died at home on 14 May 1902 age 89 years and was buried at Mount
             Auburn Cemetery. `,
-references: `<i>Virtual American Biographies</i> <br>
+
+        references: `<i>Virtual American Biographies</i> <br>
        http://www.famousamericans.net/sarahspraguejacobs (no longer available)<br>
             <i>Appleton's Encylcopedia of American Biography</i> (1888)
             <br><i>Cambridge
@@ -254,7 +256,8 @@ deathLocation: "Cambridge, Massachusetts",
             <br><br>In 1940, she represented Massachusetts before the Woman's
             Centennial Congress and after the Second World War, she supported the United
             Nations.`,
-references: ` Grace A Johnson papers, Schlesinger Library, Radcliffe
+
+        references: ` Grace A Johnson papers, Schlesinger Library, Radcliffe
             Institute. <br>http://oasis.lib.harvard.edu/oasis/deliver/~sch01027 (no longer available)<br>
         
             <i>Cambridge City Directory</i>, 1896.
@@ -337,7 +340,8 @@ deathLocation: "Mount Kisco, New York",
             the North Salem Planning Board. She also served on the Bryn Mawr College board
             of directors from 1951. Some of her correspondence and information about her
             early life is in the Schlesinger Library in the Palache family papers.`,
-references: `
+
+        references: `
             Palache family papers, Schlesinger Library, finding guide.<br>
             &#8220;A P. Jones&#8221; <i>New York Times</i> obituary June 13, 1989.<br>
             Photograph of Alice Palache and Katharine Hepburn at Bryn Mawr in the 1920s,
@@ -396,7 +400,8 @@ deathLocation: "",
             If you are intested in helping to tell the stories of Cambridge women like Gish Jen , <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         <i>The Cambridge Chronicle</i>, Volume 167, Number 44, 29 August 2013<br><Br>
         Wikipedia page:
         <Br><a class="indent" href="https://en.wikipedia.org/wiki/Gish_Jen">https://en.wikipedia.org/wiki/Gish_Jen</a>

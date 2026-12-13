@@ -53,7 +53,8 @@ deathLocation: "Burley, England",
         sportsmanship. She did not retire until she was 94.
 
             `,
-references: ` Phyllis J. Read and Bernard L. Witlieb <i>The
+
+        references: ` Phyllis J. Read and Bernard L. Witlieb <i>The
                 Book of Women's Firsts</i>, 1992.<br>
             Wikipedia (online encyclopedia) <a
                 href="http://en.wikipedia.org/wiki/Constance_M._K._Applebee" >http://en.wikipedia.org/wiki/Constance_M._K._Applebee</a>;<br>
@@ -122,7 +123,8 @@ deathLocation: "",
             as spokesperson for the US attorney's office in Manhattan, appearing regularly
             in New York press reports.<br>
             <br>As of 2025, Megan was working for the U.S. Attorney's Office for the Southern District of Ohio `,
-references: ` Personal interview by Sandra Pullman, 2003
+
+        references: ` Personal interview by Sandra Pullman, 2003
                 <br>Megan Gaffney Painter's LinkedIn profile
         `,
 categories: ["Community Leader"],
@@ -186,7 +188,8 @@ deathLocation: "Brookline, Massachusetts",
              Their insidious designs were buried with them for a long period..."
             </blockquote>
             `,
-references: `<i>Notable American Women</i>; <i>Cambridge
+
+        references: `<i>Notable American Women</i>; <i>Cambridge
                 Chronicle</i> 12-13-00<br>Image from wikipedia
                 <br>"A summary history of New-England: from the first settlement at Plymouth, to the acceptance of the federal Constitution", Hannah Adams, 1799. Access 
                 this book online here: <a href="https://archive.org/details/summaryhistoryof00adamrich/mode/2up">
@@ -253,7 +256,8 @@ deathLocation: "Boston, Massachusetts",
             performances. <br><br>She suffered from cancer and finally retired permanently from
             the stage in 1874. Two years later she died of pneumonia and was buried in Mt
             Auburn Cemetery, Cambridge. `,
-references: `<i> American Women: 1500 Hundred Biographies</i>,
+
+        references: `<i> American Women: 1500 Hundred Biographies</i>,
             Frances E. Willard and Mary A. Livermore (eds.), Volume I, (1897)<br><i>Notable
                 American Women</i> (1950)<br><i>Encyclopedia Americana</i>, 1995<br>
 Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en.wikipedia.org/wiki/Charlotte_Cushman</a>
@@ -309,7 +313,8 @@ deathLocation: "",
             regional ballet companies nationwide, staged many classical ballets, and served
             as the artistic director of a number of ballet companies, and most recently
             served as artistic director of the New York International Ballet Competition.`,
-references: `
+
+        references: `
             Phyllis J. Read and Bernard L. Witlieb <i>The
                 Book of Women's Firsts,</i> 1992.<br>
             Carolyn Warner,<i>Treasury of Women's Quotations,</i> 1992<br>New York
@@ -376,7 +381,8 @@ deathLocation: "Wintrhop, Massachusetts",
              A plan of her thesis illustration for a Fine Arts building
             is on the MIT web site. 
             `,
-references: `
+
+        references: `
             <i>Notable American Women: Modern Period</i><br>
             Sarah Allaback, <i>The First American Women Architects</i>. University of
             Illinois Press, 2008 <br>
@@ -448,7 +454,8 @@ deathLocation: "Boston, Massachusetts",
             sanitation. <br><br>She published two widely cited books, <i>The Chemistry of Cooking
                 and Cleaning</i> (1882) and <i>Air Water and Food from a Sanitary Point of
                 View</i> (1900). `,
-references: ` <i>Notable American Women</i> Vol 3; Ogilvie,
+
+        references: ` <i>Notable American Women</i> Vol 3; Ogilvie,
             Marilyn and Joy Harvey <i>Dictionary of Women Scientists </i>(2000); Ancker,
             Jessica Scalzi, <i>Domesticity, Science, and Social Control: Ellen Swallow
                 Richards and the New England Kitchen</i> (1987).<br>

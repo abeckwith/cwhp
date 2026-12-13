@@ -30,6 +30,7 @@ w_bios = [
             in recognition of her life and achievements on April 2, 2001.<br>
             `,
         otherNotes: "",
+        
         references: ` <i>City Council resolution</i>, April 2, 2001.<br>
         <i>Cambridge Chronicle</i>, November 1, 1924.<br>
         <I>The Boston Globe</i>, May 30, 1946.<br>
@@ -117,6 +118,7 @@ w_bios = [
             on International Women's Day, March 8, 2012.
             `,
         otherNotes: "",
+        
         references: `
             Obituary <i>The Boston Globe</i>, January 5, 2010.<br>
             Family information.<br>
@@ -292,6 +294,7 @@ w_bios = [
         </p>
         `,
         otherNotes: "",
+        
         references: `
        
             Personal Interview by Sandra Pullman, January 2003.<br>
@@ -378,6 +381,7 @@ w_bios = [
             died at home in 1948, aged 86 years. 
        `,
         otherNotes: "",
+        
         references: `
     Image frp, the Cambridge Tribune, March 31, 1923.<br>
             St. Lawrence University website, 
@@ -468,6 +472,7 @@ w_bios = [
             Wellesley College Archives.
             `,
         otherNotes: "",
+        
         references: ` <i>
             Appleton's Encyclopedia</i>.
             <br>
@@ -546,6 +551,7 @@ w_bios = [
             house was dedicated to Toni and Irvin Williams.<br>
             `,
         otherNotes: "",
+        
         references: `Photo courtesy of Toni Williams.
        
             <br>Oral interview by Sarah Boyer.<Br>
@@ -633,6 +639,7 @@ w_bios = [
             was written by by Ellen Miller, Ilse Heyman and Dorothy Dahl, and published
             in 2007 by iUniverse. It is available in bookstores.`,
         otherNotes: "",
+        
         references: ` Finding aid, The Window Shop Papers, Schlesinger
             Library, Radcliffe Institute<br> Eleanor Roosevelt, &#8220;My Day&#8221;, May 30,
             1950; Ellen Miller, Ilse Heyman, Dorothy Dahl<i>The Window Shop: Safe Harbor
@@ -696,6 +703,7 @@ w_bios = [
          
             `,
         otherNotes: "",
+        
         references: ` <i>An Historic Guide to Cambridge</i>, Appendix &#8220;Edward
             Winship&#8221;.<br>
             <i>Massachusetts Town and Vital Records</i>, 1620-1988 for Joanna Winship.<br>
@@ -783,6 +791,7 @@ w_bios = [
             of her in her late thirties, painted
             by John Singleton Copley, is held in the Metropolitan Museum of New York.`,
         otherNotes: "",
+        
         references: ` Mercy Otis Warren letters, Mass Historical Society.<br>
             Kate Davies., <i>Catharine Macaulay and Mercy Otis Warren: The Revolutionary
                 Atlantic and the Politics of Gender.</i> (New York: Oxford University Press,
@@ -869,6 +878,7 @@ w_bios = [
             died in 1988 and left her papers, as well as those of her sister and her father,
             to Schlesinger Library.`,
         otherNotes: "",
+        
         references: ` Ozeline (Pearson) Wise papers and biographical information, Schlesinger
             Library. <br>Ozeline (Pearson) Wise interview, <i>Black Women Oral History Project</i> of
             Schlesinger Library.<br>
@@ -949,6 +959,7 @@ w_bios = [
             retirement from the City Council, she worked at the Cambridge Housing Authority
             for many years. Her papers are held at Schlesinger Library, Radcliffe Institute.`,
         otherNotes: "",
+        
         references: ` <i>Cambridge Chronicle</i>, August 12,1999.
         <br>Schlesinger
             Library biography and guide to Pearl Katz Wise papers.<br>
@@ -1031,6 +1042,7 @@ w_bios = [
             
             <br><br>Alice Wolf lived at 48 Huron Avenue for more than 40 years. `,
         otherNotes: "",
+        
         references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
                 Wikipedia.com entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Wolf" >https://en.wikipedia.org/wiki/Alice_Wolf</a><br><br>
@@ -1102,6 +1114,7 @@ w_bios = [
             from 1971 to 1988 are held at Northeastern University Library.</p>
         `,
         otherNotes: "",
+        
         references: `Finding
             Aid, Northeastern University Library Archives; Annie Popkin Papers, Schlesinger
             Library; Central Square Women's Walking Tour.
@@ -1180,6 +1193,7 @@ w_bios = [
 
             `,
         otherNotes: "",
+        
         references: ` Dominique Tremblay, finding aid for the Women's
             Coffeehouse Records, prepared October 2006. Northeastern University Library.
            
@@ -1287,6 +1301,7 @@ w_bios = [
             Watch a <a href="https://bostonlocaltv.org/catalog/V_3YWDHR580M76IGB">1977 interview</a> about the Health Center.
             `,
         otherNotes: "",
+        
         references: `
             NOTE: The Women&rsquo;s Community Health Center archive is housed at Schlesinger Library, Radcliffe Institute.<br>
             <i>The Cambridge Chronicle</i>, 12 April 1979, 7 September 1981.
@@ -1361,6 +1376,7 @@ w_bios = [
             Law Collective. Radical Boston College law students met informally in a church in Boston&rsquo;s South End
             while another law collective was formed in Dorchester.&quot; `,
         otherNotes: "",
+        
         references: ` Written by Kimm Topping, printed in Mapping Feminist
             Cambridge guidebook, 2019:
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
@@ -1425,6 +1441,7 @@ w_bios = [
             as well as its library, is held in the Special Collections of the Library at
             Northeastern University, Boston.`,
         otherNotes: "",
+        
         references: `Special Collections, Northeastern University, Boston.
             Online guide.<br>
             The Women's History Tour of Cambridge.<br>
@@ -1541,6 +1558,7 @@ w_bios = [
         Below are more images of Lee Shee Wong's daughters:
           `,
         otherNotes: "",
+        
         references: `
         
         <i>Cambridge City Directory</i>, 1954.<br>
@@ -1644,6 +1662,7 @@ w_bios = [
         She is buried at Mt. Auburn Cemetery in Cambridge.
                 `,
         otherNotes: "",
+        
         references: `
        <i>The Cambridge Chronicle</i>, Volume 143, Number 50, 14 December 1989.<br><br>
         <i>Cambridge City Directory</i>, 1965. <br><Br>
@@ -1734,6 +1753,7 @@ w_bios = [
         <a href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">Mt. Auburn Cemetery website</a>.
                 `,
         otherNotes: "",
+        
         references: `
      
         Rice University CaMP Anthropology article:<Br>

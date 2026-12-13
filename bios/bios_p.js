@@ -50,7 +50,8 @@ deathLocation: "Cambridge, Massachusetts",
             in 1886 and named the Parsons Building in honor of Emily Elizabeth Parsons.
             After her death, her father published her correspondence detailing her experiences
             as a war nurse, <i>Memoir of Emily Elizabeth Parsons </i>(1880). `,
-references: `<i>Notable American Women</i> (1950).<br>
+
+        references: `<i>Notable American Women</i> (1950).<br>
         <i>Biographical
                 Dictionary of Women Scientists</i> (2000).<br>
                  <i>Fearless Purpose: Memoir of Emily Elizabeth Parsons</i>, Little Brown and Company, 1880:<br>
@@ -133,7 +134,8 @@ deathLocation: "Cambridge, Massachusetts",
             many years she was assistant to her neighbor, Philip Morrison, an atomic physicist
             and a peace activist, in his role as book editor of the <i>Scientific American</i>.
             She died in Cambridge at the age of ninety-five.`,
-references: `Avi Steinberg in <i>The Boston Globe</i>, July 19, 2005.<br>
+
+        references: `Avi Steinberg in <i>The Boston Globe</i>, July 19, 2005.<br>
             <i>Monthly Review</i>, December 1995.<br>
             <i>Cambridge City Directory</i>, 1968.<br>
             Photo credit: Alabama Holocaust Education Center, received from Steven Rasmussen, son of Lore May Rasmussen, a colleague of Fritz Pappenheim at Talladega College:
@@ -209,7 +211,8 @@ deathLocation: "Cambridge, Massachusetts",
             plates. She wrote an autobiography in 1984 in which she insisted that women
             needed to find a balance between their professional and home life. She died
             in 1979.`,
-references: `Cecilia Payne-Gaposchkin: <i>The Dyers Hand: An
+
+        references: `Cecilia Payne-Gaposchkin: <i>The Dyers Hand: An
                 Autobiography and Other Recollections.</i> Cambridge, UK: Cambridge University
             Press, 1984.<br>
             <i>Women's Book of Records and Achievement</i>, 1979. Phyllis J, Read
@@ -310,7 +313,8 @@ deathLocation: "Watertown, Massachusetts",
             
             <br><br>She died in Watertown
             in 1923 at the age of 87 and is buried in Mt. Auburn Cemetery.`,
-references: `
+
+        references: `
             Dolores Hayden, <i>The Grand Domestic Revolution: A History of Feminist Designs
                 for American Homes, Neighborhoods, and Cities</i> (Cambridge: MIT Press, 1981).<br>
             Norma P Atkinson. &#8220;An examination of the life and thought of Zina Fay
@@ -426,7 +430,8 @@ deathLocation: "Cambridge, Massachusetts",
             <br><br>In 1999, she was recognized
             by the Senior Volunteer Clearinghouse with an award in recognition of her volunteer
             work at the library.`,
-references: ` Oral interview by Sarah Boyer.<br>
+
+        references: ` Oral interview by Sarah Boyer.<br>
             &quot;A Century of Shalom &#8211; History: A History of the Organized Jewish
             Community in Cambridge,&quot;.<br>
             Image from legacy.com<br>
@@ -535,7 +540,8 @@ deathLocation: "Cambridge, Massachusetts",
         She was very outgoing and very feisty, an activist and an advocate, and she always had a smile on her face."
        </blockquote>
                 `,
-references: ` Oral interview with Peters' son, Matthew Peters.<br>
+
+        references: ` Oral interview with Peters' son, Matthew Peters.<br>
         Legacy.com written by Matthew Peters:<br>
          <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318">
         https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318</a> <br>
@@ -631,7 +637,8 @@ deathLocation: "Cambridge, Massachusetts",
         </blockquote>
                 
                 `,
-references: ` 
+
+        references: ` 
         Ohio State University remembrances:<Br>
         <a class='indent' href="https://u.osu.edu/chinoperlnotes/2013/12/10/rulan-chao-pian/">https://u.osu.edu/chinoperlnotes/2013/12/10/rulan-chao-pian/</a><Br>
         Images courtesy of Harvard Archives and CUHK digital repository.<br>
@@ -753,7 +760,8 @@ deathLocation: "Cambridge, Massachusetts",
 
                 
                 `,
-references: ` 
+
+        references: ` 
         Photos courtesy of Paula Paris<br>
             <i>U.S. Census</i>, 1950.<br>
         <i>U.S., Public Records Index</i>, 1950-1993, Volume 1.<br>
@@ -818,7 +826,8 @@ deathLocation: "",
         If you are intested in helping to tell the stories of Cambridge women like Eva Paddock, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
      a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         <i>The Cambridge Chronicle</i>, 6 February 1992 & 29 August 2013.<br><Br>
         JewishBoston.com:<Br>
             <a class="indent" href="https://www.jewishboston.com/events/philip-n-backstrom-jr-survivor-lecture-with-eva-paddock/">https://www.jewishboston.com/events/philip-n-backstrom-jr-survivor-lecture-with-eva-paddock/</a><Br><Br>
@@ -872,7 +881,8 @@ deathLocation: "Rockland, Maine",
               If you are intested in helping to tell the stories of Cambridge women like Chase, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         2016 Obituary on Legacy.com:<Br>
             <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/olive-pierce-obituary?id=16532236">https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/olive-pierce-obituary?id=16532236</a><Br>
         Cambridge Room photo collection:<Br>
@@ -962,7 +972,8 @@ deathLocation: "",
         Pastreich currently lives in North Carolina. She is proud of her sons, one of whom is the president of the SEIU Local 32BJ in New York City, with
         more than 180,000 members, and the other enforces mininum wage laws in San Francisco.
             `,
-references: `
+
+        references: `
         Phone interview with Ann Pastreich by Anthony Beckwith, November, 2026.<br>
         <i>City of Cambridge phone directory</i>, 1993, 2000.<br>
 

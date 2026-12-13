@@ -32,7 +32,8 @@ deathLocation: "",
             Sunday school and director of the choir. She was also a member of the Salvation Army Silver Threads. In 1993, Mrs. Gatherwright celebrated
             her 90th birthday at the church where she was the oldest member. At her death,
             the City of Cambridge memorialized her passing.`,
-references: ` Oral interview by Sarah Boyer.<br>
+
+        references: ` Oral interview by Sarah Boyer.<br>
         <i>City of Cambridge
             vital statistics</i>, Cambridge City Clerk's office.<br>
             <i>Cambridge Chronicle</i>, February 6, 2002.
@@ -107,7 +108,8 @@ deathLocation: "Washington, DC",
             a series of volumes through the 1850s. Her limited output in the 1860s and 1870s
             emphasized historical events from the period of the Revolutionary War.
             `,
-references: `Moss, Elizabeth. <i>Domestic Novelists in the Old
+
+        references: `Moss, Elizabeth. <i>Domestic Novelists in the Old
                 South</i>. Louisiana: Louisiana State University Press, 1992.
                 <br> Haberly, David.
             &#8220;Caroline Howard Gilman&#8221; for Unitarian Universalist Historical Society
@@ -202,7 +204,8 @@ deathLocation: "",
             course titled &ldquo;Rape and U.S. Institutions&rdquo; at the Women&rsquo;s School, located at the Cambridge
             Women&rsquo;s Center. Elizabeth and Freada collaborated with the Feminist Alliance Against Rape which
             published national bi-monthly newsletters.`,
-references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+
+        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019:<br>
            <a class='indent'
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -297,7 +300,8 @@ deathLocation: "Cambridge, Massachusetts",
             while teaching at Williams, Louise was elected a Chancellor of the Academy of
             American Poets and in the fall of 2003, she was designated the twelfth Poet
             Laureate Consultant in Poetry at the Library of Congress. `,
-references: `
+
+        references: `
             <br>
             &quot;Louise Gluck&quot; The Academy of American Poets &#8211; Louise Gluck&quot;
             Date accessed: 12/7/2005 <a
@@ -427,7 +431,8 @@ deathLocation: "Cambridge, Massachusetts",
             exhibition &#8220;After a Certain Age&#8221; featuring her photographs and her
             commentary was mounted at the Griffin Museum of Photography on May 12, 2009.
             `,
-references: `
+
+        references: `
             Obituary, <i>The Boston Globe</i>, , May 14, 2008. <br>
             Bryan Marquard. &#8220;Miriam Goodman, 69; poet also nurtured others' art&#8221;
             <i>The Boston Globe</i>, May 16, 2008.
@@ -523,7 +528,8 @@ deathLocation: "Simancas, Spain",
             international celebration in Madrid recognized Miss Gould's life and accomplishments.
             The event was organized by Kathleen E. LeMieux, who is currently writing a biography
             of Alice Bache Gould for publication. `,
-references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
+
+        references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
             Alice Bache Gould'papers Guidie to the Collection.<br>
             &#8220;Alice in Seville&#8221; Time magazine July 7, 1952.<br>
             Image from wikipedia.com:<br>
@@ -649,7 +655,8 @@ deathLocation: "Cambridge, Massachusetts",
             the recent redistricting of the Cambridge legislative seats.
             <br><Br>
             Watch a <a href="https://bostonlocaltv.org/catalog/V_B8UZAUZIDWD0OLN">1988 WGBH <i>10 O'Clock News</i></a> piece with Graham.`,
-references: `
+
+        references: `
             Graham and Parks Alternative School web site<br>
             <i>Metropolis Magazine</i>, Harvard inc., 2001.<br>
             <i>Cambridge City Directory</i>, 1972.<br>
@@ -743,7 +750,8 @@ deathLocation: "Cambridge, Massachusetts",
             84 Columbia Street at the time). Gray dedicated
             her entire career and life to helping others, especially women, African Americans and fellow
             Cantabrigians.</span>`,
-references: `
+
+        references: `
             <span >Graves, Helen. &ldquo;Second Time Around
                 is Sweet For Renae Gray,&rdquo; </span>Boston Herald, 3/1/2008, <a
                 href="https://www.bostonherald.com/2008/03/01/second-time-around-is-sweet-for-renae-gray/" >
@@ -866,7 +874,8 @@ deathLocation: "Cambridge, Massachusetts",
 
             Mrs. Green died February 10, 2012 at the age of
             99. `,
-references: `
+
+        references: `
             Cambridge <i>Tab</i> Feb. 25, 1999.<br>
             <i>4word</i> article, November 2003, &quot;A Conversation with Suzanne Revaleon
             Green&quot;.<br>
@@ -923,7 +932,8 @@ deathLocation: "",
             1979, the owners changed the business to Dirtworks, a cleaning company.
             
             `,
-references: `
+
+        references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -984,7 +994,8 @@ deathLocation: "Belmont, Massachusetts",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           
         
              `,
@@ -1039,7 +1050,8 @@ deathLocation: "Belmont, Massachusetts",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           
         
              `,
@@ -1131,7 +1143,8 @@ deathLocation: "",
         into a community and arts center.<br><br>
 
 `,
-references: ` 
+
+        references: ` 
           Oral interview by Anthony Beckwith, December 8, 2025.<br>
         MIT Black History article: <br>
         <a class='indent' href="https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965">https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965</a><br>
@@ -1239,7 +1252,8 @@ deathLocation: "Weymouth, Massachusetts",
 
 
 `,
-references: ` 
+
+        references: ` 
             Clipping of Wright and Mary Louise Goodhue courtesy of Riverside Church Archives.<Br>
        
         Find-a-Grave:<br>
@@ -1320,7 +1334,8 @@ deathLocation: "Cambridge, Massachusetts",
         </BLOCKQUOTE>
         Gifford lived at 15 Hilliard Street, just outside of Harvard Square.
 `,
-references: ` 
+
+        references: ` 
         <i>The Cambridge Tab</i>, 1 December 1982.<br>
         <i>The Cambridge Chronicle</i>, 1 December 1983.<br>
 

@@ -67,6 +67,7 @@ i_bios = [
             school. The Historical Commission holds a silhouette of her as a young woman.
             `,
         otherNotes: "",
+        
         references: ` &#8221;Miss Ireson's Fifty Years of Service&#8221;.
             Records of the First Class of the First State Normal School of Lexington Boston,
             1903 pp; 204-208; Files of the Historical Commission, Cambridge MA.

@@ -48,6 +48,7 @@ f_bios = [
             in 1998. The Cambridge Lavender Alliance awarded her a Community Recognition 
             Award in 2003, and CCTV recognized her with an award in 2008. `,
         otherNotes: "",
+        
         references: ` Personal information, biographical information 
             in Susan Fleischmann, &#8220;TV Station: How To Create An Award-Winning Public 
             Access Station&#8221;.<br> 
@@ -122,6 +123,7 @@ f_bios = [
           
   `,
         otherNotes: "",
+        
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
         <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
         <br>Ad listing:<i>The Cambridge Chronicle</i>, 21 March 1974.<br>
@@ -205,6 +207,7 @@ f_bios = [
       throughout
       her residency in the city.`,
         otherNotes: "",
+        
         references: ` Karma Kitaj <i>Women Who Could . . . and Did: 
       Lives of 26 Exemplary Artists and Scientists</i>. (2002).<br>
       Cynthia R. Daniels, &#8221;Between Fathers and Fetuses: The Social Construction of Male Reproduction 
@@ -292,6 +295,7 @@ f_bios = [
     in Concord.
   `,
         otherNotes: "",
+        
         references: ` 
     Nomination by Robin Hein<br>Source: Cambridge newspapers.<br>
     Image from picyrl.com:<br>
@@ -387,6 +391,7 @@ In
     serving the local community today, assisting over 1,500 people each year with 
     educational, support, outreach, and community services.`,
         otherNotes: "",
+        
         references: `<i>Notable American Women</i> (1607-1950) Vol 
     I.
     <br>Robert N Hudspeth, <i>The Letters of Margaret Fuller </i>Vol 1-V (1988).<br>
@@ -471,6 +476,7 @@ In
         not find a photograph of Goldie, but have included one of her daughter Elsie May Franks.
     `,
         otherNotes: "",
+        
         references: `
 
         <i>The Cambridge Chronicle</i>, 5 March 1910.<br>
@@ -550,6 +556,7 @@ In
          
     `,
         otherNotes: "",
+        
         references: `
         <i>The Boston Phoenix</i>, June 19, 1973.<br>
         <i>The Boston Globe</i>, Feb. 19, 1976, Oct 16, 1980,  April 27, 1991,  Sep 07, 1997.<br>

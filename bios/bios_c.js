@@ -42,7 +42,8 @@ deathLocation: "",
             the organization were
             relocated to the Margaret Fuller House at 71 Cherry Street.
             `,
-references: `<i>George Wright Collection</i> at the Cambridge Historical
+
+        references: `<i>George Wright Collection</i> at the Cambridge Historical
             Society<br>37th
             Annual Report of Cambridge Social Union.
             <br><i>4word</i>, October 2001.<br>
@@ -132,7 +133,8 @@ deathLocation: "",
             CPEA later became
             part of MWSA and appears to have been the forerunner of the Cambridge League
             of Women Voters, formed after women's votes were secured nationally.`,
-references: ` Schlesinger Library Archive finding aids for the
+
+        references: ` Schlesinger Library Archive finding aids for the
             Cambridge Political Equality Association and for Grace A Johnson.<br>
                <i>The Cambridge Tribune</i>,  30 January 1909.<br>
            <i>The Cambridge Sentinel</i>,  26 May 1917.<br>
@@ -212,7 +214,8 @@ deathLocation: "",
             School Corporation formally dissolved in 1945. The archives of the school are
             held at Smith College and include student transcripts and faculty reports as
             well as other documents and exhibitions.`,
-references: `Dorothy May Anderson, <i>Women, Design and the
+
+        references: `Dorothy May Anderson, <i>Women, Design and the
                 Cambridge School</i>. Cambridge School of Architecture and Landscape Architecture
             records at Smith College 
             and in William Allan Neilsen's presidential archives at Smith College.<br>
@@ -312,7 +315,8 @@ deathLocation: "Cambridge, Massachusetts",
             suffrage and a member of the National Women's Party and a popular lecturer
             on her subject.
             `,
-references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
+
+        references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
             Marilyn and Joy Harvey. <i>Biographical Dictionary of Women Scientists</i>,
             (2000).<br>
              <i>San Bernardino County Sun</i>, May 13, 1932.<br>
@@ -418,7 +422,8 @@ deathLocation: "Franklin, New Hampshire",
              generally considered today to have been a set of racist and xenophobic theories.
           
           `,
-references: `Marion Cannon Schlesinger, <i>Snatched from Oblivion</i>,
+
+        references: `Marion Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             Little Brown (1997).<br>
             Cambridge Public Library &#8220;Penwomen of Cambridge Past: Biographies
             of Our Literary Foremothers&#8221;.<br>
@@ -488,7 +493,8 @@ deathLocation: "",
             <br> <br>The club extended to philanthropy and for a time maintained a settlement house
             in the city and contributed a &#8220;Cantabrigia free bed&#8221; to the Cambridge
             Hospital.`,
-references: `
+
+        references: `
             <i>27th Annual report of Cambridge Social Union</i> October 31, 1889, p 12,
             (see George Wright Collection at The Cambridge Historical Society).
             <br>
@@ -565,7 +571,8 @@ deathLocation: "",
             <br> <br> In February
             1974, Female Liberation disbanded as a result of conflicts between members who
             belonged to the Socialist Workers Party and the majority who did not. `,
-references: ` Cell 16 archives, Northwestern Library, Women's
+
+        references: ` Cell 16 archives, Northwestern Library, Women's
             Movement Archives.Files include administrative files and artwork of the magazines
             as well as copies of <i>The Second Wave</i>.
         `,
@@ -643,7 +650,8 @@ deathLocation: "Cambridge, Massachusetts",
             on this topic,<i>The Reading Crisis: Why Poor Children Fall Behind</i> (1990).
             Her final book, <i>The Academic Achievement Challenge: What Really Works in
                 Classrooms</i>, was published after her death in 2000.`,
-references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
+
+        references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
             <a
                 href="http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html" >http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html</a><br>
             <i>Harvard Gazette</i> obituary December 2 1999.<br><Br>
@@ -724,7 +732,8 @@ deathLocation: "",
             Kenneth Galbraith, James Beard, Julia Child, and Henry Kissinger."
             </blockquote>
             `,
-references: ` <i>Boston</i> <i>Globe</i>, May 19, 1994.
+
+        references: ` <i>Boston</i> <i>Globe</i>, May 19, 1994.
             
         <br>Wikipedia entry:<br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Joyce_Chen_(chef)">https://en.wikipedia.org/wiki/Joyce_Chen_(chef)</a>
@@ -834,7 +843,8 @@ deathLocation: "Montecito, California",
             
             The papers of Julia
             Child (1920-1993) are in the Schlesinger Library at Radcliffe. `,
-references: ` Schlesinger Library, Julia Child collection guide.<br>
+
+        references: ` Schlesinger Library, Julia Child collection guide.<br>
             <i>Treasury of Women's Quotations</i> by Carolyn Warner, Prentice Hall,
             Englewood Cliffs, NJ, 1992.<br>
             Schlesinger Papers:<br>
@@ -907,7 +917,8 @@ deathLocation: "",
             employees. Its Multicultural Project promoted non-discriminatory practices in early childhood settings
             and became independent with a Rockefeller Foundation grant.<br>
             `,
-references: `Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:<br>
+
+        references: `Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:<br>
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf
             </a><br>
@@ -978,7 +989,8 @@ deathLocation: "",
             chef) with her friend, Lauren Anderson. Khavala and Lauren maintained the restaurant&rsquo;s original name
             and much of the menu.
             `,
-references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+
+        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -1055,7 +1067,8 @@ deathLocation: "",
             arts studio named Art &amp; Soul.<br>
           
             `,
-references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+
+        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
 <br>Photo: <i>Cambridge Chronicle</i>, 24 October 1989.
@@ -1137,7 +1150,8 @@ deathLocation: "Cambridge, Massachusetts",
             Her estate was estimated at about twelve million dollars at her death and included
             a number of companies including Curtis Realty, Inc., Cober Realty Inc., Hemenway
             Investment Co., Melrose Realty Co. Inc., and the Strathcona Realty Trust.`,
-references: `
+
+        references: `
             Charles M. Sullivan, <i>Old Cambridge </i>manuscript. MIT press.<br>
             Jacob Rader Marcus, The American Jewish Woman, 1654-1980 (1981) p. 117.<br>
             Eric Von Scmidt and Jim Rooney, <i>Baby, Let Me Follow You Down: The illustrated
@@ -1235,7 +1249,8 @@ deathLocation: "New Havin, Connecticut",
             papers are in the Smith College archive and other papers dealing with Radcliffe
             are held in the Radcliffe College archives in Schlesinger Library 
             `,
-references: `<i>Notable American Women, Modern Period</i><br>
+
+        references: `<i>Notable American Women, Modern Period</i><br>
             Ada Louise Comstock papers, Smith College.<br>Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Ada_Comstock">https://en.wikipedia.org/wiki/Ada_Comstock</a>
             <br><i>Cambridge City Directory</i>, 1928.
@@ -1329,7 +1344,8 @@ deathLocation: "",
              Smith submitted a plea of insanity and was committed to an asylum in lieu of a prison sentence.)</i>
 
             `,
-references: ` 
+
+        references: ` 
             Vermont Women's History Project, Vermont Historical Society<br> The painted portrait is listed as &#8220;Lucy
             Ainsworth Cooke.&#8221;.<br>
             Newkirk, McDonald, &quot;Sleeping Lucy.&quot; Published by the Author, 30 W.
@@ -1409,7 +1425,8 @@ deathLocation: "",
             and was celebrated in Cambridge at the twenty-fifth anniversary of Centro Presente
             in December 2006.
             `,
-references: ` &#8220;Sister Rose Marie Cummins&#8221;, Environmental
+
+        references: ` &#8220;Sister Rose Marie Cummins&#8221;, Environmental
             Quality Commission Earth Day, Earth Day 2006.<br> 
            
             &#8220;The evolution of the Latino Community in Cambridge Massachusetts&#8221;,
@@ -1517,7 +1534,8 @@ deathLocation: "",
             children's health and childcare initiatives. In 1991, she received the
             Danny Kaye Humanitarian Award for this work. <br>
             `,
-references: `
+
+        references: `
             <i>Cambridge Chronicle</i>. Sept 6, 2000.<br>
             hollywood.com.<br>
             <br>Image from wikipedia.com:
@@ -1589,7 +1607,8 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
             and <i>Basic Black</i> (as a frequent host) and she currently hosts <i>The Callie Crossley Show</i> on WGBH (as of 2026).
         
             `,
-references: `
+
+        references: `
       
         Crossley's webpage:<Br>
         <A class="indent" href="https://www.calliecrossley.com/">https://www.calliecrossley.com/</a><br><Br>
@@ -1664,7 +1683,8 @@ deathLocation: "Connecticut",
             If you are intested in helping to tell the stories of Cambridge women like Faith Chase, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         Tribute Archive obituary:<Br>
        <a class="indent" href="https://www.tributearchive.com/obituaries/32751383/faith-chase">https://www.tributearchive.com/obituaries/32751383/faith-chase</a><Br>
        Shady Hill website:<br>

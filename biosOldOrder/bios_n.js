@@ -54,6 +54,7 @@ n_bios = [
             New Words Bookstore archive, describing its first years, has been deposited
             at Schlesinger Library, Radcliffe Institute.`,
         otherNotes: "",
+        
         references: ` Center for New Words site &#8220;History&#8221;.
             <br>
             &#8220;From the Schlesinger Library&#8221; <i>Radcliffe Quarterly</i>, Winter
@@ -183,6 +184,7 @@ n_bios = [
        
             `,
         otherNotes: "",
+        
         references: `
          City of Cambridge Peace Commission Awardees:<Br>
          <a class='indent' href="https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf">https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf</a>
@@ -247,6 +249,7 @@ n_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
        Cambridge Community Foundation:<br>
        <A class="indent" href="https://cambridgecf.org/cultural-visionary-barbara-norfleet/">https://cambridgecf.org/cultural-visionary-barbara-norfleet/</a>
@@ -303,6 +306,7 @@ n_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         <i>Boston Evening Globe</i>, Wed, May 05, 1926<br><br>
         Harvard Univeristy Library:<br>
@@ -360,6 +364,7 @@ n_bios = [
             a volunteer</a> </i>
             `,
         otherNotes: "",
+        
         references: `
         FiftyPlus Advocate:<Br>
         <a class="indent" href="https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/">https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/</a>

@@ -99,7 +99,8 @@ deathLocation: "Cambridge, Massachusetts",
             the Ahern Family Charitable Foundation, the first woman and first woman veteran
             to receive the award.
         `,
-references: `
+
+        references: `
             Veterans Services Department, City of Cambridge.<br>
             January 4, 2011 Massachusetts Assoc. of Women Veterans Honors<br>
             <a href="https://www.youtube.com/watch?v=MnTlRJ6UBpc" >https://www.youtube.com/watch?v=MnTlRJ6UBpc</a> <br>
@@ -171,7 +172,8 @@ deathLocation: "",
             organizing has experienced and experiences exclusions of race, class, gender identity, religion, and
             disability. A need still remains to address the intersections of all identity groups and their contributions
             to the feminist movement.`,
-references: ` <i>
+
+        references: ` <i>
                 Mapping Feminist Cambridge</i> guidebook, 2019, with support from the Cambridge Women's Commission and
             the Mapping Feminist Cambridge Advisory Committee. <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -250,7 +252,8 @@ deathLocation: "Boston, Massachusetts",
             on a microscopic level.) She was a founding member of the Histochemical Society.
             She died of breast cancer at the age of 49. Her husband, George F. Markham,
             died on October 25, 2009 at the age of 100.`,
-references: `
+
+        references: `
             <i>
                 Harvard Annual Reports</i>, 1952-1953.<br>
             Greep, Roy O.&#8220;Professor Helen Wendler (Deane) Markham, 1917-1966&#8221;
@@ -331,7 +334,8 @@ deathLocation: "Peterborough, New Hampshire",
             went with her mother to Africa, Thomas continued her mother's work. As
             early as 1959, in her late twenties, Thomas published a study of the group,
             <i>The Harmless People</i>, which was highly praised.  `,
-references: `
+
+        references: `
             Boston Globe obituary July 24, 2002; Lorna Marshall
             notebooks 1943-1996, Peabody Museum, Harvard University.<br>
             Elizabeth Marshall
@@ -414,7 +418,8 @@ deathLocation: "",
             many of their organizations. Working-class women and mothers could resent the assumption that everyone had
             free time.&rdquo; (Spain, 2011)
             `,
-references: `
+
+        references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
@@ -519,7 +524,8 @@ deathLocation: "Newport, Rhode Island",
             <Br>A highly-detailed biography of Mathison by her daughter, Marion Mathison Desorisers, can be found 
             <a href="https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/">here</a
         `,
-references: `
+
+        references: `
             Desrosiers, Marian. Nomination to the Cambridge Women's Heritage Proect.<br>
             Farragher, Thomas. &#8220;Genevieve M. Mathison, 93; pioneering scientist helped
             improve radar,&#8221; <i>The Boston Globe</i>, May 25, 2004.<Br>
@@ -609,7 +615,8 @@ deathLocation: "",
         and her daughter, Kath&#235; Mazur, is an actress living in Los Angeles.
    
         `,
-references: `
+
+        references: `
             Interview with Gail Mazur March 30, 2025, by Anthony Beckwith.<br>
         Wikipedia entry on Gail Mazur:<Br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Gail_Mazur">https://en.wikipedia.org/wiki/Gail_Mazur</a>
@@ -697,7 +704,8 @@ deathLocation: "Cambridge, Massachusetts",
             of combining philanthropy with business, but the company went bankrupt two years
             later. She and her husband were listed as living at 45 Bellevue Avenue in Cambridge
             in the 1904 edition of the<i> Blue Book of Cambridge</i>.`,
-references: `
+
+        references: `
             Julia Ward Howe, Editor, <i>Representative Women of New England</i>, 1904.<br>
             Jennie Cunningham Croly, <i>The History of the Woman's Club Movement
                 in America</i>, 1898.<br>
@@ -780,7 +788,8 @@ deathLocation: "Cambridge, Massachusetts",
                 
                 <br><br>Her papers
                 are held in the Harvard Art Museum archives, Harvard University.`,
-references: `
+
+        references: `
                 Biography of Agnes Mongan, Agnes Mongan papers,
                 Harvard Art Museum Archives.<br>
                 <i>Harvard University Gazette</i>, September19,
@@ -860,7 +869,8 @@ deathLocation: "Needham, Massachusetts",
             the Cambridge Mental Health Association, retiring at the age of ninety. In 1965, she was living at 10 Farwell Place
             in Cambridge. She died
             eleven years later, at 101.`,
-references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
+
+        references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
             Obituary (as Dorothea Moore Burkhard) <i>AAP</i> (American Academy of Pediatrics) <i>News</i> Vol.
             12 No.
             2 February 1996, p. 25.
@@ -954,7 +964,8 @@ deathLocation: "Cambridge, Massachusetts",
             greens and yellows recede or pop; space opens up in woozy brightness. Imagine coming to
              from a faint on a humid summer day."
              </blockquote>. `,
-references: `
+
+        references: `
             <i>Cambridge Chronicle</i>, 14 May 1964 & 27 May, 1999.<br>
             Oral Interview
             with Maud Morgan, Archives of American Art, Smithsonian Institution; (Microfilm
@@ -1047,7 +1058,8 @@ deathLocation: "",
             and Writers, 2002.) Kay's husband Theodore passed away in Amherst, Massachusetts
             in 1988 leaving her with her daughter, Anne Smyth, four grandchildren and two
             great grandchildren. (New York Times, 1988.) `,
-references: `
+
+        references: `
             Books and Writers website, <i>Robert (Lee) Frost (1874-1963)</i>. 2002. Found on
             May 31, 2008
             at <a href="http://www.kirjasto.sci.fi/rfrost.htm" >http://www.kirjasto.sci.fi/rfrost.htm</a> (site no longer active).<br><br>
@@ -1136,7 +1148,8 @@ deathLocation: "Cambridge, Massachusetts",
             <br><br>She died of
             cancer in 2002. After Philip Morrison's death in 2005, a website was set
             up to bring together recollections of the couple.`,
-references: `
+
+        references: `
         Read more about Phylis here: <br>
         <a class='indent' a href="https://www.setileague.org/admin/phylis.htm">https://www.setileague.org/admin/phylis.htm</a><Br>
         
@@ -1277,7 +1290,8 @@ deathLocation: "Cambridge, Massachusetts",
 
             
         `,
-references: `
+
+        references: `
           Wikipedia profile:<br><a class='indent' href="https://en.wikipedia.org/wiki/Rosario_Morales" >https://en.wikipedia.org/wiki/Rosario_Morales</a>.
           <br>
         <i>Cambridge Chronicle</i>, articles from 1982-1990.<br>
@@ -1353,7 +1367,8 @@ deathLocation: "Cambridge, Massachusetts",
         
         </center>
 `,
-references: ` 
+
+        references: ` 
           Image from GoogleMaps.
         
              `,
@@ -1437,7 +1452,8 @@ deathLocation: "",
        
 
         `,
-references: ` 
+
+        references: ` 
           Interview with Robin McCree found at the Cambridge Black History Project:<br> 
           <a class='indent' href="https://vimeo.com/725359798">https://vimeo.com/725359798</a><br>
             LinkedIn profile:<br>
@@ -1505,7 +1521,8 @@ deathLocation: "Cambridge, Massachusetts",
             If you are intested in helping to tell the stories of Cambridge women like Jean Mason, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> 
             `,
-references: `
+
+        references: `
         Legacy.com obituary:<br>
             <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965">https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965</a></i>
         <br>
@@ -1566,7 +1583,8 @@ deathLocation: "Cambridge, Massachusetts",
            women like Gertrude Morgan, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-references: `
+
+        references: `
         Sangamon County History:<br>
         <a class="indent" href="https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/">https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/</a><br>
         Mt. Auburn Cemetery, Notable residents:<br>
@@ -1634,7 +1652,8 @@ deathLocation: "Cambridge, Massachusetts",
         Joe's, Hi-Rise Bread, and Iggy's Bread. Murray also served as produce manager for the Cambridge Food Coop.<br><Br>
 
         Murray received the Peace & Justice award from the City of Cambridge  in 1995.            `,
-references: `
+
+        references: `
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892">https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892</a>
         <br><br><br>
@@ -1699,7 +1718,8 @@ deathLocation: "Waltham, Massachusetts",
          contributions to the city. She also advocated for people with Down's Syndrome and those with autism.
 
                  `,
-references: `
+
+        references: `
      
         <i>U.S., Index to Public Records</i>, 1990.<br>
         2024 Cambridge City Council resolution:<Br>
@@ -1786,7 +1806,8 @@ deathLocation: "Bennington, Vermont",
          planned to use the time to "catch up on the books she hasn't read yet."
         That same year, Mattes left Cambridge and moved to Bennington, Vermont. In 2016, she received the Robert B. Parker Award at New England Mobile Book Fair.
                  `,
-references: `
+
+        references: `
      
        
         <i>The Cambridge Chronicle</i>, 29 October 1970, 28 June 1973, 12 May 1983, 12 December 1985, 23 July 1987, 13 August 1987, 21 May 1992,
