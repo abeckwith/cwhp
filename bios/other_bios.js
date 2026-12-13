@@ -13,21 +13,17 @@
    
    other_bios = [
    {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Applebee",
-        firstName: "Constance",
-        middleName: "M.K.",
-        familyName: "",
-        
-        title: `Physical education teacher, introduced Women's Field Hockey to US`,
+lastName: "Applebee",
+firstName: "Constance",
+middleName: "M.K.",
+familyName: "",
+title: `Physical education teacher, introduced Women's Field Hockey to US`,
+
         birthDate: "02.23.1873",
-        birthLocation: "Chigwell, England",
-        deathDate: "01.26.1981",
-        deathLocation: "Burley, England",
+birthLocation: "Chigwell, England",
+deathDate: "01.26.1981",
+deathLocation: "Burley, England",
+
         narrative: `
  
             
@@ -57,8 +53,7 @@
         sportsmanship. She did not retire until she was 94.
 
             `,
-        otherNotes: "",
-        references: ` Phyllis J. Read and Bernard L. Witlieb <i>The
+references: ` Phyllis J. Read and Bernard L. Witlieb <i>The
                 Book of Women's Firsts</i>, 1992.<br>
             Wikipedia (online encyclopedia) <a
                 href="http://en.wikipedia.org/wiki/Constance_M._K._Applebee" >http://en.wikipedia.org/wiki/Constance_M._K._Applebee</a>;<br>
@@ -67,37 +62,41 @@
             January 5, 1959 Sports Illustrated<br>
             Image from wikipedia
         `,
-        photos: ["images_bios/constance applebee.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "07.24.2025",
+categories: ["Sportswoman", "Teacher/Educator"],
+authors: "CWHP Volunteers",
+dateCreated: "prior to 2009",
+editors:"Joan Sindall",
+dateEdited: "07.24.2025",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Joan Sindall",
-        authors: "CWHP Volunteers",
-        categories: ["Sportswoman", "Teacher/Educator"],
-    },
-        {
+        photos: ["images_bios/constance applebee.jpg"],
+photoTitles: [],
+photoHeights: [],
+
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Painter",
-        firstName: "Megan",
-        middleName: "Lynn",
-        familyName: "Gaffney",
-        
-        title: `Campus leader, Advocate for women's issues`,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+        {
+lastName: "Painter",
+firstName: "Megan",
+middleName: "Lynn",
+familyName: "Gaffney",
+title: `Campus leader, Advocate for women's issues`,
+
         birthDate: "ca.1979",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             During her college years, Megan Gaffney was a psychology
             major at Harvard (Class of 2002) who pursued an interest in women's issues.
@@ -123,41 +122,44 @@
             as spokesperson for the US attorney's office in Manhattan, appearing regularly
             in New York press reports.<br>
             <br>As of 2025, Megan was working for the U.S. Attorney's Office for the Southern District of Ohio `,
-        otherNotes: "",
-        references: ` Personal interview by Sandra Pullman, 2003
+references: ` Personal interview by Sandra Pullman, 2003
                 <br>Megan Gaffney Painter's LinkedIn profile
         `,
-        photos: [""],
-        photoTitles: [],
-        dateCreated: "00.00.2003",
-        dateEdited: "04.12.2025",
+categories: ["Community Leader"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2003",
+editors:"",
+dateEdited: "04.12.2025",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader"],
-    },
-        {
+        photos: [""],
+photoTitles: [],
+photoHeights: [],
+
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Adams",
-        firstName: "Hannah",
-        middleName: "",
-        familyName: "",
-        
-        title: `Author`,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+        {
+lastName: "Adams",
+firstName: "Hannah",
+middleName: "",
+familyName: "",
+title: `Author`,
+
         birthDate: "10.01.1755",
-        birthLocation: "Medfield, Massachusetts",
-        deathDate: "12.15.1831",
-        deathLocation: "Brookline, Massachusetts",
+birthLocation: "Medfield, Massachusetts",
+deathDate: "12.15.1831",
+deathLocation: "Brookline, Massachusetts",
+
         narrative: `
 
             Hannah Adams was the first American-born professional
@@ -184,44 +186,47 @@
              Their insidious designs were buried with them for a long period..."
             </blockquote>
             `,
-        otherNotes: "",
-        references: `<i>Notable American Women</i>; <i>Cambridge
+references: `<i>Notable American Women</i>; <i>Cambridge
                 Chronicle</i> 12-13-00<br>Image from wikipedia
                 <br>"A summary history of New-England: from the first settlement at Plymouth, to the acceptance of the federal Constitution", Hannah Adams, 1799. Access 
                 this book online here: <a href="https://archive.org/details/summaryhistoryof00adamrich/mode/2up">
                 https://archive.org/details/summaryhistoryof00adamrich/mode/2up</a>
         `,
+categories: ["Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited: "12.23.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Hannah_Adams_portrait.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.23.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
-    },
-     {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Cushman",
-        firstName: "Charlotte",
-        middleName: "Saunders",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Actress`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Cushman",
+firstName: "Charlotte",
+middleName: "Saunders",
+familyName: "",
+title: `Actress`,
+
         birthDate: "07.23.1816",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "02.18.1876",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "02.18.1876",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
             Charlotte Cushman is the only female actress to
             be enshrined in the University of Hall of Fame for Great Americans. She was
@@ -248,43 +253,46 @@
             performances. <br><br>She suffered from cancer and finally retired permanently from
             the stage in 1874. Two years later she died of pneumonia and was buried in Mt
             Auburn Cemetery, Cambridge. `,
-        otherNotes: "",
-        references: `<i> American Women: 1500 Hundred Biographies</i>,
+references: `<i> American Women: 1500 Hundred Biographies</i>,
             Frances E. Willard and Mary A. Livermore (eds.), Volume I, (1897)<br><i>Notable
                 American Women</i> (1950)<br><i>Encyclopedia Americana</i>, 1995<br>
 Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en.wikipedia.org/wiki/Charlotte_Cushman</a>
         `,
+categories: ["Actress"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Charlotte_Cushman_(Sully,_1843).jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Actress"],
-    },
-       {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "D'Antuono",
-        firstName: "Eleanor",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Dancer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+       {
+lastName: "D'Antuono",
+firstName: "Eleanor",
+middleName: "",
+familyName: "",
+title: `Dancer`,
+
         birthDate: "00.00.1939",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Eleanor D'Antuono was born in Cambridge
             and trained in ballet by the founders of the Boston Ballet. She joined the American
@@ -301,44 +309,47 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
             regional ballet companies nationwide, staged many classical ballets, and served
             as the artistic director of a number of ballet companies, and most recently
             served as artistic director of the New York International Ballet Competition.`,
-        otherNotes: "",
-        references: `
+references: `
             Phyllis J. Read and Bernard L. Witlieb <i>The
                 Book of Women's Firsts,</i> 1992.<br>
             Carolyn Warner,<i>Treasury of Women's Quotations,</i> 1992<br>New York
             International Ballet Competition/retrieved on May 19, 2006
         `,
+categories: ["Dancer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/dantuono.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Dancer"],
-    },
-        {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Hayden",
-        firstName: "Sophia",
-        middleName: "Gregoria",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Architect`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+        {
+lastName: "Hayden",
+firstName: "Sophia",
+middleName: "Gregoria",
+familyName: "",
+title: `Architect`,
+
         birthDate: "10.17.1868",
-        birthLocation: "Santiago, Chile",
-        deathDate: "02.03.1953",
-        deathLocation: "Wintrhop, Massachusetts",
+birthLocation: "Santiago, Chile",
+deathDate: "02.03.1953",
+deathLocation: "Wintrhop, Massachusetts",
+
         narrative: `
             Sophia Hayden was born in Chile and was raised by her grandparents in Jamaica Plain in Boston.
             She was the first woman to graduate
@@ -365,8 +376,7 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
              A plan of her thesis illustration for a Fine Arts building
             is on the MIT web site. 
             `,
-        otherNotes: "",
-        references: `
+references: `
             <i>Notable American Women: Modern Period</i><br>
             Sarah Allaback, <i>The First American Women Architects</i>. University of
             Illinois Press, 2008 <br>
@@ -379,37 +389,41 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
             U.S. Census, 1880<br>
             Image from <a href="https://en.wikipedia.org/wiki/Sophia_Hayden" >https://en.wikipedia.org/wiki/Sophia_Hayden</a>
         `,
-        photos: ["images_bios/Sophia_Bennett.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.29.25",
+categories: ["Architect"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.29.25",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Architect"],
-    },
-        {
+        photos: ["images_bios/Sophia_Bennett.jpg"],
+photoTitles: [],
+photoHeights: [],
+
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Richards",
-        firstName: "Ellen",
-        middleName: "Henrietta",
-        familyName: "Swallow",
-        
-        title: `Professor of Sanitary Chemistry and Home Economics`,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+        {
+lastName: "Richards",
+firstName: "Ellen",
+middleName: "Henrietta",
+familyName: "Swallow",
+title: `Professor of Sanitary Chemistry and Home Economics`,
+
         birthDate: "12.03.1842",
-        birthLocation: "Dunstable, Massachusetts",
-        deathDate: "03.30.1911",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "Dunstable, Massachusetts",
+deathDate: "03.30.1911",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
             Ellen Swallow was born in the small town of Dunstable,
             Massachusetts to Fanny and Peter Swallow. She attended Westford Academy in Westford, Massachusetts,
@@ -434,27 +448,34 @@ Image from <a href="https://en.wikipedia.org/wiki/Charlotte_Cushman" >https://en
             sanitation. <br><br>She published two widely cited books, <i>The Chemistry of Cooking
                 and Cleaning</i> (1882) and <i>Air Water and Food from a Sanitary Point of
                 View</i> (1900). `,
-        otherNotes: "",
-        references: ` <i>Notable American Women</i> Vol 3; Ogilvie,
+references: ` <i>Notable American Women</i> Vol 3; Ogilvie,
             Marilyn and Joy Harvey <i>Dictionary of Women Scientists </i>(2000); Ancker,
             Jessica Scalzi, <i>Domesticity, Science, and Social Control: Ellen Swallow
                 Richards and the New England Kitchen</i> (1987).<br>
                 Image from <a href="https://en.wikipedia.org/wiki/Ellen_Swallow_Richards" >https://en.wikipedia.org/wiki/Ellen_Swallow_Richards</a>
         `,
-        photos: ["images_bios/Ellen_Swallow_Richards.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited:
+categories: ["Teacher/Educator", "Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"",
+dateEdited:
  "04.07.2025",
-        
-        photoHeights: [],
-        mostRecentEditNotes:"",
+mostRecentEditNotes:"",
+
+        photos: ["images_bios/Ellen_Swallow_Richards.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Scientist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

@@ -1,20 +1,16 @@
 t_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Taussig",
-        firstName: "Helen",
-        middleName: "Brooke",
-        familyName: "",
+lastName: "Taussig",
+firstName: "Helen",
+middleName: "Brooke",
+familyName: "",
+title: `Pediatric cardiologist`,
 
-        title: `Pediatric cardiologist`,
         birthDate: "05.24.1898",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "05.20.1986",
-        deathLocation: "Kennet Square, Pennsylvania",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "05.20.1986",
+deathLocation: "Kennet Square, Pennsylvania",
+
         narrative: `
             Born in Cambridge to Edith (Guild) and Frank W.
             Taussig (of 2 Scott Street), a professor of economics at Harvard University, Helen Taussig graduated
@@ -60,8 +56,7 @@ t_bios = [
             in 1965. Along with many other honors, she was elected a member of the National
             Academy of Sciences in 1973. She died in Pennsylvania in an automobile accident
             at the age of eighty-seven.`,
-        otherNotes: "",
-        references: ` Marilyn Ogilvie and Joy Harvey, <i>Biographical
+references: ` Marilyn Ogilvie and Joy Harvey, <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge, 2000.
                 <br> Phyllis J. Read and Bernard
             L. Witlieb,<i> The Book of Women's Firsts</i>, New York: Random House,
@@ -72,38 +67,41 @@ t_bios = [
        <br><i>American Heart Assocation</i> article, March 28, 2024:<br>
        <a class='indent' href="https://www.heart.org/en/news/2024/03/28/dr-helen-taussigs-work-saved-blue-babies">
        https://www.heart.org/en/news/2024/03/28/dr-helen-taussigs-work-saved-blue-babies</a>    `,
+categories: ["Doctor", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.10.2026",
+mostRecentEditNotes: "added quote from Dr. Olivieri about Taussig",
 
         photos: ["images_bios/Helen_Taussig.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.10.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added quote from Dr. Olivieri about Taussig",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First female president of the American Heart Association ",
-        firstFactYear: "1964",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Doctor", "Author"],
-    },
+funFactImage: "",
+firstFact: "First female president of the American Heart Association ",
+firstFactYear: "1964",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Taylor",
-        firstName: "Katharine",
-        middleName: "",
-        familyName: "",
+lastName: "Taylor",
+firstName: "Katharine",
+middleName: "",
+familyName: "",
+title: `Educator, director of the Shady Hill School`,
 
-        title: `Educator, director of the Shady Hill School`,
         birthDate: "06.24.1888",
-        birthLocation: "Hartford, Connecticut",
-        deathDate: "03.12.1979",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Hartford, Connecticut",
+deathDate: "03.12.1979",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
              Born on June 24, 1888 in Hartford, Connecticut,
             Katharine was the daughter of Graham Taylor and Leah (Demarest) Taylor. She
@@ -140,8 +138,7 @@ t_bios = [
             her papers were given to the Schlesinger Library which included her correspondence
             with Agnes and William Ernest Hocking. 
             `,
-        otherNotes: "",
-        references: `
+references: `
             &#8220;Learning without drudgery&#8221; <i>Time</i> magazine February 10, 1947.<br>
             Edward Yeomans. <i>Shady Hill School: The First Fifty Years</i> Cambridge,
             Massachusetts: Windflower Press, 1979.<br>
@@ -152,37 +149,41 @@ t_bios = [
             <br><a class='indent' href="https://www.shs.org/" >https://www.shs.org/</a>
             
         `,
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.07.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/katharine_taylor.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.07.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Thomas",
-        firstName: "Helen",
-        middleName: "Meriwether",
-        familyName: "Lewis",
+lastName: "Thomas",
+firstName: "Helen",
+middleName: "Meriwether",
+familyName: "Lewis",
+title: `Historian of science, astronomer, engineer, editor`,
 
-        title: `Historian of science, astronomer, engineer, editor`,
         birthDate: "08.21.1905",
-        birthLocation: "New York, New York",
-        deathDate: "08.06.1997",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "08.06.1997",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Helen Meriwether Lewis lived in Cambridge from 1937 until her death in 1997. She began her early education
             in New York City, where her mother was a public school teacher, continuing her
@@ -217,8 +218,7 @@ t_bios = [
             engines by commercial airlines (earning a listing in the <i>Guinness Book of
                 World Records</i>). She died shortly before her ninety-second birthday, and
             a memorial service was held at Christ Church, Cambridge. `,
-        otherNotes: "",
-        references: `
+references: `
             Dorritt, Hoffleit, &#8220;In Memory of Helen Meriwether Lewis Thomas, August
             21 1905-August 6 1997.&#8221; <i>Journal of the Association of Variable Star
                 Observers ( JAAVSO)</i> 28: 40-46, 2000;. <br>
@@ -231,37 +231,41 @@ t_bios = [
             https://www.journals.uchicago.edu/doi/abs/10.1086/384004?journalCode=isis</a>
 
         `,
+categories: ["Historian/History Project", "Scientist", "Editor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/thomas.png"],
-        photoTitles: [""],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [""],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project", "Scientist", "Editor"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Thompson",
-        firstName: "Mary",
-        middleName: "P.",
-        familyName: "Crutchfield",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Dentist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Thompson",
+firstName: "Mary",
+middleName: "P.",
+familyName: "Crutchfield",
+title: `Dentist`,
+
         birthDate: "11.30.1902",
-        birthLocation: "Henderson, North Carolina",
-        deathDate: "03.16.1985",
-        deathLocation: "Cape Cod, Massachusetts",
+birthLocation: "Henderson, North Carolina",
+deathDate: "03.16.1985",
+deathLocation: "Cape Cod, Massachusetts",
+
         narrative: `
 
             One of the first African American women to graduate
@@ -308,8 +312,7 @@ t_bios = [
             "After I came back with the bright idea that this is what I wanted, my mother said, "You can do it if you want to.
             So this is what I did."
             </blockquote>`,
-        otherNotes: "",
-        references: `
+references: `
             Oral history of Mary Crutchfield Thompson in Black Women Oral History Project,
             conducted by Schlesinger Library, Radcliffe and in the Sophia Smith Collection,
             Smith College Northampton Mass.:<br>
@@ -326,39 +329,43 @@ t_bios = [
            
        <Br> <i>New York State, Passenger and Crew Lists</i>, June 24, 1960.
         `,
-        photos: ["images_bios/thompson_mary.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2016",
-        dateEdited: "02.04.2026",
+categories: ["Dentist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2016",
+editors: "Anthony Beckwith",
+dateEdited: "02.04.2026",
+mostRecentEditNotes: "added birthDate and birthplace",
 
-        photoHeights: [],
-        mostRecentEditNotes: "added birthdate and birthplace",
-        funFactImage: "images_bios/thompson_mary_sm.png",
+        photos: ["images_bios/thompson_mary.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact:
             "Thompson was one of the <b>first Black women to practice denistry</b> in the Boston area, running a dental " +
             "clinic out of her home in Cambridge",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Dentist"],
-    },
+funFactImage: "images_bios/thompson_mary_sm.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Turner",
-        firstName: "Ruth",
-        middleName: "Dixon",
-        familyName: "",
+lastName: "Turner",
+firstName: "Ruth",
+middleName: "Dixon",
+familyName: "",
+title: `Biologist, malacologist`,
 
-        title: `Biologist, malacologist`,
         birthDate: "12.07.1914",
-        birthLocation: "Melrose, Massachusetts",
-        deathDate: "04.30.2001",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Melrose, Massachusetts",
+deathDate: "04.30.2001",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Ruth Turner was a biologist and Curator of Malacology
             (mollusks) at Harvard Museum of Comparative Biology. She earned her bachelor's
@@ -391,45 +398,48 @@ t_bios = [
             of Harvard's first tenured women professors as the Alexander Agassiz Professor
             of Malacology. Before her death, she received many awards and honorary degrees
             and served as consultant to many scientific organizations. `,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
                 Harvard Gazette</i>, May 2001.<br>
             Obituary on sciencenetwork.com.<br>
             <i>Cambridge City Directory</i>, 1965.<br>
                 Image from wikipedia.com:<br> 
                 <a class='indent' href="https://en.wikipedia.org/wiki/Ruth_Turner" >https://en.wikipedia.org/wiki/Ruth_Turner</a>
         `,
+categories: ["Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Ruth_Turner.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First female scientist in the world to utilize the deep submergence research vehicle known as ALVIN",
-        firstFactYear: "1971",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Scientist"],
-    },
+funFactImage: "",
+firstFact: "First female scientist in the world to utilize the deep submergence research vehicle known as ALVIN",
+firstFactYear: "1971",
+otherNotes: ""
+},
       {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Tynes",
-        firstName: "Jacqueline",
-        middleName: "Ann",
-        familyName: "Goodrum",
+lastName: "Tynes",
+firstName: "Jacqueline",
+middleName: "Ann",
+familyName: "Goodrum",
+title: `Equal opportunity employment officer`,
 
-        title: `Equal opportunity employment officer`,
         birthDate: "08.21.1932",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "01.25.2013",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "01.25.2013",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             
         Tynes was born in Cambridge and attended the Webster school and Cambridge High and Latin School. She raised her children in 
@@ -442,8 +452,7 @@ t_bios = [
          highest honor, the Clorae Evereteze Human Sercie Award. In 2002, she was recognized in a YWCA tribute to oustanding women.
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
 
         <i>The Cambridge Chronicle</i>, 27 November 2002, 23 March 2006.<Br>
         Legacy.com obit:<br>
@@ -451,37 +460,41 @@ t_bios = [
         <Br> 
         <i>Memorial service program</i>, 2013.
         `,
+categories: ["Community member"],
+authors: "Anthony Beckwith",
+dateCreated: "11.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/tynes.png", "images_bios/tynes2.png"],
-        photoTitles: ["Source: memorial service program", "Celebrating <a href='bios.html?last=Green&middle=&first=Suzanne'>Suzanne Revaleon</a>'s retirement from the Cambridge Historical Commission<br>Source: Mar 23, 2006 <i>Cambridge Chronicle</a>"],
-        dateCreated: "11.15.2026",
-        dateEdited: "",
+photoTitles: ["Source: memorial service program", "Celebrating <a href='bios.html?last=Green&middle=&first=Suzanne'>Suzanne Revaleon</a>'s retirement from the Cambridge Historical Commission<br>Source: Mar 23, 2006 <i>Cambridge Chronicle</a>"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Community member"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Taylor",
-        firstName: "Edith",
-        middleName: "Josephine",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Police officer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Taylor",
+firstName: "Edith",
+middleName: "Josephine",
+familyName: "",
+title: `Police officer`,
+
         birthDate: "11.17.1887",
-        birthLocation: "Waltham, Massachusetts",
-        deathDate: "00.00.1977",
-        deathLocation: "Nova Scotia, Canada",
+birthLocation: "Waltham, Massachusetts",
+deathDate: "00.00.1977",
+deathLocation: "Nova Scotia, Canada",
+
         narrative: `
             The first ever U.S. policewoman was sworn in on Sept. 12, 1910, in Los Angeles, California.
 
@@ -551,8 +564,7 @@ t_bios = [
 
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
 
         <i>Cambridge City Directory</i>, 1926.<br>
         A<i>ncestry.com</i> member tree.<br>
@@ -578,37 +590,41 @@ t_bios = [
         <a class="indent" href="https://en.wikipedia.org/wiki/Alice_Stebbins_Wells">https://en.wikipedia.org/wiki/Alice_Stebbins_Wells</a>
      
         `,
+categories: ["Police officer"],
+authors: "Anthony Beckwith",
+dateCreated: "11.17.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/taylor_edith.jpg"],
-        photoTitles: ["Taylor is on the right<br>Source: The Cambridge Room website"],
-        dateCreated: "11.17.2026",
-        dateEdited: "",
+photoTitles: ["Taylor is on the right<br>Source: The Cambridge Room website"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "Taylor was the <b>first female Cambridge police officer</b>, starting as a policewoman in 1919.",
-        funFactImage: "images_bios/taylor_edith.jpg",
-        firstFact: "First female police officer in the city of Cambridge",
-        firstFactYear: "1919",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Police officer"],
-    },
-     {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Thomas",
-        firstName: "Elizabeth",
-        middleName: "",
-        familyName: "Marshall",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Author, anthropologist`,
+        funFact: "Taylor was the <b>first female Cambridge police officer</b>, starting as a policewoman in 1919.",
+funFactImage: "images_bios/taylor_edith.jpg",
+firstFact: "First female police officer in the city of Cambridge",
+firstFactYear: "1919",
+otherNotes: ""
+},
+     {
+lastName: "Thomas",
+firstName: "Elizabeth",
+middleName: "",
+familyName: "Marshall",
+title: `Author, anthropologist`,
+
         birthDate: "09.13.1931",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "11.22.2026",
-        deathLocation: "Peterborough, New Hampshire",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "11.22.2026",
+deathLocation: "Peterborough, New Hampshire",
+
         narrative: `
                 Elizabeth Thomas attended Smith College and Radcliffe College.
         In the early 1950s, she took three expeditions to Africa and lived with the !Kung Bushmen in Botswana. Her experiences 
@@ -631,8 +647,7 @@ t_bios = [
         Thomas' mother was the anthropologist <a href="https://cwhp.cambridgema.gov/bios.html?last=Marshall&middle=Jean&first=Lorna">Lorna Jean Marshall</a>.
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
 
    
 
@@ -657,19 +672,27 @@ t_bios = [
       <i>Daily Hampshire Gazette</i>,
   May 20, 1995, May 11, 1996, Sep 14, 1996  
         `,
-        photos: ["images_bios/elizabeth_marshall_thomas.jpg"],
-        photoTitles: ["Source: AbeBooks.com"],
-        dateCreated: "12.02.2026",
-        dateEdited: "",
+categories: ["Author","Anthropologist"],
+authors: "Anthony Beckwith",
+dateCreated: "12.02.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/elizabeth_marshall_thomas.jpg"],
+photoTitles: ["Source: AbeBooks.com"],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Author","Anthropologist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

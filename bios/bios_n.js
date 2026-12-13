@@ -1,20 +1,16 @@
 n_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  true,
-        lastName: "New Words (Center for)",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "New Words (Center for)",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Feminist center & bookstore <br>Formerly the New Words Bookstore (1974-2002)`,
 
-        title: `Feminist center & bookstore <br>Formerly the New Words Bookstore (1974-2002)`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             The Center for New Words began as a bookstore and for twenty-eight years was one of the largest
             and longest-running women's bookstores in the country. Founded by four Cambridge
@@ -50,8 +46,7 @@ n_bios = [
             <br><br> The
             New Words Bookstore archive, describing its first years, has been deposited
             at Schlesinger Library, Radcliffe Institute.`,
-        otherNotes: "",
-        references: ` Center for New Words site &#8220;History&#8221;.
+references: ` Center for New Words site &#8220;History&#8221;.
             <br>
             &#8220;From the Schlesinger Library&#8221; <i>Radcliffe Quarterly</i>, Winter
             2003.<br>
@@ -61,40 +56,45 @@ n_bios = [
             Image from wikipedia.com:<br>
             <a class='indent' href="https://commons.m.wikimedia.org/">https://commons.m.wikimedia.org/</a>
         `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/new_words.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
-        photoPos: ["2"],
-        photoHeights: ["150"],
-        mostRecentEditNotes:"",
-        funFactImage: "images_bios/new_words_sm.png",
+photoTitles: [],
+photoHeights: ["150"],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  true,
+poc: false,
+
         funFact: 
             "A feminist bookstore in Inman Square for 28 years, which hosted readings and " +
             "talks by significant women authors and served as an informal community center, it was one of the <B>largest and " +
             "longest-running women's bookstores in the country.</b>",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
+funFactImage: "images_bios/new_words_sm.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
        {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Nicgorski",
-        firstName: "Darlene",
-        middleName: "",
-        familyName: "",
+lastName: "Nicgorski",
+firstName: "Darlene",
+middleName: "",
+familyName: "",
+title: `Human rights activist`,
 
-        title: `Human rights activist`,
         birthDate: "11.19.1943",
-        birthLocation: "Milwaukee, Illinois",
-        deathDate: "02.28.2017",
-        deathLocation: "Pomona, California",
+birthLocation: "Milwaukee, Illinois",
+deathDate: "02.28.2017",
+deathLocation: "Pomona, California",
+
         narrative: `
 
       Chicago-born <a href="bios.html?last=Blackburn&middle=&first=Chris">Chris Blackburn</a> attended seminary in Newton, Massachusetts, 
@@ -174,8 +174,7 @@ n_bios = [
 
        
             `,
-        otherNotes: "",
-        references: `
+references: `
          City of Cambridge Peace Commission Awardees:<Br>
          <a class='indent' href="https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf">https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf</a>
          <br>  
@@ -189,39 +188,43 @@ n_bios = [
         Correspondence with Chris Blackburn
 
         `,
+categories: ["Activist", "Nun"],
+authors: "Anthony Beckwith",
+dateCreated: "05.08.2026",
+editors: "Meta Partenheimer",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/chrisanddar2.jpg", "images_bios/chrisanddar.jpg"],
-        photoTitles: [
+photoTitles: [
             "Chris (L) and Dar (R), North Cambridge, c.1992", "Chris (L) and Dar (R), at a 2017 demonstration in California"
         ],
-        dateCreated: "05.08.2026",
-        dateEdited: "",
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Meta Partenheimer",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Nun"],
-    },
-     {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Norfleet",
-        firstName: "Barbara",
-        middleName: "Pugh",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Photographer, sociologist, director, curator, teacher`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Norfleet",
+firstName: "Barbara",
+middleName: "Pugh",
+familyName: "",
+title: `Photographer, sociologist, director, curator, teacher`,
+
         birthDate: "00.00.1926",
-        birthLocation: "Lakewood, New Jersey",
-        deathDate: "08.08.2024",
-        deathLocation: "Connecticut",
+birthLocation: "Lakewood, New Jersey",
+deathDate: "08.08.2024",
+deathLocation: "Connecticut",
+
         narrative: `
         
           Barbara "Bobbie" Norfleet has lived in Cambridge for almost 70 years. For decades, she has combined her expertise in the social 
@@ -233,8 +236,7 @@ n_bios = [
             If you are intested in helping to tell the stories of Cambridge women like Barbara Norfleet, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
        Cambridge Community Foundation:<br>
        <A class="indent" href="https://cambridgecf.org/cultural-visionary-barbara-norfleet/">https://cambridgecf.org/cultural-visionary-barbara-norfleet/</a>
        <br><Br>
@@ -245,37 +247,41 @@ n_bios = [
         Wikipedia:<br>
         <a class="indent" href="https://en.wikipedia.org/wiki/Barbara_Norfleet">https://en.wikipedia.org/wiki/Barbara_Norfleet</a>
       `,
+categories: ["Teacher/Educator", "Photographer", "Curator", "Sociologist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.16.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/norfleet_barbara.png"],
-        photoTitles: ["Source: Cambridge Community Foundation"],
-        dateCreated: "10.16.2026",
-        dateEdited: "",
+photoTitles: ["Source: Cambridge Community Foundation"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator", "Photographer", "Curator", "Sociologist"],
-    },
-     {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Norton",
-        firstName: "Grace",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
 
-        title: `Writer and lecturer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Norton",
+firstName: "Grace",
+middleName: "",
+familyName: "",
+title: `Writer and lecturer`,
+
         birthDate: "04.07.1834",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "05.05.1926",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "05.05.1926",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         
           Grace Norton was born at home, at 59 Kirkland Street in Cambridge, the same place where she passed away in 1926, 93 years later.
@@ -284,8 +290,7 @@ n_bios = [
            <i>This profile is a work in progress. <Br>If you are intested in helping to tell the stories of Cambridge women like Grace Norton, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         <i>Boston Evening Globe</i>, Wed, May 05, 1926<br><br>
         Harvard Univeristy Library:<br>
         <a class="indent" href="https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830">https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830</a>
@@ -297,37 +302,41 @@ n_bios = [
         <a class="indent" href="https://www.abebooks.com/first-edition/Studies-Montaigne-Miss-Grace-Norton-Macmillan/32284767183/bd">https://www.abebooks.com/first-edition/Studies-Montaigne-Miss-Grace-Norton-Macmillan/32284767183/bd</a>
     
         `,
+categories: ["Teacher/Educator"],
+authors: "Anthony Beckwith",
+dateCreated: "10.16.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/norton_grace.png"],
-        photoTitles: ["Source: Abebooks.com"],
-        dateCreated: "10.16.2026",
-        dateEdited: "",
+photoTitles: ["Source: Abebooks.com"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator"],
-    },
-     {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Norris",
-        firstName: "Judy",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
 
-        title: `Feminist and activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Norris",
+firstName: "Judy",
+middleName: "",
+familyName: "",
+title: `Feminist and activist`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
         
           Longtime Cambridge resident Judy Norris was involved in the 1971 founding of the Cambridge Women's Center, in Central Square.
@@ -336,8 +345,7 @@ n_bios = [
            <i>This profile is a work in progress. <Br>If you are intested in helping to tell the stories of Cambridge women like Judy Norris, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         FiftyPlus Advocate:<Br>
         <a class="indent" href="https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/">https://www.fiftyplusadvocate.com/2020/05/31/judy-norris-an-in-the-trenches-advocate-for-women/</a>
         <br><Br>
@@ -347,19 +355,27 @@ n_bios = [
         Linkedin:<br>
         <a class="indent" href="https://www.linkedin.com/in/judy-norris-81723829/?isSelfProfile=false">https://www.linkedin.com/in/judy-norris-81723829/?isSelfProfile=false</a>
         `,
-        photos: ["images_bios/Norris.jpg"],
-        photoTitles: ["Source: FiftyPlusAdvocate.com"],
-        dateCreated: "10.16.2026",
-        dateEdited: "",
+categories: ["Activist", "Feminist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.16.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/Norris.jpg"],
+photoTitles: ["Source: FiftyPlusAdvocate.com"],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Feminist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

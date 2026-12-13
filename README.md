@@ -118,7 +118,8 @@ OR:
 \`
 
 `funFactImage:`
-- the name of the image that will be included - just take from one from the "photos:" field
+- the name of the image that will be included - just take from one from the "
+        photos:" field
 
 `firstFact:`
 - if applicable, a short description (sentence fragment) of what the "first" is

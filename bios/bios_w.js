@@ -1,20 +1,16 @@
 w_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wadden",
-        firstName: "Mary",
-        middleName: "Frances",
-        familyName: "",
+lastName: "Wadden",
+firstName: "Mary",
+middleName: "Frances",
+familyName: "",
+title: `Teacher`,
 
-        title: `Teacher`,
         birthDate: "10.24.1924",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "03.25.2001",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "03.25.2001",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Mary Wadden was the daughter of Dr. Joseph M. Wadden and Mary F. (McBride)
             Wadden.  Her mother died before she Mary reached her first birthday.
@@ -26,44 +22,47 @@ w_bios = [
              Avenue in Cambridge. The Cambridge City Council passed a resolution
             in recognition of her life and achievements on April 2, 2001.<br>
             `,
-        otherNotes: "",
-        references: ` <i>City Council resolution</i>, April 2, 2001.<br>
+references: ` <i>City Council resolution</i>, April 2, 2001.<br>
         <i>Cambridge Chronicle</i>, November 1, 1924.<br>
         <I>The Boston Globe</i>, May 30, 1946.<br>
         <I>Cambridge City Directory</i>, 1965.<br>
         Image from Regis College 1945 yearbook.
         `,
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.06.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/mary_wadden.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.06.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wallace",
-        firstName: "Julia",
-        middleName: "Abernethy",
-        familyName: "",
+lastName: "Wallace",
+firstName: "Julia",
+middleName: "Abernethy",
+familyName: "",
+title: `Teacher, human rights activist, volunteer`,
 
-        title: `Teacher, human rights activist, volunteer`,
         birthDate: "05.16.1936",
-        birthLocation: "Shelby, North Carolina",
-        deathDate: "01.03.2010",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Shelby, North Carolina",
+deathDate: "01.03.2010",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Julia
             Abernethy Wallace was the daughter of Ethel (Thomas) and Walter Eugene Abernethy.
@@ -108,47 +107,50 @@ w_bios = [
             presented in honor of the immigrant Cambridge women who work for social justice,
             on International Women's Day, March 8, 2012.
             `,
-        otherNotes: "",
-        references: `
+references: `
             Obituary <i>The Boston Globe</i>, January 5, 2010.<br>
             Family information.<br>
             <i>The Cambridge Chronicle</i>, 18 June 1987.<br>
 
             <i>Cambridge City Directory</i>, 1972.
         `,
+categories: ["Activist", "Teacher/Educator", "Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "04.22.2026",
+mostRecentEditNotes: "added quote from Wallace",
+
         photos: ["images_bios/Juliaquilt_cropped_small.jpg"],
-        photoTitles: [
+photoTitles: [
             "Quilt created by Adbar Ethiopian Women's Alliance in honor of Wallace",
         ],
-        dateCreated: "00.00.2014",
-        dateEdited: "04.22.2026",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added quote from Wallace",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator", "Volunteer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Warrior",
-        firstName: "Betsy",
-        middleName: "",
-        familyName: "",
+lastName: "Warrior",
+firstName: "Betsy",
+middleName: "",
+familyName: "",
+title: `Feminist, human rights activist, tenant's and welfare rights organizer`,
 
-        title: `Feminist, human rights activist, tenant's and welfare rights organizer`,
         birthDate: "00.00.1940",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Boston, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
     
         <p>Betsy
@@ -278,8 +280,7 @@ w_bios = [
                     Nominated by Chris Womendez
         </p>
         `,
-        otherNotes: "",
-        references: `
+references: `
        
             Personal Interview by Sandra Pullman, January 2003.<br>
             Betsy Warrior's work on battered women is cited in R Emerson Dobash, <i>Women,
@@ -290,38 +291,42 @@ w_bios = [
                 Center is discussed in Flora Davis, <i>Moving the Mountain: The Women's
                 Movement in America Since 1960</i>. Simon and Schuster, 1991.
         `,
+categories: ["Activist", "Writer", "Editor"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/bw-head-small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "04.12.2025",
-        photoPos: ["2"],
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First to receieve the Jane Doe Unsung Hero Award",
-        firstFactYear: "1993",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Writer", "Editor"],
-    },
+funFactImage: "",
+firstFact: "First to receieve the Jane Doe Unsung Hero Award",
+firstFactYear: "1993",
+otherNotes: "",
+photoPos: ["2"]
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Whitman",
-        firstName: "Florence",
-        middleName: "",
-        familyName: "Lee",
+lastName: "Whitman",
+firstName: "Florence",
+middleName: "",
+familyName: "Lee",
+title: `Politician (First woman elected to Cambridge City Council)`,
 
-        title: `Politician (First woman elected to Cambridge City Council)`,
         birthDate: "09.04.1862",
-        birthLocation: "Canton, New York",
-        deathDate: "11.22.1948",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Canton, New York",
+deathDate: "11.22.1948",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
             Florence Josephine Lee was born on 4 September 1862 in Canton, New York, to
@@ -359,8 +364,7 @@ w_bios = [
             elected to the Cambridge City Council. She served a single two-year term. She
             died at home in 1948, aged 86 years. 
        `,
-        otherNotes: "",
-        references: `
+references: `
     Image frp, the Cambridge Tribune, March 31, 1923.<br>
             St. Lawrence University website, 
             pages from the Sesquicentennial celebration. <br>
@@ -375,37 +379,41 @@ w_bios = [
             <i>The Cambridge Tribune</i>,  10 November 1923.
 
         `,
+categories: ["Political Leader"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/whitman_florence.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First woman elected to the Cambridge City Council",
-        firstFactYear: "1925",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Political Leader"],
-    },
+funFactImage: "",
+firstFact: "First woman elected to the Cambridge City Council",
+firstFactYear: "1925",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Whitney",
-        firstName: "Anne",
-        middleName: "",
-        familyName: "",
+lastName: "Whitney",
+firstName: "Anne",
+middleName: "",
+familyName: "",
+title: `Sculptor, poet`,
 
-        title: `Sculptor, poet`,
         birthDate: "09.02.1821",
-        birthLocation: "Watertown, Massachusetts",
-        deathDate: "01.23.1915",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "Watertown, Massachusetts",
+deathDate: "01.23.1915",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
             Anne Whitney was the daughter of gentleman farmer
             Nathaniel Whitney and his wife Sarah (Stone). Her family moved from Watertown
@@ -444,8 +452,7 @@ w_bios = [
             She is buried in Mount Auburn Cemetery, Cambridge. Her papers are held in the
             Wellesley College Archives.
             `,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
             Appleton's Encyclopedia</i>.
             <br>
             Reitzes, Lisa B. &#8220;The Political Voice of the Artist: Anne Whitney's &quot;Roma&quot;
@@ -460,40 +467,44 @@ w_bios = [
              Statue image from wikipedia:<br>
              <a class='indent' href="https://commons.wikimedia.org/wiki/File:Charles_Sumner_statue_%28Cambridge,_MA%29_-_Anne_Whitney_sculptor.JPG" >https://commons.wikimedia.org/wiki/File:Charles_Sumner_statue_%28Cambridge,_MA%29_-_Anne_Whitney_sculptor.JPG</a>
         `,
+categories: ["Artist", "Poet"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/Anne_Whitney.jpg",
             "images_bios/whitneySumnerStatue.jpeg",
         ],
-        photoTitles: ["", "Whitney's Charles Sumner statue"],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.08.2025",
+photoTitles: ["", "Whitney's Charles Sumner statue"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Artist", "Poet"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Williams",
-        firstName: "Antoinette",
-        middleName: "",
-        familyName: "Rinaldi",
+lastName: "Williams",
+firstName: "Antoinette",
+middleName: "",
+familyName: "Rinaldi",
+title: `Factory worker, PTA president, volunteer`,
 
-        title: `Factory worker, PTA president, volunteer`,
         birthDate: "08.24.1921",
-        birthLocation: "",
-        deathDate: "12.14.2014",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "",
+deathDate: "12.14.2014",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born
             in Cambridge on Howard Street, Antoinette (Toni) Rinaldi's family moved
@@ -517,43 +528,46 @@ w_bios = [
             home residents. In the summer of 2004, the corner across the street from her
             house was dedicated to Toni and Irvin Williams.<br>
             `,
-        otherNotes: "",
-        references: `Photo courtesy of Toni Williams.
+references: `Photo courtesy of Toni Williams.
        
             <br>Oral interview by Sarah Boyer.<Br>
             <i>Cambridge City Directory</i>, 1926.
         `,
+categories: ["Factory Worker", "Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.14.2014",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Toni%20Williams%20small.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.14.2014",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Factory Worker", "Volunteer"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Window Shop",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Consignment shop`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Window Shop",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Consignment shop`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             The Window Shop began as a consignment shop created
@@ -599,45 +613,48 @@ w_bios = [
             its history. <i>The Window Shop: Safe Harbor for Refugees, 1939-1972</i>,
             was written by by Ellen Miller, Ilse Heyman and Dorothy Dahl, and published
             in 2007 by iUniverse. It is available in bookstores.`,
-        otherNotes: "",
-        references: ` Finding aid, The Window Shop Papers, Schlesinger
+references: ` Finding aid, The Window Shop Papers, Schlesinger
             Library, Radcliffe Institute<br> Eleanor Roosevelt, &#8220;My Day&#8221;, May 30,
             1950; Ellen Miller, Ilse Heyman, Dorothy Dahl<i>The Window Shop: Safe Harbor
                 for Refugees, 1939-1972</i>, Diesel books, 2007.<br>
                 Photo: <i>The Cambridge Book</i>, 1966.
            
         `,
+categories: ["Refugee", "Social/Philanthropic Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/windowshop.JPG"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: ["300"],
 
-        photoHeights: ["300"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Refugee", "Social/Philanthropic Organization"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Winship",
-        firstName: "Joanna",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `First Cambridge schoolmistress`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Winship",
+firstName: "Joanna",
+middleName: "",
+familyName: "",
+title: `First Cambridge schoolmistress`,
+
         birthDate: "08.01.1645",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "11.19.1707",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "11.19.1707",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Joanna Winship was the fourth daughter of Edward Winship, lieutenant of the
             Cambridge militia and his first wife, Jane (Wilkinson) Winship. Her father
@@ -657,8 +674,7 @@ w_bios = [
      
          
             `,
-        otherNotes: "",
-        references: ` <i>An Historic Guide to Cambridge</i>, Appendix &#8220;Edward
+references: ` <i>An Historic Guide to Cambridge</i>, Appendix &#8220;Edward
             Winship&#8221;.<br>
             <i>Massachusetts Town and Vital Records</i>, 1620-1988 for Joanna Winship.<br>
 
@@ -667,38 +683,42 @@ w_bios = [
                <a class='indent' href="https://www.findagrave.com/memorial/20848657/joanna-winship#view-photo=7093541">
             https://www.findagrave.com/memorial/20848657/joanna-winship#view-photo=7093541</a>
         `,
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/winship.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["2"],
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First schoolmistress in Cambridge",
-        firstFactYear: "1675",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Winthrop",
-        firstName: "Hannah",
-        middleName: "",
-        familyName: "Fayerweather",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Eighteenth century woman of letters`,
+        funFact: "",
+funFactImage: "",
+firstFact: "First schoolmistress in Cambridge",
+firstFactYear: "1675",
+otherNotes: "",
+photoPos: ["2"]
+},
+    {
+lastName: "Winthrop",
+firstName: "Hannah",
+middleName: "",
+familyName: "Fayerweather",
+title: `Eighteenth century woman of letters`,
+
         birthDate: "02.26.1726",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "05.06.1790",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "05.06.1790",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Hannah Winthrop was the daughter of Thomas and
             Hannah Waldo Fayerweather. Although her exact birth date is not known, she
@@ -739,8 +759,7 @@ w_bios = [
              A portrait 
             of her in her late thirties, painted
             by John Singleton Copley, is held in the Metropolitan Museum of New York.`,
-        otherNotes: "",
-        references: ` Mercy Otis Warren letters, Mass Historical Society.<br>
+references: ` Mercy Otis Warren letters, Mass Historical Society.<br>
             Kate Davies., <i>Catharine Macaulay and Mercy Otis Warren: The Revolutionary
                 Atlantic and the Politics of Gender.</i> (New York: Oxford University Press,
             2005).<br>
@@ -748,37 +767,41 @@ w_bios = [
                 Image from wikipedia.com:<br>
                  <a class='indent' href="https://commons.wikimedia.org/wiki/File:Mrs._John_Winthrop.jpg" >https://commons.wikimedia.org/wiki/File:Mrs._John_Winthrop.jpg</a>
         `,
+categories: ["Community Leader", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/HANNAH_Winthrop.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.08.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wise",
-        firstName: "Ozeline",
-        middleName: "Barrett",
-        familyName: "Pearson",
+lastName: "Wise",
+firstName: "Ozeline",
+middleName: "Barrett",
+familyName: "Pearson",
+title: `State employee, volunteer`,
 
-        title: `State employee, volunteer`,
         birthDate: "02.28.1902",
-        birthLocation: "Worcester, Massachusetts",
-        deathDate: "05.13.1988",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Worcester, Massachusetts",
+deathDate: "05.13.1988",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Ozeline Barrett Pearson was the second daughter
             of Frances Lavina (Gale) and William B. Pearson. Her father moved from Jamaica
@@ -820,8 +843,7 @@ w_bios = [
             to the <i>Black Women Oral History Project</i> of Schlesinger Library. Ozeline Wise
             died in 1988 and left her papers, as well as those of her sister and her father,
             to Schlesinger Library.`,
-        otherNotes: "",
-        references: ` Ozeline (Pearson) Wise papers and biographical information, Schlesinger
+references: ` Ozeline (Pearson) Wise papers and biographical information, Schlesinger
             Library. <br>Ozeline (Pearson) Wise interview, <i>Black Women Oral History Project</i> of
             Schlesinger Library.<br>
             <i>Cambridge City Directory</i>, 1965.<br>
@@ -830,37 +852,41 @@ w_bios = [
             Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Ozeline_Wise" >https://en.wikipedia.org/wiki/Ozeline_Wise</a>
         `,
+categories: ["Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Ozeline__Wise.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First Black woman employed by the banking department of the Commonwealth of Massachusetts",
-        firstFactYear: "c.1950",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Volunteer"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wise",
-        firstName: "Pearl",
-        middleName: "",
-        familyName: "Katz",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Cambridge community leader; politician`,
+        funFact: "",
+funFactImage: "",
+firstFact: "First Black woman employed by the banking department of the Commonwealth of Massachusetts",
+firstFactYear: "c.1950",
+otherNotes: ""
+},
+    {
+lastName: "Wise",
+firstName: "Pearl",
+middleName: "",
+familyName: "Katz",
+title: `Cambridge community leader; politician`,
+
         birthDate: "09.15.1901",
-        birthLocation: "",
-        deathDate: "08.08.1999",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "",
+deathDate: "08.08.1999",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Pearl
             Katz, the daughter of Julius Katz, was born in Kovno, Russia, in 1900 or 1901.
@@ -895,45 +921,48 @@ w_bios = [
             After Wise's
             retirement from the City Council, she worked at the Cambridge Housing Authority
             for many years. Her papers are held at Schlesinger Library, Radcliffe Institute.`,
-        otherNotes: "",
-        references: ` <i>Cambridge Chronicle</i>, August 12,1999.
+references: ` <i>Cambridge Chronicle</i>, August 12,1999.
         <br>Schlesinger
             Library biography and guide to Pearl Katz Wise papers.<br>
             <i>Cambridge City Directory</i>, 1930 & 1965.<br>
             FindAGrave.com:<br>
             <a class='indent' href="https://www.ancestry.com/search/collections/60525/records/146988896?tid=&pid=&queryId=408823c2-fecb-4a9d-af1a-db3e98971fa5&_phsrc=prV2532&_phstart=successSource">https://www.ancestry.com/search/collections/60525/records/146988896?tid=&pid=&queryId=408823c2-fecb-4a9d-af1a-db3e98971fa5&_phsrc=prV2532&_phstart=successSource</a> 
         `,
+categories: ["Community Leader", "Political Leader"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/wise.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First president of the Parent-Teachers Association at Cambridge High and Latin School",
-        firstFactYear: "1947",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Political Leader"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wolf",
-        firstName: "Alice",
-        middleName: "",
-        familyName: "Koerner",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `State representative, former mayor of Cambridge`,
+        funFact: "",
+funFactImage: "",
+firstFact: "First president of the Parent-Teachers Association at Cambridge High and Latin School",
+firstFactYear: "1947",
+otherNotes: ""
+},
+    {
+lastName: "Wolf",
+firstName: "Alice",
+middleName: "",
+familyName: "Koerner",
+title: `State representative, former mayor of Cambridge`,
+
         birthDate: "12.24.1933",
-        birthLocation: "Vienna, Austria",
-        deathDate: "01.26.2023",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Vienna, Austria",
+deathDate: "01.26.2023",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born in Austria, Alice came to America at the
             age of five with her family who were fleeing the Nazis. She earned a B.S. from
@@ -972,44 +1001,47 @@ w_bios = [
             chapter of the National Organization of Women.
             
             <br><br>Alice Wolf lived at 48 Huron Avenue for more than 40 years. `,
-        otherNotes: "",
-        references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
+references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
                 Wikipedia.com entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Wolf" >https://en.wikipedia.org/wiki/Alice_Wolf</a><br><br>
             <i>The Cambridge Chronicle</i>,  9 May 1991.
 
                 `,
+categories: ["Political Leader", "Refugee"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "04.06.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Alice_Wolf.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "04.06.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Political Leader", "Refugee"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Women's Center",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Community organization`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Women's Center",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Community organization`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
   
@@ -1038,50 +1070,52 @@ w_bios = [
             Resources, and Transition House, a shelter for women and children. Archives
             from 1971 to 1988 are held at Northeastern University Library.</p>
         `,
-        otherNotes: "",
-        references: `Finding
+references: `Finding
             Aid, Northeastern University Library Archives; Annie Popkin Papers, Schlesinger
             Library; Central Square Women's Walking Tour.
             <br>Logo image from Aug. 15, 2025 Facebook post:<br>
              <a class='indent' href="https://www.facebook.com/photo/?fbid=1182736037215446&set=pb.100064371836450.-2207520000/">https://www.facebook.com/photo/?fbid=1182736037215446&set=pb.100064371836450.-2207520000/</a>`,
+categories: ["Educational Institution/School", "Feminist Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/womensctr.png", "images_bios/888MemDr.jpg"],
-        photoTitles: [
+photoTitles: [
             "Women's Center Logo",
             "Plaque ready to be placed on Memorial Drive",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["3"],
+photoHeights: ["", "250"],
 
-        photoHeights: ["", "250"],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/womensctr_sm.png",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact:
             "The Women's Center was founded after a group of women <b>took over a former industrial building at 888 Memorial Drive</b>, " +
             "which led to purchasing a building at 46 Pleasant Street to help underserved women in the city",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Educational Institution/School", "Feminist Organization"],
-    },
+funFactImage: "images_bios/womensctr_sm.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Women's Coffeehouse, 46 Pleasant Street",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Women's Coffeehouse, 46 Pleasant Street",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Feminist community coffeehouse<br>Flourished 1979-ca. 1989`,
 
-        title: `Feminist community coffeehouse<br>Flourished 1979-ca. 1989`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             The Women's Coffeehouse was organized in October
@@ -1111,45 +1145,49 @@ w_bios = [
             minutes, photos, fliers, and audiotapes of performances and press releases.
 
             `,
-        otherNotes: "",
-        references: ` Dominique Tremblay, finding aid for the Women's
+references: ` Dominique Tremblay, finding aid for the Women's
             Coffeehouse Records, prepared October 2006. Northeastern University Library.
            
             <br>Image from <i>Concordia University Press</i>:<br>
              <a class='indent' href="https://press.library.concordia.ca/read/ingredients-for-revolution" >
             https://press.library.concordia.ca/read/ingredients-for-revolution</a>
         `,
-        photos: ["images_bios/womenscoffehouse.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.11.2025",
-        photoPos: ["3"],
-        photoHeights: ["100"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Feminist Organization"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Women's Community Health Center",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+categories: ["Feminist Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.11.2025",
+mostRecentEditNotes: "",
 
-        title: `Woman-owned health and education center<br>1974 - 1981`,
+        photos: ["images_bios/womenscoffehouse.png"],
+photoTitles: [],
+photoHeights: ["100"],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
+    {
+lastName: "Women's Community Health Center",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Woman-owned health and education center<br>1974 - 1981`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Conceived in 1973, the same year of the landmark Supreme Court decision
             affirming a women&rsquo;s right to an abortion, the Women&rsquo;s Community Health Center was organized by
@@ -1213,8 +1251,7 @@ w_bios = [
             </blockquote>
             Watch a <a href="https://bostonlocaltv.org/catalog/V_3YWDHR580M76IGB">1977 interview</a> about the Health Center.
             `,
-        otherNotes: "",
-        references: `
+references: `
             NOTE: The Women&rsquo;s Community Health Center archive is housed at Schlesinger Library, Radcliffe Institute.<br>
             <i>The Cambridge Chronicle</i>, 12 April 1979, 7 September 1981.
 <br>
@@ -1223,37 +1260,41 @@ w_bios = [
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
         `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "05.31.2026",
+mostRecentEditNotes: "added link to video",
+
         photos: ["images_bios/wchc.png"],
-        photoTitles: ["April 1979 Cambridge Chronicle"],
-        dateCreated: "prior to 2009",
-        dateEdited: "05.31.2026",
+photoTitles: ["April 1979 Cambridge Chronicle"],
+photoHeights: ["130"],
 
-        photoHeights: ["130"],
-        mostRecentEditNotes: "added link to video",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Women's Law Collective",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `Woman-led law collective<br>1970s`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Women's Law Collective",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Woman-led law collective<br>1970s`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             The Women&rsquo;s Law Collective started at 678 Massachusetts Avenue and
             relocated to 187 Hampshire Street in 1982. It was one of many law collectives in Cambridge and Boston at the
@@ -1282,8 +1323,7 @@ w_bios = [
             University started the first law communes in Central Square, Cambridge, later joined by The Women&rsquo;s
             Law Collective. Radical Boston College law students met informally in a church in Boston&rsquo;s South End
             while another law collective was formed in Dorchester.&quot; `,
-        otherNotes: "",
-        references: ` Written by Kimm Topping, printed in Mapping Feminist
+references: ` Written by Kimm Topping, printed in Mapping Feminist
             Cambridge guidebook, 2019:
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
             https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
@@ -1292,37 +1332,42 @@ w_bios = [
             <i>The Cambridge Chronicle</i>, 21 February 1974.
 
         `,
-        photos: ["images_bios/womenslaw.png"],
-        photoTitles: ["Listing from 1974 Cambridge Chronicle"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["3"],
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Women's School of Cambridge",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Alternative feminist education center<br>1971-1992`,
+        photos: ["images_bios/womenslaw.png"],
+photoTitles: ["Listing from 1974 Cambridge Chronicle"],
+photoHeights: ["200"],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: true,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
+    {
+lastName: "Women's School of Cambridge",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Alternative feminist education center<br>1971-1992`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             The Women's School was established in 1971 by twenty women who were involved with the <a href="https://cwhp.cambridgema.gov/bios.html?lNm=WomensCenter&mNm=&fNm=">Women's
@@ -1341,45 +1386,49 @@ w_bios = [
             women's school of its type in the United States. The archive of the school,
             as well as its library, is held in the Special Collections of the Library at
             Northeastern University, Boston.`,
-        otherNotes: "",
-        references: `Special Collections, Northeastern University, Boston.
+references: `Special Collections, Northeastern University, Boston.
             Online guide.<br>
             The Women's History Tour of Cambridge.<br>
             <i>The Cambridge Chronicle</i>, 29 May 1986.
             <br><i>The Cambridge Chronicle</i>, 22 February 1979.
 
         `,
-        photos: ["images_bios/womenschool.png"],
-        photoTitles: ["1979 listing in the Cambridge Chronicle"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["3"],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Educational Institution/School", "Feminist Organization"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Wong",
-        firstName: "Lee",
-        middleName: "Shee",
-        familyName: "Fong",
+categories: ["Educational Institution/School", "Feminist Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Restaurant owner`,
+        photos: ["images_bios/womenschool.png"],
+photoTitles: ["1979 listing in the Cambridge Chronicle"],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
+    {
+lastName: "Wong",
+firstName: "Lee",
+middleName: "Shee",
+familyName: "Fong",
+title: `Restaurant owner`,
+
         birthDate: "00.00.1903",
-        birthLocation: "Canton, China",
-        deathDate: "04.26.1994",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Canton, China",
+deathDate: "04.26.1994",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
         Lee Shee Fong (she went by "Shee") co-owned and ran a restaurant in Cambridge and raised ten children.
@@ -1452,8 +1501,7 @@ w_bios = [
         <hr>
         Below are more images of Lee Shee Wong's daughters:
           `,
-        otherNotes: "",
-        references: `
+references: `
         
         <i>Cambridge City Directory</i>, 1954.<br>
 
@@ -1474,6 +1522,13 @@ w_bios = [
         <a class='indent' href="https://agassiz.org/wp-content/uploads/2009/11/Whistler-September-1995.pdf">https://agassiz.org/wp-content/uploads/2009/11/Whistler-September-1995.pdf</a> (no longer available)<Br>
 
         `,
+categories: ["Restaurant Owner", "Community member"],
+authors: "Anthony Beckwith",
+dateCreated: "03.04.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/wong_mary.png",
             "images_bios/wong_eveline.png",
@@ -1483,7 +1538,7 @@ w_bios = [
             "images_bios/wong_mary2.jpeg",
             "images_bios/wong_dorothy.png",
         ],
-        photoTitles: [
+photoTitles: [
             "Shee's daughter Mary at CHLS, 1945",
             "CHLS Yearbook, 1948",
             "Eveline's 1952 wedding",
@@ -1492,35 +1547,33 @@ w_bios = [
             "Mary Wong",
             "1953, CHLS Yearbook",
         ],
-        dateCreated: "03.04.2026",
-        dateEdited: "",
-        photoPos: [""],
-        photoHeights: ["200", "", "500", "", "", "200", ""],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Restaurant Owner", "Community member"],
-    },
-    {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Whitney",
-        firstName: "Emma",
-        middleName: "Sargent",
-        familyName: "Barbour",
+photoHeights: ["200", "", "500", "", "", "200", ""],
 
-        title: `Sunday school teacher`,
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: [""]
+},
+    {
+lastName: "Whitney",
+firstName: "Emma",
+middleName: "Sargent",
+familyName: "Barbour",
+title: `Sunday school teacher`,
+
         birthDate: "11.20.1843",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "12.27.1888",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "12.27.1888",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
         Emma Barbour grewup and lived in Cambridge in the years surrounding the Civil War. While she did not write articles about
@@ -1550,8 +1603,7 @@ w_bios = [
         Emma married William Henry Whitney in her parents' living room on February 18, 1868 and the couple had four children together. 
         She is buried at Mt. Auburn Cemetery in Cambridge.
                 `,
-        otherNotes: "",
-        references: `
+references: `
        <i>The Cambridge Chronicle</i>, Volume 143, Number 50, 14 December 1989.<br><br>
         <i>Cambridge City Directory</i>, 1965. <br><Br>
         Short preview of the book:<br>
@@ -1572,43 +1624,48 @@ w_bios = [
         Moskow, Shirley Blotnick. <i>Emma's World: An Intimate Look at Lives Touched by the Civil War Era</i>.
     Far Hills, N.J. : New Horizon Press, 2019.
         `,
+categories: ["Teacher/Educator", ""],
+authors: "Anthony Beckwith",
+dateCreated: "10.24.2026",
+editors: "Anthony Beckwith",
+dateEdited: "11.16.2026",
+mostRecentEditNotes: "Added information and quotes from the Moskow book",
+
         photos: [
             "images_bios/barbour_emma.png",
             "images_bios/barbour_news.png",
         ],
-        photoTitles: [
+photoTitles: [
             "Moskow's book about Barbour<Br>Source: abebooks.com",
             "Dec. 14, 1989<br>Moskow reached out through the Cambridge Chronicle to find a picture of Emma",
         ],
-        dateCreated: "10.24.2026",
-        dateEdited: "11.16.2026",
-        photoPos: [""],
-        photoHeights: ["", "150"],
-        mostRecentEditNotes: "Added information and quotes from the Moskow book",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator", ""],
-    },
-     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "White",
-        firstName: "Adina",
-        middleName: "E.",
-        familyName: "",
+photoHeights: ["", "150"],
 
-        title: `Artist, teacher, and businesswoman`,
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: [""]
+},
+     {
+lastName: "White",
+firstName: "Adina",
+middleName: "E.",
+familyName: "",
+title: `Artist, teacher, and businesswoman`,
+
         birthDate: "00.00.1861",
-        birthLocation: "New Richmond, Ohio",
-        deathDate: "00.00.1930",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New Richmond, Ohio",
+deathDate: "00.00.1930",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
        Adina White grew up in Ohio attending segregated schools. Despite the obstacles, she showed great artistic talent and went on to
@@ -1635,8 +1692,7 @@ w_bios = [
         A detailed article on White's life can be found at the 
         <a href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">Mt. Auburn Cemetery website</a>.
                 `,
-        otherNotes: "",
-        references: `
+references: `
      
         Rice University CaMP Anthropology article:<Br>
         <a class="indent" href="https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/">https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/</a>
@@ -1650,23 +1706,32 @@ w_bios = [
         <a class="indent" href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">https://mountauburn.org/notable-residents/adina-e-white-1861-1930/</a>.
 
         `,
+categories: ["Teacher", "Artist", "Businesswoman"],
+authors: "Anthony Beckwith",
+dateCreated: "11.07.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/white_adina.png",
         ],
-        photoTitles: [
+photoTitles: [
             "A rendering of Adina White for an article in <br><i>The Boston Globe</i>, Feb. 4, 1900",
         ],
-        dateCreated: "11.07.2026",
-        dateEdited: "",
-        photoPos: [""],
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+photoHeights: [""],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher", "Artist", "Businesswoman"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: [""]
+},
 ];

@@ -1,20 +1,16 @@
 c_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Cambridge Neighborhood House",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Cambridge Neighborhood House",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Neighborhood house, community organization<br>1878-1973`,
 
-        title: `Neighborhood house, community organization<br>1878-1973`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             In 1878, Pauline Agassiz Shaw,
@@ -46,44 +42,47 @@ c_bios = [
             the organization were
             relocated to the Margaret Fuller House at 71 Cherry Street.
             `,
-        otherNotes: "",
-        references: `<i>George Wright Collection</i> at the Cambridge Historical
+references: `<i>George Wright Collection</i> at the Cambridge Historical
             Society<br>37th
             Annual Report of Cambridge Social Union.
             <br><i>4word</i>, October 2001.<br>
             <i>Cambridge Chronicle</i>, 28 January 1971.
         `,
+categories: ["Social/Philanthropic Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/neighborhood house on moore.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Social/Philanthropic Organization"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Cambridge Political Equality Association",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `Political education and suffrage organization<br>1896 - ca.1920`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Cambridge Political Equality Association",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Political education and suffrage organization<br>1896 - ca.1920`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             This political education committee was founded
@@ -133,44 +132,47 @@ c_bios = [
             CPEA later became
             part of MWSA and appears to have been the forerunner of the Cambridge League
             of Women Voters, formed after women's votes were secured nationally.`,
-        otherNotes: "",
-        references: ` Schlesinger Library Archive finding aids for the
+references: ` Schlesinger Library Archive finding aids for the
             Cambridge Political Equality Association and for Grace A Johnson.<br>
                <i>The Cambridge Tribune</i>,  30 January 1909.<br>
            <i>The Cambridge Sentinel</i>,  26 May 1917.<br>
             Image from Ida M. Tarbell Collection, 1890-1944, Merrick Archives and Special Collections, Pelletier Library, Allegheny College.
         `,
+categories: ["Suffragists/Suffrage Group"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.28.2025",
+mostRecentEditNotes: "",
+
         photos: ["", "images_bios/cpea.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.28.2025",
+photoTitles: [],
+photoHeights: [215],
 
-        photoHeights: [215],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Suffragists/Suffrage Group"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Cambridge School of Architecture and Landcape Architecture",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Cambridge School of Architecture and Landcape Architecture",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Women's educational instituion`,
 
-        title: `Women's educational instituion`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
              The Cambridge School was the first to offer women
@@ -210,8 +212,7 @@ c_bios = [
             School Corporation formally dissolved in 1945. The archives of the school are
             held at Smith College and include student transcripts and faculty reports as
             well as other documents and exhibitions.`,
-        otherNotes: "",
-        references: `Dorothy May Anderson, <i>Women, Design and the
+references: `Dorothy May Anderson, <i>Women, Design and the
                 Cambridge School</i>. Cambridge School of Architecture and Landscape Architecture
             records at Smith College 
             and in William Allan Neilsen's presidential archives at Smith College.<br>
@@ -224,39 +225,42 @@ c_bios = [
             Register of Historic Places Registration Form/National Historic Landmark Nomination
             Form.
         `,
-        photos: ["images_bios/CSALA_195x250.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Educational Institution/School", "School/Institution"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/CSALA_195x250.jpeg",
+        photos: ["images_bios/CSALA_195x250.jpeg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact:
             "CSALA was the first such school to <b>offer women graduate training</b> in both architecture and landscape architecture under a single faculty",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Educational Institution/School", "School/Institution"],
-    },
+funFactImage: "images_bios/CSALA_195x250.jpeg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Cannon",
-        firstName: "Annie",
-        middleName: "Jump",
-        familyName: "",
+lastName: "Cannon",
+firstName: "Annie",
+middleName: "Jump",
+familyName: "",
+title: `Astronomer`,
 
-        title: `Astronomer`,
         birthDate: "12.11.1863",
-        birthLocation: "Dover, Delaware",
-        deathDate: "04.13.1941",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Dover, Delaware",
+deathDate: "04.13.1941",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
             Born
@@ -308,8 +312,7 @@ c_bios = [
             suffrage and a member of the National Women's Party and a popular lecturer
             on her subject.
             `,
-        otherNotes: "",
-        references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
+references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
             Marilyn and Joy Harvey. <i>Biographical Dictionary of Women Scientists</i>,
             (2000).<br>
              <i>San Bernardino County Sun</i>, May 13, 1932.<br>
@@ -320,37 +323,41 @@ c_bios = [
             <br>Image from wikipedia.com:
             <br><a class='indent' href="https://en.wikipedia.org/wiki/Annie_Jump_Cannon" >https://en.wikipedia.org/wiki/Annie_Jump_Cannon</a>
         `,
+categories: ["Scientist", "Suffragists/Suffrage Group", "Astronomer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "02.19.2026",
+mostRecentEditNotes: "added newspaper article quote about Cannon",
+
         photos: ["images_bios/annie cannon.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.19.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added newspaper article quote about Cannon",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Scientist", "Suffragists/Suffrage Group", "Astronomer"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Cannon",
-        firstName: "Cornelia",
-        middleName: "",
-        familyName: "James",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Writer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Cannon",
+firstName: "Cornelia",
+middleName: "",
+familyName: "James",
+title: `Writer`,
+
         birthDate: "11.17.1876",
-        birthLocation: "Saint Paul, Minnesota",
-        deathDate: "12.07.1969",
-        deathLocation: "Franklin, New Hampshire",
+birthLocation: "Saint Paul, Minnesota",
+deathDate: "12.07.1969",
+deathLocation: "Franklin, New Hampshire",
+
         narrative: `
 
             Brought up in Minnesota, Cornelia James married
@@ -411,8 +418,7 @@ c_bios = [
              generally considered today to have been a set of racist and xenophobic theories.
           
           `,
-        otherNotes: "",
-        references: `Marion Cannon Schlesinger, <i>Snatched from Oblivion</i>,
+references: `Marion Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             Little Brown (1997).<br>
             Cambridge Public Library &#8220;Penwomen of Cambridge Past: Biographies
             of Our Literary Foremothers&#8221;.<br>
@@ -424,37 +430,41 @@ c_bios = [
 
 
         `,
+categories: [""],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.11.2026",
+mostRecentEditNotes: "added excerpt of 1938 Cannon letter to the editor",
+
         photos: ["images_bios/Cornelia_Cannon_in_~April_1948.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.11.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added excerpt of 1938 Cannon letter to the editor",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [""],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Cantabrigia Club",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Cantabrigia Club",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Educational and philanthropic woman's club<br>Founded 1892`,
 
-        title: `Educational and philanthropic woman's club<br>Founded 1892`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
 
@@ -478,8 +488,7 @@ c_bios = [
             <br> <br>The club extended to philanthropy and for a time maintained a settlement house
             in the city and contributed a &#8220;Cantabrigia free bed&#8221; to the Cambridge
             Hospital.`,
-        otherNotes: "",
-        references: `
+references: `
             <i>27th Annual report of Cambridge Social Union</i> October 31, 1889, p 12,
             (see George Wright Collection at The Cambridge Historical Society).
             <br>
@@ -496,37 +505,41 @@ c_bios = [
                 <br>Photo from <i>The Cambridge Tribune</i>,  29 October 1892.
 
         `,
+categories: ["Social/Philanthropic Organization", "Women's Club"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/cantabrigia.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Social/Philanthropic Organization", "Women's Club"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Cell 16",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Cell 16",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Feminist organization`,
 
-        title: `Feminist organization`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
  
 
@@ -552,44 +565,47 @@ c_bios = [
             <br> <br> In February
             1974, Female Liberation disbanded as a result of conflicts between members who
             belonged to the Socialist Workers Party and the majority who did not. `,
-        otherNotes: "",
-        references: ` Cell 16 archives, Northwestern Library, Women's
+references: ` Cell 16 archives, Northwestern Library, Women's
             Movement Archives.Files include administrative files and artwork of the magazines
             as well as copies of <i>The Second Wave</i>.
         `,
-        photos: ["images_bios/The_Second_Wave_First_Issue_Cover.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Feminist Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/The_Second_Wave_First_Issue_Cover.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Feminist Organization"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Chall",
-        firstName: "Jeanne",
-        middleName: "Sternlicht",
-        familyName: "",
-
-        title: `Reading expert, psychologist,
+lastName: "Chall",
+firstName: "Jeanne",
+middleName: "Sternlicht",
+familyName: "",
+title: `Reading expert, psychologist,
                 educator`,
+
         birthDate: "01.01.1921",
-        birthLocation: "Poland",
-        deathDate: "11.27.1999",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Poland",
+deathDate: "11.27.1999",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
 
             Jeanne
@@ -627,45 +643,48 @@ c_bios = [
             on this topic,<i>The Reading Crisis: Why Poor Children Fall Behind</i> (1990).
             Her final book, <i>The Academic Achievement Challenge: What Really Works in
                 Classrooms</i>, was published after her death in 2000.`,
-        otherNotes: "",
-        references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
+references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
             <a
                 href="http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html" >http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html</a><br>
             <i>Harvard Gazette</i> obituary December 2 1999.<br><Br>
             Wikipedia page:<br>
             <a class="indent" href="https://en.wikipedia.org/wiki/Jeanne_Chall">https://en.wikipedia.org/wiki/Jeanne_Chall</a>
         `,
+categories: ["Teacher/Educator", "Psychologist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "11.17.2026",
+mostRecentEditNotes: "Added birth and death locations",
+
         photos: ["images_bios/jeanne chall.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "11.17.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "Added birth and death locations",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Psychologist"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Chen",
-        firstName: "Joyce",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Celebrity chef and entrepreneur`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Chen",
+firstName: "Joyce",
+middleName: "",
+familyName: "",
+title: `Celebrity chef and entrepreneur`,
+
         birthDate: "09.14.1917",
-        birthLocation: "Beijing, China",
-        deathDate: "08.23.1994",
-        deathLocation: "",
+birthLocation: "Beijing, China",
+deathDate: "08.23.1994",
+deathLocation: "",
+
         narrative: `
 
             Joyce Chen was born Liao Chia-ai in Beijing.  After marrying, she and her husband Thomas moved to 
@@ -705,43 +724,46 @@ c_bios = [
             Kenneth Galbraith, James Beard, Julia Child, and Henry Kissinger."
             </blockquote>
             `,
-        otherNotes: "",
-        references: ` <i>Boston</i> <i>Globe</i>, May 19, 1994.
+references: ` <i>Boston</i> <i>Globe</i>, May 19, 1994.
             
         <br>Wikipedia entry:<br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Joyce_Chen_(chef)">https://en.wikipedia.org/wiki/Joyce_Chen_(chef)</a>
         `,
+categories: ["Businesswoman", "Chef"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.30.2026",
+mostRecentEditNotes: "added 1994 Boston Globe quote",
+
         photos: ["images_bios/joycechen.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.30.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added 1994 Boston Globe quote",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "Opened the first Mandarin Chinese restaurant in New England",
-        firstFactYear: "1958",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman", "Chef"],
-    },
+funFactImage: "",
+firstFact: "Opened the first Mandarin Chinese restaurant in New England",
+firstFactYear: "1958",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Child",
-        firstName: "Julia",
-        middleName: "Carolyn",
-        familyName: "McWilliams",
+lastName: "Child",
+firstName: "Julia",
+middleName: "Carolyn",
+familyName: "McWilliams",
+title: `Celebrity chef, author, television personality`,
 
-        title: `Celebrity chef, author, television personality`,
         birthDate: "08.15.1912",
-        birthLocation: "Pasadena, California",
-        deathDate: "08.13.2004",
-        deathLocation: "Montecito, California",
+birthLocation: "Pasadena, California",
+deathDate: "08.13.2004",
+deathLocation: "Montecito, California",
+
         narrative: `
     
             Julia Child was born in Pasadena California. She
@@ -812,8 +834,7 @@ c_bios = [
             
             The papers of Julia
             Child (1920-1993) are in the Schlesinger Library at Radcliffe. `,
-        otherNotes: "",
-        references: ` Schlesinger Library, Julia Child collection guide.<br>
+references: ` Schlesinger Library, Julia Child collection guide.<br>
             <i>Treasury of Women's Quotations</i> by Carolyn Warner, Prentice Hall,
             Englewood Cliffs, NJ, 1992.<br>
             Schlesinger Papers:<br>
@@ -830,37 +851,41 @@ c_bios = [
             <a class='indent' href="https://www.npr.org/2001/11/09/1133015/goodbye-julia-child">https://www.npr.org/2001/11/09/1133015/goodbye-julia-child</a>
 
         `,
+categories: ["Chef"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.14.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Julia_Child_restore.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.14.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Chef"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Child Care Resource Center (CCRC)",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Affordable childcare organization`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Child Care Resource Center (CCRC)",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Affordable childcare organization`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             In 1971, Quaker
@@ -882,8 +907,7 @@ c_bios = [
             employees. Its Multicultural Project promoted non-discriminatory practices in early childhood settings
             and became independent with a Rockefeller Foundation grant.<br>
             `,
-        otherNotes: "",
-        references: `Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:<br>
+references: `Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:<br>
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf
             </a><br>
@@ -893,41 +917,45 @@ c_bios = [
             Library, Radcliffe Institute.
 
         `,
-        photos: ["images_bios/ccrc.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2019",
-        dateEdited: "12.20.2025",
-        photoPos: ["2"],
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Kimm Topping",
-        categories: [
+categories: [
             "Childcare Provider",
             "Business or Service Provider (Women-Owned, Feminist)",
         ],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "City Girl Cafe",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+authors: "Kimm Topping",
+dateCreated: "prior to 2019",
+editors: "Anthony Beckwith",
+dateEdited: "12.20.2025",
+mostRecentEditNotes: "",
 
-        title: `Restaurant and feminist gathering place<br>Founded 1997`,
+        photos: ["images_bios/ccrc.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
+    {
+lastName: "City Girl Cafe",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Restaurant and feminist gathering place<br>Founded 1997`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             City Girl Cafe was a favorite gathering place for local feminists and gay rights activists. <br><br>
@@ -950,8 +978,7 @@ c_bios = [
             chef) with her friend, Lauren Anderson. Khavala and Lauren maintained the restaurant&rsquo;s original name
             and much of the menu.
             `,
-        otherNotes: "",
-        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -965,40 +992,44 @@ c_bios = [
 
 
         `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "00.00.2008",
+editors: "Anthony Beckwith",
+dateEdited: "12.20.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/city-girl-cafe-1-square-0721ede4631d516b7a3d1cbcd61e5b6b-of0zjyvr75k2.jpg",
             "images_bios/citygirl2.png",
         ],
-        photoTitles: ["", "Cheryl Schwarz and Merry Moscato"],
-        dateCreated: "00.00.2008",
-        dateEdited: "12.20.2025",
+photoTitles: ["", "Cheryl Schwarz and Merry Moscato"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Clayground",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Clayground",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Women-owned pottery business and collective<br>Founded 1976`,
 
-        title: `Women-owned pottery business and collective<br>Founded 1976`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             Clayground was co-owned and created by Annie Hoffman and Carole Ann Fer as a
@@ -1024,48 +1055,51 @@ c_bios = [
             arts studio named Art &amp; Soul.<br>
           
             `,
-        otherNotes: "",
-        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
 <br>Photo: <i>Cambridge Chronicle</i>, 24 October 1989.
         `,
-        photos: ["images_bios/clayground.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/clayground2.png",
+        photos: ["images_bios/clayground.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact:
             "Clayground was a <b>women-owned pottery business and collective, " +
             "founded in 1976</b> by Annie Hoffman and Carole Ann Fer. Women did all" +
             " of the renovations of the Hampshire Street location, including electrical and plumbing." +
             '<br><br> Annie recalls: "We were making vessels. The body is a vessel, and a house is an outer ' +
             'vessel, so <b>learning how to renovate a space was essential and empowering for us as women."</b>',
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
+funFactImage: "images_bios/clayground2.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Cohen",
-        firstName: "Bertha",
-        middleName: "E.",
-        familyName: "",
+lastName: "Cohen",
+firstName: "Bertha",
+middleName: "E.",
+familyName: "",
+title: `Resident and property owner/developer`,
 
-        title: `Resident and property owner/developer`,
         birthDate: "00.00.1898",
-        birthLocation: "Poland",
-        deathDate: "02.01.1965",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Poland",
+deathDate: "02.01.1965",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Bertha Cohen was a Polish immigrant who came to
             Boston at the age of twenty-two. She worked as a milliner in the old Chandler
@@ -1103,8 +1137,7 @@ c_bios = [
             Her estate was estimated at about twelve million dollars at her death and included
             a number of companies including Curtis Realty, Inc., Cober Realty Inc., Hemenway
             Investment Co., Melrose Realty Co. Inc., and the Strathcona Realty Trust.`,
-        otherNotes: "",
-        references: `
+references: `
             Charles M. Sullivan, <i>Old Cambridge </i>manuscript. MIT press.<br>
             Jacob Rader Marcus, The American Jewish Woman, 1654-1980 (1981) p. 117.<br>
             Eric Von Scmidt and Jim Rooney, <i>Baby, Let Me Follow You Down: The illustrated
@@ -1117,37 +1150,41 @@ c_bios = [
             Bertha Cohen's Estate&#8221;), Harvard University archives.<br>
             Image from GoogleMaps.
         `,
+categories: ["Businesswoman"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/cohen.png"],
-        photoTitles: ["992 Memorial Drive"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: ["992 Memorial Drive"],
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Comstock",
-        firstName: "Ada",
-        middleName: "Louise",
-        familyName: "",
+lastName: "Comstock",
+firstName: "Ada",
+middleName: "Louise",
+familyName: "",
+title: `Educator, college dean, college president`,
 
-        title: `Educator, college dean, college president`,
         birthDate: "12.11.1876",
-        birthLocation: "Moorhead, Minnesota",
-        deathDate: "12.12.1973",
-        deathLocation: "New Havin, Connecticut",
+birthLocation: "Moorhead, Minnesota",
+deathDate: "12.12.1973",
+deathLocation: "New Havin, Connecticut",
+
         narrative: `
             Born in Moorhead, Minnesota" to Solomon G. Comstock,
             a successful lawyer and politician, Ada Comstock was the eldest of three children.
@@ -1198,43 +1235,46 @@ c_bios = [
             papers are in the Smith College archive and other papers dealing with Radcliffe
             are held in the Radcliffe College archives in Schlesinger Library 
             `,
-        otherNotes: "",
-        references: `<i>Notable American Women, Modern Period</i><br>
+references: `<i>Notable American Women, Modern Period</i><br>
             Ada Louise Comstock papers, Smith College.<br>Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Ada_Comstock">https://en.wikipedia.org/wiki/Ada_Comstock</a>
             <br><i>Cambridge City Directory</i>, 1928.
         `,
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Ada-Comstock-1905.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First woman elected chair of the board of a Harvard Teaching Hospital",
-        firstFactYear: "1923",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "First woman elected chair of the board of a Harvard Teaching Hospital",
+firstFactYear: "1923",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Cooke",
-        firstName: "Lucy",
-        middleName: "",
-        familyName: "Ainsworth",
+lastName: "Cooke",
+firstName: "Lucy",
+middleName: "",
+familyName: "Ainsworth",
+title: `Healer, clairvoyant`,
 
-        title: `Healer, clairvoyant`,
         birthDate: "05.04.1819",
-        birthLocation: "Calais, Vermont",
-        deathDate: "00.00.1895",
-        deathLocation: "",
+birthLocation: "Calais, Vermont",
+deathDate: "00.00.1895",
+deathLocation: "",
+
         narrative: `
             Lucy Ainsworth, also known as &#8220;Sleeping
             Lucy&#8221; was born in Vermont to Lucy (Burnham) and Luther Ainsworth. As a
@@ -1289,8 +1329,7 @@ c_bios = [
              Smith submitted a plea of insanity and was committed to an asylum in lieu of a prison sentence.)</i>
 
             `,
-        otherNotes: "",
-        references: ` 
+references: ` 
             Vermont Women's History Project, Vermont Historical Society<br> The painted portrait is listed as &#8220;Lucy
             Ainsworth Cooke.&#8221;.<br>
             Newkirk, McDonald, &quot;Sleeping Lucy.&quot; Published by the Author, 30 W.
@@ -1299,37 +1338,41 @@ c_bios = [
             <br><i>The Cambridge Tribune</i>, 1 June 1895, 19 October 1895, 23 November 1895.<br>
             <i>The Cambridge Chronicle</i>, 24 May 1973.
         `,
+categories: ["Clairvoyant"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/lucy cooke.webp"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Clairvoyant"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Cummins",
-        firstName: "Rose",
-        middleName: "Marie",
-        familyName: "",
+lastName: "Cummins",
+firstName: "Rose",
+middleName: "Marie",
+familyName: "",
+title: `Founder of Centro Presente`,
 
-        title: `Founder of Centro Presente`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             <br>Originally from Louisville, Kentucky, Sister Rose Marie Cummins
             joined the Dominican Order soon after graduation. Sister Rose lived and taught at the San Carlos School in Aguadilla, Puerto Rico from 1966
@@ -1366,8 +1409,7 @@ c_bios = [
             and was celebrated in Cambridge at the twenty-fifth anniversary of Centro Presente
             in December 2006.
             `,
-        otherNotes: "",
-        references: ` &#8220;Sister Rose Marie Cummins&#8221;, Environmental
+references: ` &#8220;Sister Rose Marie Cummins&#8221;, Environmental
             Quality Commission Earth Day, Earth Day 2006.<br> 
            
             &#8220;The evolution of the Latino Community in Cambridge Massachusetts&#8221;,
@@ -1381,38 +1423,42 @@ c_bios = [
             <i>Cambridge Chronicle</i>, December 21, 2006.
             <br>Photo courtesy of Rose Marie Cummins.
         `,
+categories: [""],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "02.20.2026",
+mostRecentEditNotes: "added references and photos",
+
         photos: ["images_bios/Cummins2.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.20.2026",
-        photoPos: [3],
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added references and photos",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [""],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Curtin",
-        firstName: "Jane",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Comedia, actress`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: [3]
+},
+    {
+lastName: "Curtin",
+firstName: "Jane",
+middleName: "",
+familyName: "",
+title: `Comedia, actress`,
+
         birthDate: "09.06.1947",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Jane Curtin was born in Cambridge and attended
             a Catholic school there. She then went to New York City where she studied at
@@ -1471,8 +1517,7 @@ c_bios = [
             children's health and childcare initiatives. In 1991, she received the
             Danny Kaye Humanitarian Award for this work. <br>
             `,
-        otherNotes: "",
-        references: `
+references: `
             <i>Cambridge Chronicle</i>. Sept 6, 2000.<br>
             hollywood.com.<br>
             <br>Image from wikipedia.com:
@@ -1484,45 +1529,48 @@ c_bios = [
             <A class='indent' href="https://www.newyorker.com/culture/the-new-yorker-interview/jane-curtin-is-playing-it-straight">link</a>
         
             `,
+categories: ["Actress"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.30.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/Jane_Curtin_at_the_41st_Emmy_Awards_cropped_and_altered.jpg",
         ],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.30.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage:
-            "images_bios/Jane_Curtin_at_the_41st_Emmy_Awards_cropped_and_altered.jpg",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             "Curtin was born in Cambridge. When in her senior year of high school, she went to a theater in Inman Square with a " +
             'friend who was auditioning for an improv show. When the director asked "Anybody' +
             ' else want to audition?" Curtin got up on stage and performed, despite having no improv experience, <B>and ended up getting the job.</b>' +
             " Curtin went on to become an <b>internationally-known actress and comedian.</b>",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Actress"],
-    },
+funFactImage:
+            "images_bios/Jane_Curtin_at_the_41st_Emmy_Awards_cropped_and_altered.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Crossley",
-        firstName: "Callie",
-        middleName: "",
-        familyName: "",
+lastName: "Crossley",
+firstName: "Callie",
+middleName: "",
+familyName: "",
+title: `Journalist, radio and television contributor`,
 
-        title: `Journalist, radio and television contributor`,
         birthDate: "",
-        birthLocation: "Memphis, Tennessee",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Memphis, Tennessee",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
            Callie Crossley graduated in 1973 from Wellesley Colllege with an English degree. She then began
            her career as a journalist, working for radio station WREC in Memphis, Tennesee, in 1974. 
@@ -1541,8 +1589,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
             and <i>Basic Black</i> (as a frequent host) and she currently hosts <i>The Callie Crossley Show</i> on WGBH (as of 2026).
         
             `,
-        otherNotes: "",
-        references: `
+references: `
       
         Crossley's webpage:<Br>
         <A class="indent" href="https://www.calliecrossley.com/">https://www.calliecrossley.com/</a><br><Br>
@@ -1566,37 +1613,41 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
 
      
             `,
+categories: ["Writer"],
+authors: "Anthony Beckwith",
+dateCreated: "10.12.2026",
+editors: "Anthony Beckwith",
+dateEdited: "12.12.2026",
+mostRecentEditNotes: "Added more biographical information.",
+
         photos: ["images_bios/Callie_Crossley.jpg"],
-        photoTitles: ["Source: wikipedia"],
-        dateCreated: "10.12.2026",
-        dateEdited: "12.12.2026",
+photoTitles: ["Source: wikipedia"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "Added more biographical information.",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Chase",
-        firstName: "Faith",
-        middleName: "",
-        familyName: "",
+lastName: "Chase",
+firstName: "Faith",
+middleName: "",
+familyName: "",
+title: `Educator`,
 
-        title: `Educator`,
         birthDate: "05.24.1929",
-        birthLocation: "Worcester, Massachusetts",
-        deathDate: "08.08.2024",
-        deathLocation: "Connecticut",
+birthLocation: "Worcester, Massachusetts",
+deathDate: "08.08.2024",
+deathLocation: "Connecticut",
+
         narrative: `
         
            Faith Chase and her family lived in Cambridge for almost 60 years, where she built a career as an early childhood educator, 
@@ -1613,26 +1664,33 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
             If you are intested in helping to tell the stories of Cambridge women like Faith Chase, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         Tribute Archive obituary:<Br>
        <a class="indent" href="https://www.tributearchive.com/obituaries/32751383/faith-chase">https://www.tributearchive.com/obituaries/32751383/faith-chase</a><Br>
        Shady Hill website:<br>
        <A class="indent" href="https://shs.myschoolapp.com/page/give/the-faith-chase-fund?siteId=751&ssl=1">https://shs.myschoolapp.com/page/give/the-faith-chase-fund?siteId=751&ssl=1</a>
             `,
-        photos: ["images_bios/chase_faith.jpeg"],
-        photoTitles: ["Source: tributearchive.com"],
-        dateCreated: "10.15.2026",
-        dateEdited: "",
+categories: ["Teacher/Educator"],
+authors: "Anthony Beckwith",
+dateCreated: "10.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/chase_faith.jpeg"],
+photoTitles: ["Source: tributearchive.com"],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First African American teacher at Shady Hill School in Cambridge",
-        firstFactYear: "1969",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "First African American teacher at Shady Hill School in Cambridge",
+firstFactYear: "1969",
+otherNotes: ""
+},
 ];

@@ -1,20 +1,16 @@
 g_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gatherwright",
-        firstName: "Dorothy",
-        middleName: "A.",
-        familyName: "",
+lastName: "Gatherwright",
+firstName: "Dorothy",
+middleName: "A.",
+familyName: "",
+title: `Pianist, organist`,
 
-        title: `Pianist, organist`,
         birthDate: "11.13.1903",
-        birthLocation: "",
-        deathDate: "01.26.2002",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "01.26.2002",
+deathLocation: "",
+
         narrative: `
             Dorothy A. (Wood) Gatherwright was born in Cambridge
             in 1903 and lived her entire life in Cambridge. Her family lived on Worcester Street. 
@@ -36,43 +32,46 @@ g_bios = [
             Sunday school and director of the choir. She was also a member of the Salvation Army Silver Threads. In 1993, Mrs. Gatherwright celebrated
             her 90th birthday at the church where she was the oldest member. At her death,
             the City of Cambridge memorialized her passing.`,
-        otherNotes: "",
-        references: ` Oral interview by Sarah Boyer.<br>
+references: ` Oral interview by Sarah Boyer.<br>
         <i>City of Cambridge
             vital statistics</i>, Cambridge City Clerk's office.<br>
             <i>Cambridge Chronicle</i>, February 6, 2002.
         `,
+categories: ["Musician"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.17.2025",
+mostRecentEditNotes: "",
+
         photos: [""],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.17.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Musician"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gilman",
-        firstName: "Caroline",
-        middleName: "",
-        familyName: "Howard",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Poet, novelist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Gilman",
+firstName: "Caroline",
+middleName: "",
+familyName: "Howard",
+title: `Poet, novelist`,
+
         birthDate: "10.08.1794",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "09.15.1888",
-        deathLocation: "Washington, DC",
+birthLocation: "Boston, Massachusetts",
+deathDate: "09.15.1888",
+deathLocation: "Washington, DC",
+
         narrative: `
             Caroline Howard was born in Boston, Massachusetts
             to Samuel Howard and Anna (Lillie) Howard. At the age of 10, she moved to Cambridge
@@ -108,44 +107,47 @@ g_bios = [
             a series of volumes through the 1850s. Her limited output in the 1860s and 1870s
             emphasized historical events from the period of the Revolutionary War.
             `,
-        otherNotes: "",
-        references: `Moss, Elizabeth. <i>Domestic Novelists in the Old
+references: `Moss, Elizabeth. <i>Domestic Novelists in the Old
                 South</i>. Louisiana: Louisiana State University Press, 1992.
                 <br> Haberly, David.
             &#8220;Caroline Howard Gilman&#8221; for Unitarian Universalist Historical Society
             (UUHS), 1999-2007, website includes portrait.
         `,
+categories: [""],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/gilman.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: [""],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Goddard-Cambridge Graduate Program in Social Change",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Goddard-Cambridge Graduate Program in Social Change",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `1970 - 1979`,
 
-        title: `1970 - 1979`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Goddard-Cambridge, an extension of the parent program of Goddard College in
             Vermont, had several locations throughout Cambridge and eventually found its home at 186 Hampshire Street.
@@ -200,8 +202,7 @@ g_bios = [
             course titled &ldquo;Rape and U.S. Institutions&rdquo; at the Women&rsquo;s School, located at the Cambridge
             Women&rsquo;s Center. Elizabeth and Freada collaborated with the Feminist Alliance Against Rape which
             published national bi-monthly newsletters.`,
-        otherNotes: "",
-        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
+references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019:<br>
            <a class='indent'
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -213,44 +214,48 @@ g_bios = [
             All images courtesy of <i>University Archives and Special Collections</i>, Joseph P. Healey Library, 
             University of Massachusetts Boston.
         `,
+categories: ["Educational Institution/School", "School/Institution"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "02.04.2026",
+mostRecentEditNotes: "added images",
+
         photos: [
             "images_bios/goddard4.jpg",
             "images_bios/goddard1.JPG",
             "images_bios/goddard3.JPG",
         ],
-        photoTitles: [
+photoTitles: [
             "From the Feminist Studies group at Goddard",
             "1971 Adversitement",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.04.2026",
+photoHeights: ["350", "350", "460"],
 
-        photoHeights: ["350", "350", "460"],
-        mostRecentEditNotes: "added images",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Kimm Topping",
-        categories: ["Educational Institution/School", "School/Institution"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gluck",
-        firstName: "Louise",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `Poet, author, teacher`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Gluck",
+firstName: "Louise",
+middleName: "",
+familyName: "",
+title: `Poet, author, teacher`,
+
         birthDate: "04.22.1943",
-        birthLocation: "New York, New York",
-        deathDate: "10.13.2023",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "10.13.2023",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Louise Gluck grew up in Long Island, New York,
             and attended Hewlett High School in Hewlett, New York, graduating in 1961. She
@@ -292,8 +297,7 @@ g_bios = [
             while teaching at Williams, Louise was elected a Chancellor of the Academy of
             American Poets and in the fall of 2003, she was designated the twelfth Poet
             Laureate Consultant in Poetry at the Library of Congress. `,
-        otherNotes: "",
-        references: `
+references: `
             <br>
             &quot;Louise Gluck&quot; The Academy of American Poets &#8211; Louise Gluck&quot;
             Date accessed: 12/7/2005 <a
@@ -316,37 +320,41 @@ g_bios = [
             <br>
             Image from <a href="https://en.wikipedia.org/wiki/Louise_Gl%C3%BCck" >ttps://en.wikipedia.org/wiki/Louise_Gl%C3%BCck</a>
         `,
+categories: ["Poet", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/louise_gluck.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Poet", "Author"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Goodman",
-        firstName: "Miriam",
-        middleName: "Anne",
-        familyName: "Schaeffer",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Poet, photographer, technical writer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Goodman",
+firstName: "Miriam",
+middleName: "Anne",
+familyName: "Schaeffer",
+title: `Poet, photographer, technical writer`,
+
         birthDate: "09.14.1938",
-        birthLocation: "Queens, New York",
-        deathDate: "05.11.2008",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Queens, New York",
+deathDate: "05.11.2008",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             
             Miriam Anne (Schaeffer) Goodman was born in Queens
@@ -419,8 +427,7 @@ g_bios = [
             exhibition &#8220;After a Certain Age&#8221; featuring her photographs and her
             commentary was mounted at the Griffin Museum of Photography on May 12, 2009.
             `,
-        otherNotes: "",
-        references: `
+references: `
             Obituary, <i>The Boston Globe</i>, , May 14, 2008. <br>
             Bryan Marquard. &#8220;Miriam Goodman, 69; poet also nurtured others' art&#8221;
             <i>The Boston Globe</i>, May 16, 2008.
@@ -434,37 +441,41 @@ g_bios = [
             <a class='indent' href="https://www.poetryfoundation.org/poetrymagazine/browse?volume=162&issue=5&page=27">
             https://www.poetryfoundation.org/poetrymagazine/browse?volume=162&issue=5&page=27</a>
         `,
+categories: ["Photographer", "Poet"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "01.11.2026",
+mostRecentEditNotes: "added 1993 Goodman poem",
+
         photos: ["images_bios/MiriamGoodman1.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "01.11.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added 1993 Goodman poem",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Photographer", "Poet"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gould",
-        firstName: "Alice",
-        middleName: "Bache",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Mathematician, historical researcher, educator`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Gould",
+firstName: "Alice",
+middleName: "Bache",
+familyName: "",
+title: `Mathematician, historical researcher, educator`,
+
         birthDate: "01.05.1868",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "07.25.1953",
-        deathLocation: "Simancas, Spain",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "07.25.1953",
+deathLocation: "Simancas, Spain",
+
         narrative: `
             Alice Bache Gould was born in Cambridge on January
             5, 1868 to the astronomer Benjamin Apthorp Gould and his wife Mary Apthorp Quincy
@@ -512,48 +523,51 @@ g_bios = [
             international celebration in Madrid recognized Miss Gould's life and accomplishments.
             The event was organized by Kathleen E. LeMieux, who is currently writing a biography
             of Alice Bache Gould for publication. `,
-        otherNotes: "",
-        references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
+references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
             Alice Bache Gould'papers Guidie to the Collection.<br>
             &#8220;Alice in Seville&#8221; Time magazine July 7, 1952.<br>
             Image from wikipedia.com:<br>
              <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Bache_Gould">https://en.wikipedia.org/wiki/Alice_Bache_Gould</a>
         `,
-        photos: ["images_bios/Alice_Bache_Gould.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: [
+categories: [
             "Teacher/Educator",
             "Historian/History Project",
             "Scientist",
         ],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Graham",
-        firstName: "Saundra",
-        middleName: "Mae",
-        familyName: "Postell",
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Community activist, politician`,
+        photos: ["images_bios/Alice_Bache_Gould.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Graham",
+firstName: "Saundra",
+middleName: "Mae",
+familyName: "Postell",
+title: `Community activist, politician`,
+
         birthDate: "09.05.1941",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "06.23.2023",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "06.23.2023",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Saundra Graham was born in Cambridge, one of eleven
             children of Charles B. Postell and Roberta (Betts) Postell. She attended public
@@ -635,8 +649,7 @@ g_bios = [
             the recent redistricting of the Cambridge legislative seats.
             <br><Br>
             Watch a <a href="https://bostonlocaltv.org/catalog/V_B8UZAUZIDWD0OLN">1988 WGBH <i>10 O'Clock News</i></a> piece with Graham.`,
-        otherNotes: "",
-        references: `
+references: `
             Graham and Parks Alternative School web site<br>
             <i>Metropolis Magazine</i>, Harvard inc., 2001.<br>
             <i>Cambridge City Directory</i>, 1972.<br>
@@ -645,40 +658,43 @@ g_bios = [
             <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590">https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590/a>
 
         `,
-        photos: ["images_bios/graham2.png", "images_bios/Saundra_Graham.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "05.31.2026",
+categories: ["Activist", "Political Leader"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "05.31.2026",
+mostRecentEditNotes: "added link to video",
 
-        photoHeights: [],
-        mostRecentEditNotes: "added link to video",
-        funFactImage: "images_bios/Saundra_Graham.png",
+        photos: ["images_bios/graham2.png", "images_bios/Saundra_Graham.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact:
             "Graham was the first woman of color to be elected to the <b>Cambridge City Council</b>, who " +
             "also led the fight for <b>rent control</b> in Cambridge",
-
-        firstFact: "First woman of color to be elected to the Cambridge City Council",
-        firstFactYear: "1971",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Political Leader"],
-    },
+funFactImage: "images_bios/Saundra_Graham.png",
+firstFact: "First woman of color to be elected to the Cambridge City Council",
+firstFactYear: "1971",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gray",
-        firstName: "Renae",
-        middleName: "",
-        familyName: "",
+lastName: "Gray",
+firstName: "Renae",
+middleName: "",
+familyName: "",
+title: `Educator, community activist, nonprofit consultant`,
 
-        title: `Educator, community activist, nonprofit consultant`,
         birthDate: "04.19.1951",
-        birthLocation: "Portsmouth, VA",
-        deathDate: "01.24.2017",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Portsmouth, VA",
+deathDate: "01.24.2017",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Renae Gray,
             daughter of Anlizia and Robert Gray, was born on April 19, 1951 in Portsmouth, Virginia and grew up in
@@ -727,8 +743,7 @@ g_bios = [
             84 Columbia Street at the time). Gray dedicated
             her entire career and life to helping others, especially women, African Americans and fellow
             Cantabrigians.</span>`,
-        otherNotes: "",
-        references: `
+references: `
             <span >Graves, Helen. &ldquo;Second Time Around
                 is Sweet For Renae Gray,&rdquo; </span>Boston Herald, 3/1/2008, <a
                 href="https://www.bostonherald.com/2008/03/01/second-time-around-is-sweet-for-renae-gray/" >
@@ -747,39 +762,43 @@ g_bios = [
           <i>The Cambridge Chronicle</i>,  25 June 2003
 
         `,
+categories: ["Activist", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2020",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/MicheleScottRenaeGray.jpg"],
-        photoTitles: [
+photoTitles: [
             "Michele Scott and Renae Gray <br>Photo Courtesy of Michele Scott",
         ],
-        dateCreated: "00.00.2020",
-        dateEdited: "04.08.2025",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Green",
-        firstName: "Suzanne",
-        middleName: "",
-        familyName: "Revaleon",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Teacher, local historian`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Green",
+firstName: "Suzanne",
+middleName: "",
+familyName: "Revaleon",
+title: `Teacher, local historian`,
+
         birthDate: "09.13.1912",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "02.10.2012",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "02.10.2012",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Suzanne Revaleon Green, born in 1912 to
             James Albert Revaleon and Ruby Higginbotham, was a lifelong resident of Cambridge.
@@ -847,8 +866,7 @@ g_bios = [
 
             Mrs. Green died February 10, 2012 at the age of
             99. `,
-        otherNotes: "",
-        references: `
+references: `
             Cambridge <i>Tab</i> Feb. 25, 1999.<br>
             <i>4word</i> article, November 2003, &quot;A Conversation with Suzanne Revaleon
             Green&quot;.<br>
@@ -857,37 +875,41 @@ g_bios = [
                         Image credit: History Cambridge.
 
         `,
+categories: ["Teacher/Educator", "Historian/History Project"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/suzanne_greene.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "04.08.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Historian/History Project"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Gypsy Wagon Collective",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Gypsy Wagon Collective",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Craft collective, 204 Hampshire Street<br>1974-1979`,
 
-        title: `Craft collective, 204 Hampshire Street<br>1974-1979`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             Gypsy Wagon, a craft collective that operated on consignment, was led by Diane
@@ -901,44 +923,47 @@ g_bios = [
             1979, the owners changed the business to Dirtworks, a cleaning company.
             
             `,
-        otherNotes: "",
-        references: `
+references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
         `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/gypsy.png"],
-        photoTitles: ["The Gypsy Wagon Collective"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["2"],
+photoTitles: ["The Gypsy Wagon Collective"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gill",
-        firstName: "Edith",
-        middleName: "Frances",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `Astronomer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
+    {
+lastName: "Gill",
+firstName: "Edith",
+middleName: "Frances",
+familyName: "",
+title: `Astronomer`,
+
         birthDate: "08.20.1871",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "09.28.1928",
-        deathLocation: "Belmont, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "09.28.1928",
+deathLocation: "Belmont, Massachusetts",
+
         narrative: `
            <i>Edith Gill was born in Cambridge and worked with the Harvard College Observatory from 1889 until 1927.
            </i>
@@ -959,42 +984,45 @@ g_bios = [
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           
         
              `,
+categories: ["Astronomer", "Teacher/Educator"],
+authors: "",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["", ""],
-        photoTitles: [],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "",
-        categories: ["Astronomer", "Teacher/Educator"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gill",
-        firstName: "Mabel",
-        middleName: "Abbie",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Astronomer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Gill",
+firstName: "Mabel",
+middleName: "Abbie",
+familyName: "",
+title: `Astronomer`,
+
         birthDate: "09.29.1873",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "05.19.1961",
-        deathLocation: "Belmont, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "05.19.1961",
+deathLocation: "Belmont, Massachusetts",
+
         narrative: `
            <i>Mabel Gill was born in Cambridge and worked with the Harvard College Observatory for 35 years.
            </i>
@@ -1011,42 +1039,45 @@ g_bios = [
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           
         
              `,
+categories: ["Astronomer"],
+authors: "",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["", ""],
-        photoTitles: [],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "",
-        categories: ["Astronomer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gittens",
-        firstName: "Yvonne",
-        middleName: "",
-        familyName: "Harris",
+lastName: "Gittens",
+firstName: "Yvonne",
+middleName: "",
+familyName: "Harris",
+title: `Financial aid director, community center board member, volunteer`,
 
-        title: `Financial aid director, community center board member, volunteer`,
         birthDate: "00.00.1947",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
           Long-time Cambridge resident Yvonne Gittens has had an impactful life, maintaining strong ties to her 
           community and making a difference through her work at both the Cambridge Community Center and the
@@ -1100,8 +1131,7 @@ g_bios = [
         into a community and arts center.<br><br>
 
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           Oral interview by Anthony Beckwith, December 8, 2025.<br>
         MIT Black History article: <br>
         <a class='indent' href="https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965">https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965</a><br>
@@ -1113,37 +1143,41 @@ g_bios = [
         <a href="https://www.bhacambridge.org/" >Black History In Action website</a> <br>
         
              `,
+categories: ["Teacher/Educator", "Volunteer", "Community Leader"],
+authors: "Anthony Beckwith",
+dateCreated: "12.09.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/gittens_yvonne.jpg"],
-        photoTitles: [],
-        dateCreated: "12.09.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator", "Volunteer", "Community Leader"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Goodhue",
-        firstName: "Mary",
-        middleName: "Louise",
-        familyName: "Wright",
+lastName: "Goodhue",
+firstName: "Mary",
+middleName: "Louise",
+familyName: "Wright",
+title: `Music teacher, stained glass artist, businesswoman`,
 
-        title: `Music teacher, stained glass artist, businesswoman`,
         birthDate: "09.04.1876",
-        birthLocation: "Cinncinnati, Ohio",
-        deathDate: "03.21.1965",
-        deathLocation: "Weymouth, Massachusetts",
+birthLocation: "Cinncinnati, Ohio",
+deathDate: "03.21.1965",
+deathLocation: "Weymouth, Massachusetts",
+
         narrative: `
           Mary Louise Wright was born in Cincinnati to Juliet and Daniel T. Wright.  Mary married Harry 
           Eldridge Goodhue in 1904 and had three sons, Harry, Daniel, 
@@ -1205,8 +1239,7 @@ g_bios = [
 
 
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
             Clipping of Wright and Mary Louise Goodhue courtesy of Riverside Church Archives.<Br>
        
         Find-a-Grave:<br>
@@ -1226,47 +1259,51 @@ g_bios = [
 
         
              `,
-        photos: ["images_bios/goodhue.jpg", "images_bios/goodhue2.jpeg"],
-        photoTitles: [
-            "Wright Goodhue with his mother, Mary Louise Goodhue, designing the Mercy window for Riverside Church, NY.",
-            "M.L Goodhue, Pilgrim Hall",
-        ],
-        dateCreated: "02.27.2026",
-        dateEdited: "",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/goodhue3.jpg",
-        funFact: `
-        Goodhue was a music teacher and the presdident of the Cambridge Musical Club. In 1920, she was described as 
-        the <b> only female stained-glass maker in America</b>.`,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Eric Hill",
-        categories: [
+categories: [
             "Teacher/Educator",
             "Musician",
             "Artists",
             "Businesswoman",
         ],
-    },
-     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Gifford",
-        firstName: "Gladys",
-        middleName: "",
-        familyName: "Porter",
+authors: "Eric Hill",
+dateCreated: "02.27.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Attorney, preservationist`,
+        photos: ["images_bios/goodhue.jpg", "images_bios/goodhue2.jpeg"],
+photoTitles: [
+            "Wright Goodhue with his mother, Mary Louise Goodhue, designing the Mercy window for Riverside Church, NY.",
+            "M.L Goodhue, Pilgrim Hall",
+        ],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
+        funFact: `
+        Goodhue was a music teacher and the presdident of the Cambridge Musical Club. In 1920, she was described as 
+        the <b> only female stained-glass maker in America</b>.`,
+funFactImage: "images_bios/goodhue3.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Gifford",
+firstName: "Gladys",
+middleName: "",
+familyName: "Porter",
+title: `Attorney, preservationist`,
+
         birthDate: "07.28.1938",
-        birthLocation: "Providence, Rhode Island",
-        deathDate: "03.13.2025",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Providence, Rhode Island",
+deathDate: "03.13.2025",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         
 
@@ -1283,8 +1320,7 @@ g_bios = [
         </BLOCKQUOTE>
         Gifford lived at 15 Hilliard Street, just outside of Harvard Square.
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
         <i>The Cambridge Tab</i>, 1 December 1982.<br>
         <i>The Cambridge Chronicle</i>, 1 December 1983.<br>
 
@@ -1298,25 +1334,33 @@ g_bios = [
 
         
              `,
-        photos: ["images_bios/gifford.jpg", "images_bios/gifford.png"],
-        photoTitles: [
-            "Source: Legacy.com",
-            "Source: <i>Cambridge Tab</i>, Dec. 1, 1982",
-        ],
-        dateCreated: "11.15.2026",
-        dateEdited: "",
-
-        photoHeights: ["", "400"],
-        mostRecentEditNotes: "",
-        funFactImage: "",
-        funFact: ``,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: [
+categories: [
             "Attorney",
             "Preservationist"
         ],
-    },
+authors: "Anthony Beckwith",
+dateCreated: "11.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
+        photos: ["images_bios/gifford.jpg", "images_bios/gifford.png"],
+photoTitles: [
+            "Source: Legacy.com",
+            "Source: <i>Cambridge Tab</i>, Dec. 1, 1982",
+        ],
+photoHeights: ["", "400"],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: ``,
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

@@ -1,20 +1,16 @@
 h_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Halsted",
-        firstName: "Isabella",
-        middleName: "",
-        familyName: "Hopkinson",
+lastName: "Halsted",
+firstName: "Isabella",
+middleName: "",
+familyName: "Hopkinson",
+title: `Author, activist`,
 
-        title: `Author, activist`,
         birthDate: "05.08.1907",
-        birthLocation: "Manchester, Massachusetts",
-        deathDate: "12.13.2006",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Manchester, Massachusetts",
+deathDate: "12.13.2006",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
            
             Isabella Halsted was the daughter of Charles Hopkinson,
@@ -47,47 +43,50 @@ h_bios = [
             in the Charles Hopkinson collection in the Smithsonian Archives of American
             Art. The Curtis family papers, in the Schlesinger Library, include some material
             written by her mother. `,
-        otherNotes: "",
-        references: `
+references: `
             Charles Hopkinson collection, Smithsonian Archives of American Art.<br>
             Papers, 1797-1991 of the Curtis family, Schlesinger Library<i>.<br>
                 Cambridge Chronicle</i>, October 21, 1993.<br>
             Corrections and additions by her children.<br>
             <i>Cambridge City Directory</i>, 1961.
         `,
-        photos: ["images_bios/Isabella%20Halsted%20small.jpeg"],
-        photoTitles: ["Photo of Isabella Halsted by Nancy Scanlan"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Activist", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/hazen.png",
+        photos: ["images_bios/Isabella%20Halsted%20small.jpeg"],
+photoTitles: ["Photo of Isabella Halsted by Nancy Scanlan"],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: `   Because several of her brothers were enlisted at the time, Fannie <b>insisted that she be
         able to serve as a nurse in the Civil War </b>and was accepted after repeated rejections because of her young
         age. After the war, she opened a dress-making establishment in Cambridge to help support her family.`,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Author"],
-    },
+funFactImage: "images_bios/hazen.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hamilton",
-        firstName: "Alice",
-        middleName: "",
-        familyName: "",
+lastName: "Hamilton",
+firstName: "Alice",
+middleName: "",
+familyName: "",
+title: `Toxicologist, physician`,
 
-        title: `Toxicologist, physician`,
         birthDate: "02.27.1869",
-        birthLocation: "Fort Wayne, Indiana",
-        deathDate: "09.22.1970",
-        deathLocation: "Hadlyme, Connecticut",
+birthLocation: "Fort Wayne, Indiana",
+deathDate: "09.22.1970",
+deathLocation: "Hadlyme, Connecticut",
+
         narrative: `
             Born in Fort Wayne, Indiana, to Gertrude (Pond)
             and Montgomery Hamilton, Alice was educated first at Miss Porter's School
@@ -116,8 +115,7 @@ h_bios = [
             After her retirement, she continued to be active in both
             national and local groups and to support liberal causes. She was awarded many
             honorary degrees in her retirement years.`,
-        otherNotes: "",
-        references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
+references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
          Barbara
             Sicherman. <i>Alice Hamilton M.D.: A life in Letters</i>. Harvard University
             Press, 1984.<br>
@@ -126,37 +124,41 @@ h_bios = [
                 Image from wikipedia.com:
                 <br><a class='indent' href="https://en.wikipedia.org/wiki/Alice_Hamilton" >https://en.wikipedia.org/wiki/Alice_Hamilton</a>
         `,
+categories: ["Doctor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Alice_Hamilton.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First female professor of pathology, Women's Medical School of Northwestern University",
-        firstFactYear: "1897",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Doctor"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hamilton",
-        firstName: "Margaret",
-        middleName: "Elaine",
-        familyName: "Heafield",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `NASA software designer, founder of software company`,
+        funFact: "",
+funFactImage: "",
+firstFact: "First female professor of pathology, Women's Medical School of Northwestern University",
+firstFactYear: "1897",
+otherNotes: ""
+},
+    {
+lastName: "Hamilton",
+firstName: "Margaret",
+middleName: "Elaine",
+familyName: "Heafield",
+title: `NASA software designer, founder of software company`,
+
         birthDate: "08.17.1936",
-        birthLocation: "Paoli, Indiana",
-        deathDate: "09.30.2026",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Paoli, Indiana",
+deathDate: "09.30.2026",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Margaret Hamilton graduated from
             Hancock High School in 1954 and then attended Earlham College in Richmond, Indiana,
@@ -190,8 +192,7 @@ h_bios = [
              <blockquote>
              "Hamilton had become an icon for women in science and technology, especially in the few years since a 
              now-famous photo, showing her next to a printout of her MIT team's Appolo code, began circulating online.</blockquote>  `,
-        otherNotes: "",
-        references: ` Earlham College press release March 4, 2005; NASA
+references: ` Earlham College press release March 4, 2005; NASA
             Office of Logic Design &#8220;About Margaret Hamilton.&quot;.<br> 
             <a class='indent'
                 href="http://klabs.org/home_page/hamilton.htm">http://klabs.org/home_page/hamilton.htm</a><br>
@@ -201,40 +202,44 @@ h_bios = [
                 <i>Cambidge City Directory</i>, 1972
 
         `,
+categories: ["Businesswoman"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "10.17.2026",
+mostRecentEditNotes: "upon her death, updated death date and birthDate",
+
         photos: [
             "images_bios/Margaret_Hamilton_1995.jpg",
             "images_bios/hamilton_margaret2.png",
         ],
-        photoTitles: ["", ""],
-        dateCreated: "prior to 2009",
-        dateEdited: "10.17.2026",
+photoTitles: ["", ""],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "upon her death, updated death date and birthdate",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Harvey",
-        firstName: "Beatrice",
-        middleName: '"Bea"',
-        familyName: "Perry",
+lastName: "Harvey",
+firstName: "Beatrice",
+middleName: '"Bea"',
+familyName: "Perry",
+title: `World War II welder, community leader`,
 
-        title: `World War II welder, community leader`,
         birthDate: "09.27.1923",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "05.19.2012",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "05.19.2012",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Bea Harvey grew up in East Cambridge during the
             Depression. Her father died when he was 50, and her mother was left with 13
@@ -254,45 +259,48 @@ h_bios = [
             a school lunch cashier in the city's schools. Bea had six children, three
             of whom died tragically; 10 grandchildren, and 2 great-grandchildren.<br>
             `,
-        otherNotes: "",
-        references: ` Oral interview by Sarah Boyer.
+references: ` Oral interview by Sarah Boyer.
         <br><i>The Cambridge Chronicle</i>, 7 January 1999.
 
         `,
+categories: ["Community Leader", "Factory Worker"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.24.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/harvey.png"],
-        photoTitles: [
+photoTitles: [
             "Bea was interviewed for the Central Square History Project in 1999",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.24.2025",
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Factory Worker"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Herman",
-        firstName: "Judith",
-        middleName: "",
-        familyName: "Lewis",
+lastName: "Herman",
+firstName: "Judith",
+middleName: "",
+familyName: "Lewis",
+title: `Psychiatrist, professor of psychiatry`,
 
-        title: `Psychiatrist, professor of psychiatry`,
         birthDate: "00.00.1942",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             A Cambridge resident, Judith Lewis Herman has
             done ground breaking research on post-traumatic disorders and sexual violence
@@ -346,44 +354,47 @@ h_bios = [
             Press, 1981), and Trauma and Recovery (Basic Books, 1992). 
             Her new book, <i>Truth and Repair: How Trauma Survivors Envision Justice</i>, was published
             in March, 2023. `,
-        otherNotes: "",
-        references: `
+references: `
             Harry Kreisler, &quot;Conversations with History Interview with Judith Lewis
             Herman,&quot; at Berkeley.edu.<br>
             Radcliffe alumni awards website.<br>
             Image from Judith Herman.
         `,
+categories: ["Teacher/Educator", "Psychiatrist"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2023",
+editors: "Anthony Beckwith",
+dateEdited: "04.07.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/JudyHerman.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2023",
-        dateEdited: "04.07.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Psychiatrist"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hiatt",
-        firstName: "Suzanne",
-        middleName: "Radley",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Episcopal priest, feminist theologian, educator`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Hiatt",
+firstName: "Suzanne",
+middleName: "Radley",
+familyName: "",
+title: `Episcopal priest, feminist theologian, educator`,
+
         birthDate: "09.21.1936",
-        birthLocation: "Hartford, Connecticut",
-        deathDate: "05.30.2002",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Hartford, Connecticut",
+deathDate: "05.30.2002",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born in Hartford, the Rev. Dr. Suzanne Hiatt was
             the oldest child of Alfred and Frances Hiatt. Brought up in Minnesota, she attended
@@ -417,8 +428,7 @@ h_bios = [
             Hiatt died of cancer at Chilton Hospice , Cambridge. Her papers are held at
             Columbia University, Union Theological Seminary, Archive of Women in Theological
             Scholarship. `,
-        otherNotes: "",
-        references: ` <i>The Witness</i> magazine Monday, July 15,
+references: ` <i>The Witness</i> magazine Monday, July 15,
             2002.<br>
              <i>Cambridge Chronicle</i>, June 5 2002. 
              <br>Biographical note, Archive of
@@ -428,40 +438,44 @@ h_bios = [
        <br>Image sources: Collection info, The Burke Library at Union Theological Seminary, Columbia University in the City of New York.
        <br><i>Cambridge Telephone book</i>, 1989 .
                 `,
+categories: ["Clergy", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/suzanne_hiatt2.jpg",
             "images_bios/suzanne_hiatt.png",
         ],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.08.2025",
+photoTitles: [],
+photoHeights: [250, 150],
 
-        photoHeights: [250, 150],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Clergy", "Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hocking",
-        firstName: "Agnes",
-        middleName: "Boyle",
-        familyName: "O'Reilly",
+lastName: "Hocking",
+firstName: "Agnes",
+middleName: "Boyle",
+familyName: "O'Reilly",
+title: `Co-founder of Shady Hill School`,
 
-        title: `Co-founder of Shady Hill School`,
         birthDate: "05.19.1877",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "00.00.1955",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "00.00.1955",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Agnes Boyle O'Reilly was the daughter of Irish-born Catholic poet and editor
             of <i>The Pilot</i>, John Boyle O'Reilly. She married William Ernest
@@ -495,43 +509,46 @@ h_bios = [
             is also a folder in the WEH papers from Cambridge Historical Society (Massachusetts), &#8220; Correspondence
             with WEH, 1950&#8221; with a letter from Agnes Hocking concerning the history
             of the Shady Hill School.`,
-        otherNotes: "",
-        references: ` Finding aid and list of archives, William Ernest Hocking papers, Houghton
+references: ` Finding aid and list of archives, William Ernest Hocking papers, Houghton
             Library Harvard University.<br>
             Image used wth permission from Shady Hill School: <br>
             <a class='indent' href="https://www.shs.org/" >https://www.shs.org/</a>
         `,
+categories: ["Teacher/Educator", "Editor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/agnes_hocking.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Editor"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Holman",
-        firstName: "Winifred",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Accused and acquitted of witchcraft`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Holman",
+firstName: "Winifred",
+middleName: "",
+familyName: "",
+title: `Accused and acquitted of witchcraft`,
+
         birthDate: "ca.1659",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             A widow, living in Cambridge, Winifred Holman,
             and her daughter Mary were accused in the summer of 1659 of witchcraft by a
@@ -564,46 +581,49 @@ h_bios = [
             at the end of March 1660 against John Gibson and his daughter Rebecca Stearns
             for defamation. 
             `,
-        otherNotes: "",
-        references: `Lucius R.Paige. <i>A History of Cambridge 1630
+references: `Lucius R.Paige. <i>A History of Cambridge 1630
                 -1877 with a Genealogical Register</i> Boston, Cambridge 1877, 856-863.<br>
                 <i>The Cambridge Chronicle</i>, 7 October 1937.
 
         `,
+categories: ["Acquitted of Witchcraft"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/holman.png"],
-        photoTitles: [
+photoTitles: [
             '1937 article: "Old Burying Ground in Harvard Square Shows Historic Associations"',
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["2"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Acquitted of Witchcraft"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hopkins",
-        firstName: "Pauline",
-        middleName: "Elizabeth",
-        familyName: "",
+lastName: "Hopkins",
+firstName: "Pauline",
+middleName: "Elizabeth",
+familyName: "",
+title: `African American writer`,
 
-        title: `African American writer`,
         birthDate: "00.00.1856",
-        birthLocation: "Portland, Maine",
-        deathDate: "08.13.1930",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Portland, Maine",
+deathDate: "08.13.1930",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Pauline Hopkins was born in Maine but came to
             Boston as a young girl where she attended Girls High School. After winning a
@@ -667,8 +687,7 @@ h_bios = [
             
             She was living at 19 Jay Street in Cambridge at the time of her death.
             `,
-        otherNotes: "",
-        references: `<i>The Unruly Voice: Rediscovering Pauline Elizabeth
+references: `<i>The Unruly Voice: Rediscovering Pauline Elizabeth
                 Hopkins</i>. Ed. John C. Gruesser. Urbana: U of Illinois P, 1996. <br>
                 Cambridge
             Public Library website &#8220;Penwomen of Cambridge Past: Biographies of
@@ -678,40 +697,44 @@ h_bios = [
        <br><i>Cambridge City Directory</i>, 1928.<br>
        "Echoes from the Annual Convention of Northeastern Federation of Colored Women's Clubs," <i>Colored American Magazine</i> 6.10 (Oct. 1903): 709-713.
         <br>"Pauline Elizabeth Hopkins: Black Daughter of the Revolution", by Lois Brown, 2008, Univeristy of North Carolina Press.       `,
+categories: ["Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.30.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/Hopkins2.png",
             "images_bios/Pauline_Elizabeth_Hopkins.jpg",
         ],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.30.2025",
+photoTitles: [],
+photoHeights: ["400"],
 
-        photoHeights: ["400"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "Published a short story in the first issue of The Colored American Magazine",
-        firstFactYear: "1900",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Writer"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Horsford",
-        firstName: "Cornelia",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Amateur archaeologist, author`,
+        funFact: "",
+funFactImage: "",
+firstFact: "Published a short story in the first issue of The Colored American Magazine",
+firstFactYear: "1900",
+otherNotes: ""
+},
+    {
+lastName: "Horsford",
+firstName: "Cornelia",
+middleName: "",
+familyName: "",
+title: `Amateur archaeologist, author`,
+
         birthDate: "09.25.1861",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "ca.1941",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "ca.1941",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Cornelia Horsford was born in Cambridge, the daughter
             of Eben Norton Horsford, a professor of chemistry at the Lawrence Scientific
@@ -744,45 +767,48 @@ h_bios = [
             Shelter Island, Long Island. Her family letters are in Rensselaer Polytechnic
             Institute Library archives. Twelve letters to Franz Boas are in American Philosophical
             Society Boas collection (Philadelphia).`,
-        otherNotes: "",
-        references: ` Horsford family papers, Rensselaer Polytechnic
+references: ` Horsford family papers, Rensselaer Polytechnic
             Institute Library.<br>
             <i>Cambridge Chronicle</i>, July 2, 1998.<br>
             Image from wikipedia:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Cornelia_Horsford" >https://en.wikipedia.org/wiki/Cornelia_Horsford</a>
        <br><i>Cambridge City Directory</i>, 1861.
             `,
+categories: ["Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Cornelia_Horsford.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Howe",
-        firstName: "Lois",
-        middleName: "Lilley",
-        familyName: "",
+lastName: "Howe",
+firstName: "Lois",
+middleName: "Lilley",
+familyName: "",
+title: `Architect`,
 
-        title: `Architect`,
         birthDate: "09.25.1864",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "09.13.1964",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "09.13.1964",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Lois
             Lilley Howe was born on September 25, 1864 in Cambridge, Massachusetts. She
@@ -886,8 +912,7 @@ h_bios = [
             13, 1964 just twelve days short of her hundredth birthday. She is buried at
             Mount Auburn Cemetery, Cambridge.
             `,
-        otherNotes: "",
-        references: `
+references: `
         Photo by Florence Maynard, courtesy
             MIT Museum. <br>
             
@@ -920,42 +945,45 @@ h_bios = [
             &quot;Serving Pantries in
             Small Houses.&quot; <i>Architectural Review</i>, vol. 14, no. 3 (March 1907).<br>
         `,
-        photos: ["images_bios/howe.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Architect"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/howe_sm.jpg",
+        photos: ["images_bios/howe.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             'In 1876, when Howe was just 12 years old, the workers building the Sanders Theatre in Cambridge named Howe <b>"the little superintendent"</b>' +
             " for her constant comments on the project. She later became a founding member of MIT's <b>first women student's group</b>, " +
             "while studying architecture." +
             "",
-
-        firstFact: "Founding member of MIT's first woman student's group, Eta Sigma Mu; first woman elected to the Boston Society of Architects",
-        firstFactYear: "1890",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Architect"],
-    },
+funFactImage: "images_bios/howe_sm.jpg",
+firstFact: "Founding member of MIT's first woman student's group, Eta Sigma Mu; first woman elected to the Boston Society of Architects",
+firstFactYear: "1890",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Huang",
-        firstName: "Audrey",
-        middleName: "I-Wei",
-        familyName: "",
+lastName: "Huang",
+firstName: "Audrey",
+middleName: "I-Wei",
+familyName: "",
+title: `Bookseller, teacher, lawyer`,
 
-        title: `Bookseller, teacher, lawyer`,
         birthDate: "00.00.1967",
-        birthLocation: "New York",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "New York",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
         Audrey I-Wei Huang's parents, Ho-Chung and Hedy Huang, were born in China and grew up quite poor in Taiwan.  
@@ -1014,45 +1042,47 @@ h_bios = [
         
         
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
         Interview with Audrey Huang, April 2, 2025.<br>
         <i>Belmont Voice</i> article, Oct. 13, 2024.<br>
         Alma Boudreau obit, <i>Cambridge Chronicle</i>, May 18, 1995.<br>
         Photos courtesy of Audrey Huang.
         `,
+categories: ["Lawyer", "Teacher/Educator", "Businesswoman"],
+authors: "Anthony Beckwith",
+dateCreated: "04.04.2025",
+editors: "",
+dateEdited: "04.04.2025",
+mostRecentEditNotes: "",
 
         photos: ["images_bios/audrey huang.jpeg", "images_bios/huang2.JPG"],
-        photoTitles: [],
-        dateCreated: "04.04.2025",
-        dateEdited: "04.04.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Lawyer", "Teacher/Educator", "Businesswoman"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hubbard",
-        firstName: "Ruth",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Biologist, biochemist, social activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Hubbard",
+firstName: "Ruth",
+middleName: "",
+familyName: "",
+title: `Biologist, biochemist, social activist`,
+
         birthDate: "03.03.1924",
-        birthLocation: "Vienna, Austria",
-        deathDate: "09.01.2016",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Vienna, Austria",
+deathDate: "09.01.2016",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         Ruth Hubbard was a Harvard professor, scientist, and long time social activist.
         
@@ -1105,8 +1135,7 @@ h_bios = [
         Liberties Union presented her with the Luther Knight Macnair award for her work
         on bioethics.
             `,
-        otherNotes: "",
-        references: ` Benjamin F. Shearer and Barbara Smith Shearer <i>Notable
+references: ` Benjamin F. Shearer and Barbara Smith Shearer <i>Notable
                 Women in the Life Sciences</i>. Westport CN 1996.; R. Hubbard and E. Wald.<br>
             &#8220;George Wald Memorial Talk&#8221; in <i>Rhodopsin and Photransduction</i>,
             pp. 5-20. Chichester: [Novartis Foundation Symposium 224].
@@ -1117,37 +1146,41 @@ h_bios = [
         <i>The Boston Globe</i>,"Ruth Hubbard, 92, First woman tenured in biology at Harvard, 9/4/2016.<br>
         <i>The New York Times</i>, "Scholars Face a Challenge by Feminists" by Edward B. Fiske, Nov. 23, 1981.
         `,
+categories: ["Activist", "Refugee", "Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.29.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Ruth_Wald.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.29.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First woman tenured as professor of biology at Harvard",
-        firstFactYear: "1974",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Refugee", "Scientist"],
-    },
+funFactImage: "",
+firstFact: "First woman tenured as professor of biology at Harvard",
+firstFactYear: "1974",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Huntington",
-        firstName: "Anna",
-        middleName: "Vaughn",
-        familyName: "Hyatt",
+lastName: "Huntington",
+firstName: "Anna",
+middleName: "Vaughn",
+familyName: "Hyatt",
+title: `Sculptor, philanthropist, founder of wildlife preserves`,
 
-        title: `Sculptor, philanthropist, founder of wildlife preserves`,
         birthDate: "03.10.1876",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "10.04.1973",
-        deathLocation: "Connecticut",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "10.04.1973",
+deathLocation: "Connecticut",
+
         narrative: `
             Anna Vaughn Hyatt was born in Cambridge, Massachusetts,
             daughter of Audella (Beebe) and Alpheus Hyatt. They lived at 7 Avon Street. Her father was a curator of fossil
@@ -1192,8 +1225,7 @@ h_bios = [
             </blockquote>
 
 `,
-        otherNotes: "",
-        references: `<i>Notable American Women, Modern Period</i>;
+references: `<i>Notable American Women, Modern Period</i>;
             <i>Encyclopedia Britannica</i>, <i>Wikipedia</i>.<br>
             Image from wikipedia:<br>
              <a class='indent' href="https://en.wikipedia.org/wiki/Anna_Hyatt_Huntington" >https://en.wikipedia.org/wiki/Anna_Hyatt_Huntington</a>
@@ -1202,37 +1234,41 @@ h_bios = [
         Art News article, 2014:<br>
         <a class='indent' href="https://www.artnews.com/art-news/news/celebrating-anna-hyatt-huntington-2371/">https://www.artnews.com/art-news/news/celebrating-anna-hyatt-huntington-2371/</a>
             `,
+categories: ["Artist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.01.2026",
+mostRecentEditNotes: "added 2014 Art News quote about Huntington",
+
         photos: ["images_bios/Anna_Vaughn_Hyatt.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.01.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added 2014 Art News quote about Huntington",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Artist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hurd",
-        firstName: "Marjorie",
-        middleName: "",
-        familyName: "",
+lastName: "Hurd",
+firstName: "Marjorie",
+middleName: "",
+familyName: "",
+title: `Lawyer, volunteer, sportswoman<br>`,
 
-        title: `Lawyer, volunteer, sportswoman<br>`,
         birthDate: "06.24.1886",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "04.01.1977",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "04.01.1977",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         Born in Boston in 1886, Marjorie Hurd
             was the daughter of Alfred Dennis Hurd and Louisa Maria (Coolidge) Hurd. Her
@@ -1315,8 +1351,7 @@ h_bios = [
             sometimes brusque manner concealed her warm and generous heart, and she will
             be long remembered with deep admiration by those of us who were privileged to
             have known her.&#8221;`,
-        otherNotes: "",
-        references: ` 
+references: ` 
          Photo courtesy of the Hurd family.
        <br>Marjorie Hurd Papers, Schlesinger Library, Radcliffe
             Institute for Advanced Study, Harvard University; Radcliffe College alumni files;
@@ -1324,37 +1359,41 @@ h_bios = [
             files; Hurd family files.<br>
           
         `,
+categories: ["Sportswoman", "Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Hurd.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "One of nine students to enroll in the first graduate level law school for women in America; in 1920, she became the first female attorney in the Boston Legal Aid Society",
-        firstFactYear: "1915",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Sportswoman", "Volunteer"],
-    },
+funFactImage: "",
+firstFact: "One of nine students to enroll in the first graduate level law school for women in America; in 1920, she became the first female attorney in the Boston Legal Aid Society",
+firstFactYear: "1915",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Henry",
-        firstName: "Marian",
-        middleName: "Alberta",
-        familyName: "Hawes",
+lastName: "Henry",
+firstName: "Marian",
+middleName: "Alberta",
+familyName: "Hawes",
+title: `Astronomer, teacher`,
 
-        title: `Astronomer, teacher`,
         birthDate: "09.08.1893",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "12.11.1968",
-        deathLocation: "Framingham, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "12.11.1968",
+deathLocation: "Framingham, Massachusetts",
+
         narrative: `
            <i>Marian Henry was born in Cambridge, lived on Broadway, and attended Cambridge Latin School. 
              She became an astronomer and worked at the Harvard Observatory for seven years.</i>
@@ -1375,42 +1414,45 @@ h_bios = [
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           <i>Cambridge City Directory</i>, 1894.
         
              `,
+categories: ["Astronomer"],
+authors: "",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["", ""],
-        photoTitles: [],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "",
-        categories: ["Astronomer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Hazen",
-        firstName: "Fannie",
-        middleName: "Hallycarnie",
-        familyName: "Titus",
+lastName: "Hazen",
+firstName: "Fannie",
+middleName: "Hallycarnie",
+familyName: "Titus",
+title: `Civil War nurse`,
 
-        title: `Civil War nurse`,
         birthDate: "05.09.1840",
-        birthLocation: "Vershire, Vermont",
-        deathDate: "01.15.1930",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Vershire, Vermont",
+deathDate: "01.15.1930",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
           
             Fannie (Titus) Hazen (1840-1930) was born in Vershire, Vermont, being the eldest of
@@ -1474,8 +1516,7 @@ h_bios = [
         predeceased by her husband Charles. Fannie Titus Hazen was 89 years old.
                 <Br><br>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
         <i>Our Army Nurses : Unteresting Sketches and Photographs of Over One Hundred
         of the Noble Women Who Served in Hospitals and on Battlefields During Our Late Civil War,
         1861-65</i>: Holland, Mary Gardner:<Br>
@@ -1487,42 +1528,45 @@ h_bios = [
           
         
              `,
+categories: ["Nurse", "Dresskmaker"],
+authors: "Eric Hill",
+dateCreated: "03.21.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
         photos: ["images_bios/hazen.png"],
-        photoTitles: [],
-        dateCreated: "03.21.2026",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/hazen.png",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: `
         Because several of her brothers were enlisted at the time, Fannie <b>insisted that she be
         able to serve as a nurse in the Civil War </b>and was accepted after repeated rejections because of her young
         age. After the war, she opened a dress-making establishment in Cambridge to help support her family.
     `,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Eric Hill",
-        categories: ["Nurse", "Dresskmaker"],
-    },
+funFactImage: "images_bios/hazen.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Haas",
-        firstName: "Kitty",
-        middleName: "",
-        familyName: "",
+lastName: "Haas",
+firstName: "Kitty",
+middleName: "",
+familyName: "",
+title: `Businesswoman, clothing designer, shop owner`,
 
-        title: `Businesswoman, clothing designer, shop owner`,
         birthDate: "00.00.1923",
-        birthLocation: "Vienna, Austria",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Vienna, Austria",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
         When Kitty Haas' father was going to be sent by the Nazis to a labor camp in 1939, she fought for his freedom 
         in court, saving him by having a doctor testify that he was too ill to be sent to a labor camp. <Br><Br>
@@ -1536,45 +1580,48 @@ h_bios = [
       <Br><Br>If you are intested in helping to tell the stories of Cambridge women like Kitty Haas, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         Cambridge Day Aug. 25, 2026: <br>
         <a class="indent" href="https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/">https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/</a>
         <Br><Br>
         Town Talk interview<br>
         <a class="indent" href="https://archive.org/details/snafuinfinitytown-talk_011420">https://archive.org/details/snafuinfinitytown-talk_011420</a> 
           `,
+categories: ["Businesswoman", "Designer"],
+authors: "Anthony Beckwith",
+dateCreated: "10.18.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/haas_kitty.png"],
-        photoTitles: ["Source: Town Talk, Belmont Media Center"],
-        dateCreated: "10.18.2026",
-        dateEdited: "",
+photoTitles: ["Source: Town Talk, Belmont Media Center"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Businesswoman", "Designer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
      {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Harvey",
-        firstName: "Joy",
-        middleName: "Dorothy",
-        familyName: "Colby",
+lastName: "Harvey",
+firstName: "Joy",
+middleName: "Dorothy",
+familyName: "Colby",
+title: `Historian of science, writer, volunteer`,
 
-        title: `Historian of science, writer, volunteer`,
         birthDate: "12.17.1934",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "04.11.2026",
-        deathLocation: "Everett, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "04.11.2026",
+deathLocation: "Everett, Massachusetts",
+
         narrative: `
        Joy Harvey first became involved with the Cambridge Historical Commission's Cambridge Women's Heritage Project (CWHP) 
        in 2001. She participated in a suffrage-themed International Women's Day program where she shared her personal recollections 
@@ -1614,8 +1661,7 @@ h_bios = [
          of Charles Darwin's works, was published in 1997. With Marilyn Ogilvie, she edited the widely regarded 
          <i>Biographical Dictionary of Women in Science</i>, which profiled over 3,000 women scientists in two volumes.
         `,
-        otherNotes: "",
-        references: `
+references: `
         2026 <i>Correspondence from Sarah Burks</i>, Cambridge Historical Commission.<br>
         <i>The Cambridge Chronicle</i>, 29 June 1944, 5 October 1944, 16 June 1955.<Br>
         Legacy.com obituary:<br>
@@ -1625,19 +1671,27 @@ h_bios = [
         <Br>Harvey's book, <I>Almost a Man of Genius: Clémence Royer, Feminism, and Nineteenth-Century Science</i>:<br>
         <a class="indent" href="https://archive.org/details/almostmanofgeniu0000harv/mode/2up">https://archive.org/details/almostmanofgeniu0000harv/mode/2up</a>
         `,
-        photos: ["images_bios/harvey_joy.png", "images_bios/harvey_joy2.png", "images_bios/harvey_joy3.png"],
-        photoTitles: ["Source: Legacy.com", "Harvey is in the back, third from the left<Br>Source: <i>Cambridge Chronicle</i>", "Harvey on the right<Br>Source: <i>Cambridge Chronicle</i>"],
-        dateCreated: "11.19.2026",
-        dateEdited: "",
+categories: ["Historian", "Volunteer", "Writer"],
+authors: "Anthony Beckwith & Sarah Burks",
+dateCreated: "11.19.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: ["", "400", ""],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/harvey_joy.png", "images_bios/harvey_joy2.png", "images_bios/harvey_joy3.png"],
+photoTitles: ["Source: Legacy.com", "Harvey is in the back, third from the left<Br>Source: <i>Cambridge Chronicle</i>", "Harvey on the right<Br>Source: <i>Cambridge Chronicle</i>"],
+photoHeights: ["", "400", ""],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith & Sarah Burks",
-        categories: ["Historian", "Volunteer", "Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

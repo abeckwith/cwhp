@@ -1,20 +1,16 @@
 m_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Majors",
-        firstName: "Mary",
-        middleName: "Josephine",
-        familyName: "O'Dwyer",
+lastName: "Majors",
+firstName: "Mary",
+middleName: "Josephine",
+familyName: "O'Dwyer",
+title: `Navy nurse`,
 
-        title: `Navy nurse`,
         birthDate: "03.19.1948",
-        birthLocation: "Arlington, Massachusetts",
-        deathDate: "03.18.2025",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Arlington, Massachusetts",
+deathDate: "03.18.2025",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Daughter
             of Mary Josephine (Barron) and Thomas Christopher O'Dwyer, Sr., Mary Jo
@@ -103,8 +99,7 @@ m_bios = [
             the Ahern Family Charitable Foundation, the first woman and first woman veteran
             to receive the award.
         `,
-        otherNotes: "",
-        references: `
+references: `
             Veterans Services Department, City of Cambridge.<br>
             January 4, 2011 Massachusetts Assoc. of Women Veterans Honors<br>
             <a href="https://www.youtube.com/watch?v=MnTlRJ6UBpc" >https://www.youtube.com/watch?v=MnTlRJ6UBpc</a> <br>
@@ -115,38 +110,42 @@ m_bios = [
             <i>The Cambridge Chronicle</i>,  18 November 2010.
 
         `,
+categories: ["Nurse", "Military"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/MajorsMJ_small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "12.27.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First woman to receive the \"Patriot's Award\" from the Ahern Family Charitable Foundation",
-        firstFactYear: "2014",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Nurse", "Military"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Mapping Feminist Cambridge",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `History project/feminist walking tour group 
+        funFact: "",
+funFactImage: "",
+firstFact: "First woman to receive the \"Patriot's Award\" from the Ahern Family Charitable Foundation",
+firstFactYear: "2014",
+otherNotes: ""
+},
+    {
+lastName: "Mapping Feminist Cambridge",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `History project/feminist walking tour group 
                 <br>Founded 1970s`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             The term second wave feminism refers to the feminist activity and thought that
             took root in the late 1960s and continued for approximately two decades primarily in industrialized nations
@@ -172,46 +171,49 @@ m_bios = [
             organizing has experienced and experiences exclusions of race, class, gender identity, religion, and
             disability. A need still remains to address the intersections of all identity groups and their contributions
             to the feminist movement.`,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
                 Mapping Feminist Cambridge</i> guidebook, 2019, with support from the Cambridge Women's Commission and
             the Mapping Feminist Cambridge Advisory Committee. <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
 
         `,
-        photos: ["images_bios/map_feminist.png"],
-        photoTitles: [""],
-        dateCreated: "00.00.2020",
-        dateEdited: "",
-        photoPos: ["2"],
+categories: ["Historian/History Project"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2020",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: ["150"],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/map_feminist.png"],
+photoTitles: [""],
+photoHeights: ["150"],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
 
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Markham",
-        firstName: "Helen",
-        middleName: "Wendler",
-        familyName: "Deane",
+lastName: "Markham",
+firstName: "Helen",
+middleName: "Wendler",
+familyName: "Deane",
+title: `Biologist, histochemist, humanitarian`,
 
-        title: `Biologist, histochemist, humanitarian`,
         birthDate: "03.16.1917",
-        birthLocation: "Franklin, North Carolina",
-        deathDate: "07.20.1966",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "Franklin, North Carolina",
+deathDate: "07.20.1966",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
 
   
@@ -248,8 +250,7 @@ m_bios = [
             on a microscopic level.) She was a founding member of the Histochemical Society.
             She died of breast cancer at the age of 49. Her husband, George F. Markham,
             died on October 25, 2009 at the age of 100.`,
-        otherNotes: "",
-        references: `
+references: `
             <i>
                 Harvard Annual Reports</i>, 1952-1953.<br>
             Greep, Roy O.&#8220;Professor Helen Wendler (Deane) Markham, 1917-1966&#8221;
@@ -260,39 +261,43 @@ m_bios = [
             Hollis Library Catalog summary of archival collection.<br>
             <i>Cambridge City Directory</i>, 1954.
         `,
-        photos: ["images_bios/Markham_HWD.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "",
+categories: ["Activist", "Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/Markham_HWD.jpg",
+        photos: ["images_bios/Markham_HWD.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             "A biologist and histochemist, in 1944 Markham became the <b>first female instructor and " +
             "later the first female professor</b> in the Department of Anatomy at Harvard Medical School.",
-        firstFact: "First female instructor and later the first female professor in the department of Anatomy at Harvard Medical School",
-        firstFactYear: "1944",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Scientist"],
-    },
+funFactImage: "images_bios/Markham_HWD.jpg",
+firstFact: "First female instructor and later the first female professor in the department of Anatomy at Harvard Medical School",
+firstFactYear: "1944",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Marshall",
-        firstName: "Lorna",
-        middleName: "Jean",
-        familyName: "McLean",
+lastName: "Marshall",
+firstName: "Lorna",
+middleName: "Jean",
+familyName: "McLean",
+title: `Anthropologist`,
 
-        title: `Anthropologist`,
         birthDate: "09.14.1898",
-        birthLocation: "Morenci, Arizona",
-        deathDate: "07.08.2002",
-        deathLocation: "Peterborough, New Hampshire",
+birthLocation: "Morenci, Arizona",
+deathDate: "07.08.2002",
+deathLocation: "Peterborough, New Hampshire",
+
         narrative: `
             Lorna Marshall wrote important studies on the
             !Kung tribe of Africa. She graduated with an English degree from the University
@@ -326,8 +331,7 @@ m_bios = [
             went with her mother to Africa, Thomas continued her mother's work. As
             early as 1959, in her late twenties, Thomas published a study of the group,
             <i>The Harmless People</i>, which was highly praised.  `,
-        otherNotes: "",
-        references: `
+references: `
             Boston Globe obituary July 24, 2002; Lorna Marshall
             notebooks 1943-1996, Peabody Museum, Harvard University.<br>
             Elizabeth Marshall
@@ -340,43 +344,46 @@ m_bios = [
             <A href="https://www.ancestry.com/mediaui-viewer/tree/47579690/person/322410618877/media/77b16f60-f4db-46fa-8f7f-7adfe79394d1">Link</a>
 
         `,
+categories: ["Scientist", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.28.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/marshall_lorna.png",
             "images_bios/marshall_lorna.jpg",
         ],
-        photoTitles: ["", "Lorna Marshall's book about the !Kung people"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.28.2025",
+photoTitles: ["", "Lorna Marshall's book about the !Kung people"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "images_bios/marshall_lorna.jpg",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             "Marhsall was an anthropologist who published a book about the !Kung people. She <b>lived be to 104 years old. </b>" +
             "Over a period of two decades, she spent <b>more time in Botswana and Namibia than she did in Cambridge</b>, developing close personal ties to the !Kung for her book.",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Scientist", "Writer"],
-    },
+funFactImage: "images_bios/marshall_lorna.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Massachusetts Feminist Federal Credit Union",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Massachusetts Feminist Federal Credit Union",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `One of seventeen National Feminist Credit Unions<br>1975`,
 
-        title: `One of seventeen National Feminist Credit Unions<br>1975`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             In the year following the Equal Credit Opportunity Act, the nonprofit
             Massachusetts Feminist Federal Credit Union (MFFCU) opened in January as one of seventeen feminist credit
@@ -407,8 +414,7 @@ m_bios = [
             many of their organizations. Working-class women and mothers could resent the assumption that everyone had
             free time.&rdquo; (Spain, 2011)
             `,
-        otherNotes: "",
-        references: `
+references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
@@ -416,38 +422,42 @@ m_bios = [
 
 
         `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "00.00.2014",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/mffcu.png"],
-        photoTitles: ["1975 <i>Cambridge Chronicle</i>"],
-        dateCreated: "00.00.2014",
-        dateEdited: "",
-        photoPos: ["2"],
+photoTitles: ["1975 <i>Cambridge Chronicle</i>"],
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Mathison",
-        firstName: "Genevieve",
-        middleName: "McGlinchey",
-        familyName: "",
+lastName: "Mathison",
+firstName: "Genevieve",
+middleName: "McGlinchey",
+familyName: "",
+title: `Engineer, physicist, educator, community activist`,
 
-        title: `Engineer, physicist, educator, community activist`,
         birthDate: "02.10.1911",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "05.17.2004",
-        deathLocation: "Newport, Rhode Island",
+birthLocation: "Boston, Massachusetts",
+deathDate: "05.17.2004",
+deathLocation: "Newport, Rhode Island",
+
         narrative: `
         Genevieve McGlinchey Mathison
             was the daughter of Sarah Clarke (1876-1959) and James J. McGlinchey (1872-1932)
@@ -509,45 +519,48 @@ m_bios = [
             <Br>A highly-detailed biography of Mathison by her daughter, Marion Mathison Desorisers, can be found 
             <a href="https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/">here</a
         `,
-        otherNotes: "",
-        references: `
+references: `
             Desrosiers, Marian. Nomination to the Cambridge Women's Heritage Proect.<br>
             Farragher, Thomas. &#8220;Genevieve M. Mathison, 93; pioneering scientist helped
             improve radar,&#8221; <i>The Boston Globe</i>, May 25, 2004.<Br>
             Biography of Mathison by her daughter, Marion Mathison Desorisers:<Br>
             <a class="indent" href="https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/">https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/</a
 `,
+categories: ["Activist", "Teacher/Educator", "Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "11.25.2026",
+mostRecentEditNotes: "Added link to daughter's biography of her and added photo",
+
         photos: ["images_bios/Genevieve%20McGlinchey%20Mathison%20small.jpeg", "images_bios/mathison2.png"],
-        photoTitles: ["", "<Br>M.I.T. Radiation Lab, Cambridge, MA, 1945 <br>Source: <a href='https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/'>link</a>"],
-        dateCreated: "prior to 2009",
-        dateEdited: "11.25.2026",
+photoTitles: ["", "<Br>M.I.T. Radiation Lab, Cambridge, MA, 1945 <br>Source: <a href='https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/'>link</a>"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "Added link to daughter's biography of her and added photo",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "The Naval Underwater Ordnance Station first female engineer and the first woman science department chair at Rogers High School in Newport",
-        firstFactYear: "c.1952",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator", "Scientist"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Mazur",
-        firstName: "Gail",
-        middleName: "Lewis",
-        familyName: "Beckwith",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Poet, teacher, activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "The Naval Underwater Ordnance Station first female engineer and the first woman science department chair at Rogers High School in Newport",
+firstFactYear: "c.1952",
+otherNotes: ""
+},
+    {
+lastName: "Mazur",
+firstName: "Gail",
+middleName: "Lewis",
+familyName: "Beckwith",
+title: `Poet, teacher, activist`,
+
         birthDate: "00.00.1937",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
         Gail Lewis Beckwith was born in Cambridge in 1937 and grew up in Newton.  
         She graduated from Smith College in Northampton, Massachusetts, with an English degree.  In 1958, she married 
@@ -596,8 +609,7 @@ m_bios = [
         and her daughter, Kath&#235; Mazur, is an actress living in Los Angeles.
    
         `,
-        otherNotes: "",
-        references: `
+references: `
             Interview with Gail Mazur March 30, 2025, by Anthony Beckwith.<br>
         Wikipedia entry on Gail Mazur:<Br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Gail_Mazur">https://en.wikipedia.org/wiki/Gail_Mazur</a>
@@ -611,37 +623,41 @@ m_bios = [
         Photo by Elsa Dorfman, courtesy of Gail Mazur.
 
         `,
+categories: ["Teacher/Educator", "Poet"],
+authors: "Anthony Beckwith",
+dateCreated: "04.04.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/gail_mazur.jpg"],
-        photoTitles: [],
-        dateCreated: "04.04.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher/Educator", "Poet"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Merrill",
-        firstName: "Estelle",
-        middleName: "M.",
-        familyName: "Hatch",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Newspaper woman, educator, club president`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Merrill",
+firstName: "Estelle",
+middleName: "M.",
+familyName: "Hatch",
+title: `Newspaper woman, educator, club president`,
+
         birthDate: "09.30.1858",
-        birthLocation: "Jefferson, Maine",
-        deathDate: "07.29.1908",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Jefferson, Maine",
+deathDate: "07.29.1908",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Daughter of Gilman and Celenda S. Hatch, Estelle
             attended the local public schools in Jefferson, Maine until she was fourteen,
@@ -681,8 +697,7 @@ m_bios = [
             of combining philanthropy with business, but the company went bankrupt two years
             later. She and her husband were listed as living at 45 Bellevue Avenue in Cambridge
             in the 1904 edition of the<i> Blue Book of Cambridge</i>.`,
-        otherNotes: "",
-        references: `
+references: `
             Julia Ward Howe, Editor, <i>Representative Women of New England</i>, 1904.<br>
             Jennie Cunningham Croly, <i>The History of the Woman's Club Movement
                 in America</i>, 1898.<br>
@@ -691,37 +706,41 @@ m_bios = [
             <br>Image from <a href="https://en.wikipedia.org/wiki/Estelle_M._H._Merrill" >https://en.wikipedia.org/wiki/Estelle_M._H._Merrill</a>
         <br><i>Cambridge City Directory</i>, 1890.
             `,
+categories: ["Community Leader", "Teacher/Educator", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Estelle_Merrill.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Teacher/Educator", "Writer"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Mongan",
-        firstName: "Agnes",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Art historian, art curator`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Mongan",
+firstName: "Agnes",
+middleName: "",
+familyName: "",
+title: `Art historian, art curator`,
+
         birthDate: "01.21.1905",
-        birthLocation: "Somerville, Massachusetts",
-        deathDate: "09.15.1996",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Somerville, Massachusetts",
+deathDate: "09.15.1996",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born to Charles Edward Mongan, a well-to-do physician,
             and Elizabeth Teresa (O'Brien), Mongan attended the Cambridge School (for Girls)
@@ -761,8 +780,7 @@ m_bios = [
                 
                 <br><br>Her papers
                 are held in the Harvard Art Museum archives, Harvard University.`,
-        otherNotes: "",
-        references: `
+references: `
                 Biography of Agnes Mongan, Agnes Mongan papers,
                 Harvard Art Museum Archives.<br>
                 <i>Harvard University Gazette</i>, September19,
@@ -771,37 +789,41 @@ m_bios = [
                 <a class='indent' href="https://en.wikipedia.org/wiki/Agnes_Mongan" >https://en.wikipedia.org/wiki/Agnes_Mongan</a>
         <br><i>The Cambridge Chronicle</i>, 7 April 1960.
                 `,
+categories: ["Historian/History Project"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/AgnesMongan.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First woman to be named curator (Curator of Drawings) at Harvard's Fogg Art Museum",
-        firstFactYear: "1947",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project"],
-    },
+funFactImage: "",
+firstFact: "First woman to be named curator (Curator of Drawings) at Harvard's Fogg Art Museum",
+firstFactYear: "1947",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Moore",
-        firstName: "Dorothea",
-        middleName: "May",
-        familyName: "",
+lastName: "Moore",
+firstName: "Dorothea",
+middleName: "May",
+familyName: "",
+title: `Pediatrician`,
 
-        title: `Pediatrician`,
         birthDate: "05.13.1894",
-        birthLocation: "Providence, Rhode Island",
-        deathDate: "06.05.1995",
-        deathLocation: "Needham, Massachusetts",
+birthLocation: "Providence, Rhode Island",
+deathDate: "06.05.1995",
+deathLocation: "Needham, Massachusetts",
+
         narrative: `
             Dorothea Moore was the daughter Edward Caldwell
             Moore and Eliza Coe (Brown) Moore. Her father was a minister in the Congregational
@@ -838,8 +860,7 @@ m_bios = [
             the Cambridge Mental Health Association, retiring at the age of ninety. In 1965, she was living at 10 Farwell Place
             in Cambridge. She died
             eleven years later, at 101.`,
-        otherNotes: "",
-        references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
+references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
             Obituary (as Dorothea Moore Burkhard) <i>AAP</i> (American Academy of Pediatrics) <i>News</i> Vol.
             12 No.
             2 February 1996, p. 25.
@@ -849,37 +870,41 @@ m_bios = [
             <i>Cambridge City Directory</i>, 1950.
 
         `,
+categories: ["Doctor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/moore.png"],
-        photoTitles: ["Dorothea Moore is buried in Mount Auburn Cemetery"],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: ["Dorothea Moore is buried in Mount Auburn Cemetery"],
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First woman intern at New York Nursery and Child's Hospital",
-        firstFactYear: "1925",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Doctor"],
-    },
+funFactImage: "",
+firstFact: "First woman intern at New York Nursery and Child's Hospital",
+firstFactYear: "1925",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Morgan",
-        firstName: "Maud",
-        middleName: "",
-        familyName: "Cabot",
+lastName: "Morgan",
+firstName: "Maud",
+middleName: "",
+familyName: "Cabot",
+title: `Artist, art teacher`,
 
-        title: `Artist, art teacher`,
         birthDate: "03.01.1903",
-        birthLocation: "New York, New York",
-        deathDate: "03.14.1999",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "03.14.1999",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born in New York City, Maud Cabot graduated from
             Barnard College in 1926 and traveled to Paris to study at the Sorbonne. She
@@ -929,8 +954,7 @@ m_bios = [
             greens and yellows recede or pop; space opens up in woozy brightness. Imagine coming to
              from a faint on a humid summer day."
              </blockquote>. `,
-        otherNotes: "",
-        references: `
+references: `
             <i>Cambridge Chronicle</i>, 14 May 1964 & 27 May, 1999.<br>
             Oral Interview
             with Maud Morgan, Archives of American Art, Smithsonian Institution; (Microfilm
@@ -942,37 +966,41 @@ m_bios = [
         <i>The Boston Globe</i>, "Nevertheless, they persisted: standout New England women painters",
 by Cate McQuaid,, April 12, 2017.    
         `,
+categories: ["Artist", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/MaudCabot.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Artist", "Teacher/Educator"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Morrison",
-        firstName: "Kathleen",
-        middleName: "",
-        familyName: "Johnston",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Secretary and business manager to Robert Frost`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Morrison",
+firstName: "Kathleen",
+middleName: "",
+familyName: "Johnston",
+title: `Secretary and business manager to Robert Frost`,
+
         birthDate: "11.18.1898",
-        birthLocation: "Nova Scotia, Canada",
-        deathDate: "06.21.1989",
-        deathLocation: "",
+birthLocation: "Nova Scotia, Canada",
+deathDate: "06.21.1989",
+deathLocation: "",
+
         narrative: `
             Kathleen "Kay" Morrison was born in
             Nova Scotia ca 1900. She was raised in Philadelphia where she attended Miss Hill's
@@ -1019,8 +1047,7 @@ by Cate McQuaid,, April 12, 2017.
             and Writers, 2002.) Kay's husband Theodore passed away in Amherst, Massachusetts
             in 1988 leaving her with her daughter, Anne Smyth, four grandchildren and two
             great grandchildren. (New York Times, 1988.) `,
-        otherNotes: "",
-        references: `
+references: `
             Books and Writers website, <i>Robert (Lee) Frost (1874-1963)</i>. 2002. Found on
             May 31, 2008
             at <a href="http://www.kirjasto.sci.fi/rfrost.htm" >http://www.kirjasto.sci.fi/rfrost.htm</a> (site no longer active).<br><br>
@@ -1053,37 +1080,41 @@ by Cate McQuaid,, April 12, 2017.
             https://www.findagrave.com/memorial/36546026/kathleen-morrison</a><br>
 
         `,
+categories: ["Business Manager"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.23.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/kay_morrison.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.23.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Business Manager"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Morrison",
-        firstName: "Phylis",
-        middleName: "",
-        familyName: "Hagen",
+lastName: "Morrison",
+firstName: "Phylis",
+middleName: "",
+familyName: "Hagen",
+title: `Artist, teacher, science writer`,
 
-        title: `Artist, teacher, science writer`,
         birthDate: "05.06.1927",
-        birthLocation: "East Orange, New Jersey",
-        deathDate: "07.09.2002",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "East Orange, New Jersey",
+deathDate: "07.09.2002",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Phylis Morrison was born Phylis Hagen. She married
             and had one son, Bert Singer, but the marriage did not last. Self taught as
@@ -1105,8 +1136,7 @@ by Cate McQuaid,, April 12, 2017.
             <br><br>She died of
             cancer in 2002. After Philip Morrison's death in 2005, a website was set
             up to bring together recollections of the couple.`,
-        otherNotes: "",
-        references: `
+references: `
         Read more about Phylis here: <br>
         <a class='indent' a href="https://www.setileague.org/admin/phylis.htm">https://www.setileague.org/admin/phylis.htm</a><Br>
         
@@ -1120,43 +1150,47 @@ by Cate McQuaid,, April 12, 2017.
                 <br>Source for book cover:<br>
                 <a class='indent' href="https://www.thriftbooks.com/w/crystals-and-crystal-growing_phylis-morrison_alan-holden/319857">https://www.thriftbooks.com/w/crystals-and-crystal-growing_phylis-morrison_alan-holden/319857</a>
                 `,
+categories: ["Artist", "Teacher/Educator", "Scientist", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "07.09.2026",
+mostRecentEditNotes: "updated references and added images",
+
         photos: [
             "images_bios/morrison_phyllis.png",
             "images_bios/morrison_phyllis2.png",
         ],
-        photoTitles: [
+photoTitles: [
             "Morrison with her husband, Phil Morrison",
             "Morrison co-authored this text (her married name at the time was Singer)",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "07.09.2026",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "updated references and added images",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Artist", "Teacher/Educator", "Scientist", "Writer"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Morales",
-        firstName: "Rosario",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Feminist poet, activist, author`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Morales",
+firstName: "Rosario",
+middleName: "",
+familyName: "",
+title: `Feminist poet, activist, author`,
+
         birthDate: "08.23.1930",
-        birthLocation: "NY, New York",
-        deathDate: "03.23.2011",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "NY, New York",
+deathDate: "03.23.2011",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         
       Rosario Morales was an activist, feminist poet, visual artist, and major contemporary
@@ -1243,8 +1277,7 @@ by Cate McQuaid,, April 12, 2017.
 
             
         `,
-        otherNotes: "",
-        references: `
+references: `
           Wikipedia profile:<br><a class='indent' href="https://en.wikipedia.org/wiki/Rosario_Morales" >https://en.wikipedia.org/wiki/Rosario_Morales</a>.
           <br>
         <i>Cambridge Chronicle</i>, articles from 1982-1990.<br>
@@ -1253,52 +1286,54 @@ by Cate McQuaid,, April 12, 2017.
        Images source: Aurora Morales. <br>
        1989 Cambridge Phone Book.
         `,
+categories: ["Activist", "Poet", "Author"],
+authors: "Anthony Beckwith",
+dateCreated: "04.17.2025",
+editors: "Anthony Beckwith",
+dateEdited: "04.30.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/rosario Sari-&-Lori-1986.jpg",
             "images_bios/rosario Sari self-portrait painting.jpg",
         ],
-        photoTitles: [
+photoTitles: [
             "Rosario and her daughter Aurora",
             "Morales' unfinished self-portrait from the 1950s",
         ],
-        dateCreated: "04.17.2025",
-        photoPos: ["2"],
+photoHeights: [],
 
-        dateEdited: "04.30.2025",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage:
-            "images_bios/rosario%20Sari%20self-portrait%20painting_sm.jpg",
         funFact:
             "A feminist poet, activist, and author, Morales also did oil paintings, printmaking," +
             " and fiber arts and was an amateur naturalist anthropologist. In 1987, she was one of 18 " +
             "Massachusetts poets and writers whose work was <b>inscribed in granite and installed along the " +
             "new Orange Line MBTA stations</b>.",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Poet", "Author"],
-    },
+funFactImage:
+            "images_bios/rosario%20Sari%20self-portrait%20painting_sm.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
 
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "McKay",
-        firstName: "Amy",
-        middleName: "",
-        familyName: "Jackson",
+lastName: "McKay",
+firstName: "Amy",
+middleName: "",
+familyName: "Jackson",
+title: `Astronomer`,
 
-        title: `Astronomer`,
         birthDate: "00.00.1870",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "03.01.1907",
+deathLocation: "Cambridge, Massachusetts",
 
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "03.01.1907",
-        deathLocation: "Cambridge, Massachusetts",
         narrative: `
            <i>Amy McKay was born and attended school in Cambridge. 
              <br>After training to be a teacher, Amy worked as a "Computer" and Assistant at the Harvard 
@@ -1318,43 +1353,45 @@ by Cate McQuaid,, April 12, 2017.
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           Image from GoogleMaps.
         
              `,
+categories: ["Astronomer"],
+authors: "Anthony Beckwith",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/mckay.png", ""],
-        photoTitles: ["The house McKay grew up in, at 7 Shepard Street"],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: ["The house McKay grew up in, at 7 Shepard Street"],
+photoHeights: ["230"],
 
-        photoHeights: ["230"],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Astronomer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "McCree",
-        firstName: "Robin",
-        middleName: "Tirrell",
-        familyName: "",
+lastName: "McCree",
+firstName: "Robin",
+middleName: "Tirrell",
+familyName: "",
+title: `Probation officer and assistant clerk magistrate at Cambridge District Court`,
 
-        title: `Probation officer and assistant clerk magistrate at Cambridge District Court`,
         birthDate: "00.00.1957",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
 
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
         narrative: `
           Robin McCree was born, raised, attended school, and worked her entire life in Cambridge. She attended 
           the Russel elementary school in Cambridge and then Cambridge's Buckingham, Browne and Nichols High 
@@ -1400,8 +1437,7 @@ by Cate McQuaid,, April 12, 2017.
        
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           Interview with Robin McCree found at the Cambridge Black History Project:<br> 
           <a class='indent' href="https://vimeo.com/725359798">https://vimeo.com/725359798</a><br>
             LinkedIn profile:<br>
@@ -1412,45 +1448,49 @@ by Cate McQuaid,, April 12, 2017.
             Interview with Robin McCree, conducted by Anthony Beckwith, Jan. 9 and Jan. 13, 2026
         
              `,
+categories: ["Clerk", "Law Enforcement"],
+authors: "Anthony Beckwith",
+dateCreated: "01.13.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/mcree.jpg",
             "images_bios/mccree1.png",
             "images_bios/mccree2.png",
         ],
-        photoTitles: [
+photoTitles: [
             "",
             "Robin McCree at BB&N, 1975",
             "Robin McCree at Tuftsm 1979",
         ],
-        dateCreated: "01.13.2026",
-        dateEdited: "",
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First Black female probation officer to work at the Cambridge District Court",
-        firstFactYear: "1984",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Clerk", "Law Enforcement"],
-    },
+funFactImage: "",
+firstFact: "First Black female probation officer to work at the Cambridge District Court",
+firstFactYear: "1984",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Mason",
-        firstName: "Jean",
-        middleName: "",
-        familyName: "Kaltwasser",
+lastName: "Mason",
+firstName: "Jean",
+middleName: "",
+familyName: "Kaltwasser",
+title: `Housing advocate, psychologist, author`,
 
-        title: `Housing advocate, psychologist, author`,
         birthDate: "07.21.1924",
-        birthLocation: "St. Louis, Missouri",
-        deathDate: "03.25.2026",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "St. Louis, Missouri",
+deathDate: "03.25.2026",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
            In 1957, after moving to the Boston area, Jean Mason became the chair of the Committee of Against Discrimination for the Urban
             League of Boston and 
@@ -1465,8 +1505,7 @@ by Cate McQuaid,, April 12, 2017.
             If you are intested in helping to tell the stories of Cambridge women like Jean Mason, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> 
             `,
-        otherNotes: "",
-        references: `
+references: `
         Legacy.com obituary:<br>
             <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965">https://www.legacy.com/us/obituaries/bostonglobe/name/jean-mason-obituary?id=61186965</a></i>
         <br>
@@ -1479,40 +1518,44 @@ by Cate McQuaid,, April 12, 2017.
 
 
             `,
+categories: ["Author", "Housing Advocate", "Psychologist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.13.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Jean_Mason_1.jpg", "images_bios/mason_jean2.png"],
-        photoTitles: [
+photoTitles: [
             "Source: RogersFunerHome.net",
             "Mason's second memoir<br>Source: Walmart Images",
         ],
-        dateCreated: "10.13.2026",
-        dateEdited: "",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Author", "Housing Advocate", "Psychologist"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Morgan",
-        firstName: "Gertrude",
-        middleName: "",
-        familyName: "Wright",
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
 
-        title: `Teacher, civil rights activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Morgan",
+firstName: "Gertrude",
+middleName: "",
+familyName: "Wright",
+title: `Teacher, civil rights activist`,
+
         birthDate: "00.00.1861",
-        birthLocation: "Springfield, Illinois",
-        deathDate: "1931",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Springfield, Illinois",
+deathDate: "1931",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
            Gertrude Wright began teaching in St. Louis, Missouri. After meeting Clement Morgan, she moved to 
            Cambridge and they were married. There, she became involved in W.E.B. Dubois' Niagara Movement and helped to found the 
@@ -1523,8 +1566,7 @@ by Cate McQuaid,, April 12, 2017.
            women like Gertrude Morgan, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         Sangamon County History:<br>
         <a class="indent" href="https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/">https://sangamoncountyhistory.org/racial-integration-in-springfield-public-schools/</a><br>
         Mt. Auburn Cemetery, Notable residents:<br>
@@ -1533,37 +1575,41 @@ by Cate McQuaid,, April 12, 2017.
     
 
             `,
+categories: ["Teacher", "Civil Rights Activist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.14.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Gertrude-Wright-Morgan.jpeg"],
-        photoTitles: ["Source: Mt. Auburn Cemetery website"],
-        dateCreated: "10.14.2026",
-        dateEdited: "",
+photoTitles: ["Source: Mt. Auburn Cemetery website"],
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher", "Civil Rights Activist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Murray",
-        firstName: "Janet",
-        middleName: "",
-        familyName: "Rosenberg",
+lastName: "Murray",
+firstName: "Janet",
+middleName: "",
+familyName: "Rosenberg",
+title: `Social worker, activist`,
 
-        title: `Social worker, activist`,
         birthDate: "04.16.1933",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "04.12.2024",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "04.12.2024",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
          
 
@@ -1588,8 +1634,7 @@ by Cate McQuaid,, April 12, 2017.
         Joe's, Hi-Rise Bread, and Iggy's Bread. Murray also served as produce manager for the Cambridge Food Coop.<br><Br>
 
         Murray received the Peace & Justice award from the City of Cambridge  in 1995.            `,
-        otherNotes: "",
-        references: `
+references: `
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892">https://www.legacy.com/us/obituaries/bostonglobe/name/janet-murray-obituary?id=54978892</a>
         <br><br><br>
@@ -1606,39 +1651,43 @@ by Cate McQuaid,, April 12, 2017.
         <Br>&nbsp;&nbsp;&nbsp;28 February 1991<Br>&nbsp;&nbsp;&nbsp;20 August 1998<Br>&nbsp;&nbsp;&nbsp;24 October 2013    
 
             `,
+categories: ["Social worker", "Activist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.30.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Murray.png"],
-        photoTitles: [
+photoTitles: [
             'Source: Cambridge Chronicle, 24 Oct 2013<br>The Food Heroes Committee honored seven people for their work towards "fair, healthy, and sustainable food in the city"',
         ],
-        dateCreated: "10.30.2026",
-        dateEdited: "",
+photoHeights: ["350"],
 
-        photoHeights: ["350"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Social worker", "Activist"],
-    },
-      {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Morris",
-        firstName: "Maureen",
-        middleName: "C.",
-        familyName: "Walsh",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `City worker, union shop steward`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+      {
+lastName: "Morris",
+firstName: "Maureen",
+middleName: "C.",
+familyName: "Walsh",
+title: `City worker, union shop steward`,
+
         birthDate: "10.13.1962",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "01.21.2024",
-        deathLocation: "Waltham, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "01.21.2024",
+deathLocation: "Waltham, Massachusetts",
+
         narrative: `
         Maureen \"Mo\" Morris's family lived in Cambridge for generations, including her father John Walsh, her mother Helen F. Murphy,
        and her maternal grandparents Patrick Murphy and Julia McGrath.
@@ -1650,8 +1699,7 @@ by Cate McQuaid,, April 12, 2017.
          contributions to the city. She also advocated for people with Down's Syndrome and those with autism.
 
                  `,
-        otherNotes: "",
-        references: `
+references: `
      
         <i>U.S., Index to Public Records</i>, 1990.<br>
         2024 Cambridge City Council resolution:<Br>
@@ -1667,38 +1715,42 @@ by Cate McQuaid,, April 12, 2017.
         <a class="indent" href="https://www.cambridgema.gov/-/media/files/humanresources/collectivebargainingagreements/teamsterslocal25.pdf">https://www.cambridgema.gov/-/media/files/humanresources/collectivebargainingagreements/teamsterslocal25.pdf</a>
         <br><br>
             `,
+categories: ["City worker", "Union shop steward"],
+authors: "Anthony Beckwith",
+dateCreated: "11.07.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/morris_maureen.png"],
-        photoTitles: [
+photoTitles: [
             'Source: Legacy.com'],
-        dateCreated: "11.07.2026",
-        dateEdited: "",
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["City worker", "Union shop steward"],
-    },
-     {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Mattes",
-        firstName: "Kate",
-        middleName: "Shelly",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Bookshop owner, therapist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Mattes",
+firstName: "Kate",
+middleName: "Shelly",
+familyName: "",
+title: `Bookshop owner, therapist`,
+
         birthDate: "11.22.1946",
-        birthLocation: "Chicago, Illinois",
-        deathDate: "03.26.2020",
-        deathLocation: "Bennington, Vermont",
+birthLocation: "Chicago, Illinois",
+deathDate: "03.26.2020",
+deathLocation: "Bennington, Vermont",
+
         narrative: `
       
         Kate Mattes was born in Chicago and grew up in Des Moines, Iowa, where her parents were editors at the Des Moines Register.
@@ -1734,8 +1786,7 @@ by Cate McQuaid,, April 12, 2017.
          planned to use the time to "catch up on the books she hasn't read yet."
         That same year, Mattes left Cambridge and moved to Bennington, Vermont. In 2016, she received the Robert B. Parker Award at New England Mobile Book Fair.
                  `,
-        otherNotes: "",
-        references: `
+references: `
      
        
         <i>The Cambridge Chronicle</i>, 29 October 1970, 28 June 1973, 12 May 1983, 12 December 1985, 23 July 1987, 13 August 1987, 21 May 1992,
@@ -1749,21 +1800,29 @@ by Cate McQuaid,, April 12, 2017.
        Instagram post:<Br>
        <a class="indent" href="https://www.instagram.com/p/B_njsn1AKEw/">https://www.instagram.com/p/B_njsn1AKEw/?img_index=3</a>
             `,
-        photos: ["images_bios/mattes1.png","images_bios/mattes2.png"],
-        photoTitles: [
-            'Source: The Cambridge Chronicle, June 18, 1983 ', 'Source: The Boston Globe, May 1, 2020 '],
-        dateCreated: "11.22.2026",
-        dateEdited: "",
+categories: ["Bookstore owner"],
+authors: "Anthony Beckwith",
+dateCreated: "11.22.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/mattes1.png","images_bios/mattes2.png"],
+photoTitles: [
+            'Source: The Cambridge Chronicle, June 18, 1983 ', 'Source: The Boston Globe, May 1, 2020 '],
+photoHeights: [""],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "Mattes opened the <b>first ever mystery-themed bookstore</b> in the Boston area in 1983, on Friday the thirteenth."+
         " Despite the store being hit by the #77 MBTA bus in 1987 (she lived in the apartment above the store), her bookshop reopened and lasted until 2009.",
-        funFactImage: "images_bios/mattes1.png",
-        firstFact: "Opened the Boston area's first bookstore that was devoted entirely to mystery books",
-        firstFactYear: "1983",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Bookstore owner"],
-    },
+funFactImage: "images_bios/mattes1.png",
+firstFact: "Opened the Boston area's first bookstore that was devoted entirely to mystery books",
+firstFactYear: "1983",
+otherNotes: ""
+},
 ];

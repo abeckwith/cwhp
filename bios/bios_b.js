@@ -1,20 +1,16 @@
 b_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
         lastName: "Back Porch Dance Company",
         firstName: "",
         middleName: "",
         familyName: "",
-
         title: `Women's Dance/Theater Company<br>1985-2001`,
+        
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
             In 1985, The Back Porch Dance Company was founded
             as an interracial, intergenerational dance company with members whose ages
@@ -66,7 +62,6 @@ b_bios = [
             - <i>Executive Director Pat Dixon, October 1993</i></blockquote>
             
             `,
-        otherNotes: "",
         references: ` <i>MIT Tech Talk</i>, May 17 2000. <br>
         Iris Fanger,
             &#8220;Women's Work Informs Back Porch Project&#8221<br> <i>Dance Magazine</i>,
@@ -75,41 +70,45 @@ b_bios = [
 
 
         `,
+        categories: ["Dancer"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/BPD_small.jpeg", "images_bios/burke.png"],
         photoTitles: [
             "L to R: Geni Guinier, Marcie Osinsky, Eleanor Duckworth, Mariah Pisha, Vicki Solomon and Jen Schoonover",
             "Lucy Wilson, Susan Periale, Crystyl Mo, Neesy Callender, Latoiya Foster, Vernell Foster, Caitlin Roberts, Lucy Hammerman, Lise Brdy, Carol Strickland and Ann Brown Allen",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["4"],
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: true,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Dancer"],
+        otherNotes: "",
+        photoPos: ["4"],
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Balch",
         firstName: "Emily",
         middleName: "Greene",
         familyName: "",
-
         title: `Economist, peace activist, Nobel peace laureate`,
+        
         birthDate: "01.08.1867",
         birthLocation: "Boston, Massachusetts",
         deathDate: "01.09.1961",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
             Born in Boston, the daughter of Francis V. and
@@ -186,7 +185,6 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: ` 
             <i>Notable American Women: The Modern Period</i> (1980).<br>
             NobelPrize.org:<br>
@@ -199,38 +197,42 @@ b_bios = [
             <i>The Cambridge Chronicle</i>, Feb. 10, 1900, May 10 1913, Jan. 3 1957.
 
         `,
+        categories: ["Activist", "Economist", "Editor"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.30.2025",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/EmilyGreeneBalch.jpg"],
         photoTitles: [],
         photoHeights: [],
-
-        dateCreated: "prior to 2009",
-        dateEdited: "12.30.2025",
-
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "A member of the first graduating class of Bryn Mawr College",
-        firstFactYear: "1899",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Economist", "Editor"],
-    },
-    {
+        
         carouselMember: true,
         addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
+        workInProgress: false,
         organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact:
+            "A member of the first graduating class of Bryn Mawr College",
+        firstFactYear: "1899",
+        otherNotes: "",
+    },
+    {
         lastName: "Baldwin",
         firstName: "Maria",
         middleName: "Louisa",
         familyName: "",
-
         title: `Educator, civic leader`,
+        
         birthDate: "09.13.1856",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "01.09.1922",
         deathLocation: "Boston, Massachusetts",
+        
         narrative: `
 
             Born in Cambridge to Mary E. (Blake) and Peter
@@ -287,7 +289,6 @@ b_bios = [
          </blockquote>
 
             `,
-        otherNotes: "",
         references: ` <i>Notable American Women</i> (1609-1950) Vol I.<br> 
         Baldwin school<br>
         <a class='indent' href="https://baldwin.cpsd.us/">https://baldwin.cpsd.us/</a>
@@ -298,43 +299,48 @@ b_bios = [
             <br><a class='indent' href="https://www.marxists.org/history/usa/workers/civil-rights/crisis/0800-crisis-v10n04-w058.pdf">https://www.marxists.org/history/usa/workers/civil-rights/crisis/0800-crisis-v10n04-w058.pdf</a>
 
         `,
-        photos: ["images_bios/mary louise baldwin.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/mary louise baldwin.jpeg",
-        funFact:
-            "Baldwin was the first African-American to be appointed as a <b>principal at a public school</b> in Massachusetts</b> " +
-            "(the Agassiz in Cambridge). She was also an activist and a writer.",
-        firstFact: "First African American female principal in Massachusetts and the Northeast",
-        firstFactYear: "1889",
-        editors: "",
-        authors: "CWHP volunteers",
         categories: [
             "Community Leader",
             "Teacher/Educator",
             "Suffragists/Suffrage Group",
         ],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
+        photos: ["images_bios/mary louise baldwin.jpeg"],
+        photoTitles: [],
+        photoHeights: [],
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
+        funFact:
+            "Baldwin was the first African-American to be appointed as a <b>principal at a public school</b> in Massachusetts</b> " +
+            "(the Agassiz in Cambridge). She was also an activist and a writer.",
+        funFactImage: "images_bios/mary louise baldwin.jpeg",
+        firstFact:
+            "First African American female principal in Massachusetts and the Northeast",
+        firstFactYear: "1889",
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Barlow",
         firstName: "Louisa",
         middleName: "Frances",
         familyName: "Jones",
-
         title: `Abolitionist, escaped slave`,
+        
         birthDate: "ca.1833",
         birthLocation: "Hampton, Virginia",
         deathDate: "11.08.1901",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
             Born a slave, Louisa was given the name Mary Frances Melburn as a child which
@@ -367,42 +373,45 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: ` <i>The Boston Globe</i>, November 9, 1901.<br>
         <i>
         The Cambridge Chronicle</i>, November 9, 1901.
         `,
+        categories: ["Abolitionist", "Refugee"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "11.14.2025",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/BarlowNov91901.png"],
         photoTitles: ["Cambridge Chronicle,November 9, 1901"],
-        dateCreated: "prior to 2009",
-        dateEdited: "11.14.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Abolitionist", "Refugee"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Barnes",
         firstName: "Mary",
         middleName: "",
         familyName: "West",
-
         title: `Pilot, community leader`,
+        
         birthDate: "08.16.1919",
         birthLocation: "Newton, Massachusetts",
         deathDate: "06.09.1999",
         deathLocation: "Concord, Massachusetts",
+        
         narrative: `
 
             Mary Barnes was a 35-year resident of Cambridge (121 Brattle St)
@@ -430,44 +439,47 @@ b_bios = [
             and they had a daughter and a son.<br>
 
             `,
-        otherNotes: "",
         references: ` <i>The Boston Globe</i>, June 25, 1999.<br>
         <i>The Cambridge Chronicle</i>,  17 June 1999.
         <br><i>Cambridge City Directory</i>, 1965.<br>
         <i>The Boston Globe</i>, Sep 12, 1945.
 
         `,
+        categories: ["Community Leader", "Pilot"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "07.29.2025",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/barnes.png"],
         photoTitles: ["Mary West Barnes, 1945"],
-        dateCreated: "prior to 2009",
-        dateEdited: "07.29.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Pilot"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bancroft",
         firstName: "Mary",
         middleName: "",
         familyName: "",
-
         title: `Writer, lecturer, intelligence officer`,
+        
         birthDate: "10.29.1903",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "01.10.1997",
         deathLocation: "New York, New York",
+        
         narrative: `
 
             Mary Bancroft, author and intelligence officer
@@ -520,43 +532,46 @@ b_bios = [
             January 10, 1997. Her papers were given to the Schlesinger library.
 
             `,
-        otherNotes: "",
         references: ` Biographical article, Mary Bancroft papers, Schlesinger
             Library, Radcliffe Institute.<br>
             <i>Cambridge City Directory</i>, 1905.<br>
             <i>The Cambridge Chronicle</i>, 1 May 1952.
         `,
+        categories: ["Intelligence Officer", "Author"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/mary bancroft.jpeg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Intelligence Officer", "Author"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Barron",
         firstName: "Ruth",
         middleName: "Lillian",
         familyName: "Tarutz",
-
         title: `Businesswoman, community volunteer`,
+        
         birthDate: "01.31.1916",
         birthLocation: "",
         deathDate: "04.21.2001",
         deathLocation: "Boston, Massachusetts",
+        
         narrative: `
 
             Ruth L. Barron was the former senior vice president
@@ -599,44 +614,47 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: `<i>Cambridge Chronicle:</i><br>
         Jun. 16, 1966<br>Jan. 12, 1967<br>
         June 8, 1995<br>June 12, 1997<br>
         April 25, 2001<br>
         Images from <i>The Boston Globe</i>,  Apr 24, 2001, March 3, 2014.
         `,
+        categories: ["Businesswoman", "Volunteer"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.30.2025",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/barron3.png", "images_bios/barron2.png"],
         photoTitles: ["", "The Cambridge Chronicle, 12 January 1967"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.30.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman", "Volunteer"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bates",
         firstName: "Charlotte",
         middleName: "Fiske",
         familyName: "Roge",
-
         title: `Author, poet, translator, teacher`,
+        
         birthDate: "11.30.1838",
         birthLocation: "New York, New York",
         deathDate: "09.01.1916",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
             Charlotte Fiske Bates was born in New York City.
             Her father, Harvey Bates, died in her infancy, and from the time she was nine
@@ -673,7 +691,6 @@ b_bios = [
             death in 1916. 
 
             `,
-        otherNotes: "",
         references: ` Houghton Library archives under Rog&eacute; (Henry
             Wadsworth Longfellow collection)<br>
             <i>Appleton encyclopedia</i><br>
@@ -682,37 +699,41 @@ b_bios = [
             (1897).
             <br>Image from wikimedia commons.
         `,
+        categories: ["Teacher/Educator"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/charlotte bates.jpg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Battle",
         firstName: "De Ama",
         middleName: "",
         familyName: "",
-
         title: `Dancer, storyteller, teacher of dance`,
+        
         birthDate: "00.00.1938",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
             De Ama Battle was born in the &#8220;Gold Coast&#8221;
@@ -755,42 +776,45 @@ b_bios = [
             received the Boston Dance Alliance Lifetime Achievement award.
 
             `,
-        otherNotes: "",
         references: ` Information from De Ama Battle and the Art of Black
             Dance &amp; Music information sheet.
         `,
+        categories: ["Dancer"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/de ama battle head shot small.jpeg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["2"],
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Dancer"],
+        otherNotes: "",
+        photoPos: ["2"],
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
         lastName: "Bee",
         firstName: "",
         middleName: "",
         familyName: "",
-
         title: `Social and philanthropic organization<br>Founded in 1861`,
+        
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
             Founded in 1861, The Bee, originally called the
@@ -823,43 +847,46 @@ b_bios = [
             </blockquote> 
 
             `,
-        otherNotes: "",
         references: ` Mary Towle Palmer. <i>The Story of the Bee</i>.
             Riverside Press, Cambridge 1924 (held in Schlesinger Library, Radcliffe).
             <br>
             Photo from page 14 of the <i>The Story of the Bee</i>.
         `,
+        categories: ["Social/Philanthropic Organization"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "02.01.2026",
+        mostRecentEditNotes: "added 1863 image",
+        
         photos: ["images_bios/Bee.png"],
         photoTitles: [""],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.01.2026",
-
         photoHeights: [],
-        mostRecentEditNotes: "added 1863 image",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: true,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Social/Philanthropic Organization"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bell",
         firstName: "Mabel",
         middleName: "Gardiner",
         familyName: "Hubbard",
-
         title: `Founder of education association, suffragist`,
+        
         birthDate: "11.15.1857",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "01.03.1923",
         deathLocation: "Washington, DC",
+        
         narrative: `
             Mabel Hubbard grew up in Cambridge, at 148 Brattle
             Street. Before her fifth birthday, Mabel was stricken with scarlet fever and, as a result, became permanently deaf
@@ -913,7 +940,6 @@ b_bios = [
             and from her husband are in the Bell Family Papers in the Library of Congress.
 
             `,
-        otherNotes: "",
         references: `
             Bell Family Papers, Library of Congress, Washington DC, Lilias M Toward.
             <br><i>Mabel Bell: Alexander's Silent Partner</i> (Methuen, 1984).
@@ -929,41 +955,45 @@ b_bios = [
             <br>Wikipedia entry:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Mabel_Gardiner_Hubbard">https://en.wikipedia.org/wiki/Mabel_Gardiner_Hubbard</a>
                 `,
-        photos: ["images_bios/Mabel_Hubbard_Bell.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.15.2026",
-
-        photoHeights: [],
-        mostRecentEditNotes: "filled out bio with new research",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
         categories: [
             "Teacher/Educator",
             "Suffragists/Suffrage Group",
             "Businesswoman",
         ],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "01.15.2026",
+        mostRecentEditNotes: "filled out bio with new research",
+        
+        photos: ["images_bios/Mabel_Hubbard_Bell.jpg"],
+        photoTitles: [],
+        photoHeights: [],
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bennett",
         firstName: "Satyra",
         middleName: "",
         familyName: "Pearson",
-
         title: `Community leader, volunteer, linotype operator`,
+        
         birthDate: "06.30.1892",
         birthLocation: "Rock Hill, Jamaica",
         deathDate: "06.00.1977",
         deathLocation: "",
+        
         narrative: `
 
             Satyra (Pearson) Bennett was one of four children
@@ -1050,7 +1080,6 @@ b_bios = [
             1977.
 
             `,
-        otherNotes: "",
         references: ` Ozeline (Pearson) Wise papers and biographical information,
             Schlesinger Library. An oral biography is included in the <i>Black Women Oral
                 History
@@ -1065,38 +1094,42 @@ b_bios = [
 
 
         `,
-        photos: ["images_bios/bennett3.png", "images_bios/bennett.png"],
-        photoTitles: ["", "Cambridge Chronicle, 1919"],
+        categories: ["Community Leader", "Volunteer"],
+        authors: "CWHP volunteers",
         dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
         dateEdited: "01.31.2026",
-
-        photoHeights: ["", "190"],
         mostRecentEditNotes:
             "added image and new research about Bennett's community involvement",
+        
+        photos: ["images_bios/bennett3.png", "images_bios/bennett.png"],
+        photoTitles: ["", "Cambridge Chronicle, 1919"],
+        photoHeights: ["", "190"],
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Volunteer"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Berman",
         firstName: "Sara",
         middleName: "Mae",
         familyName: "Sidore",
-
         title: `Athlete, politician, magazine editor, businesswoman, foundation president`,
+        
         birthDate: "00.00.1936",
         birthLocation: "Bronx, New York",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
              The
             daughter of Saul and May Sidore, who owned a knitting factory in Manchester,
@@ -1159,7 +1192,6 @@ b_bios = [
             founding in 1975.
 
             `,
-        otherNotes: "",
         references: `
 
             Tony Chamberlain. &#8220;Berman, a women's movement unto herself with 3 unofficial
@@ -1170,19 +1202,6 @@ b_bios = [
 
         <i>Cambridge City Directory</i>, 1965
         `,
-        photos: ["images_bios/Sara Mae Berman.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "Founded the first competitive sports club in New England for both men and women; competed on the first U.S. Women's National Nordic Team (1968); first woman to compete, unofficially in the Boston Marathon (1969)",
-        firstFactYear: "1962",
-        editors: "",
-        authors: "CWHP volunteers",
         categories: [
             "Businesswoman",
             "Philanthropist",
@@ -1191,24 +1210,42 @@ b_bios = [
             "Writer",
             "Editor",
         ],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
+        photos: ["images_bios/Sara Mae Berman.jpeg"],
+        photoTitles: [],
+        photoHeights: [],
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact:
+            "Founded the first competitive sports club in New England for both men and women; competed on the first U.S. Women's National Nordic Team (1968); first woman to compete, unofficially in the Boston Marathon (1969)",
+        firstFactYear: "1962",
+        otherNotes: "",
     },
 
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bernays",
         firstName: "Anne",
         middleName: "",
         familyName: "",
-
         title: `Novelist`,
+        
         birthDate: "00.00.1938",
         birthLocation: "New York, New York",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
 
@@ -1260,7 +1297,6 @@ b_bios = [
             daughters and six grandchildren. 
 
             `,
-        otherNotes: "",
         references: ` David Walton, &#8220;Gotham when they were Young&#8221;
 
             <i>New York Times</i> June 9, 2002.<br>
@@ -1277,37 +1313,41 @@ b_bios = [
           
 
         `,
+        categories: ["Author"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/bernays2.png", "images_bios/ann bernays.webp"],
         photoTitles: ["Bernays in 1968"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bibring",
         firstName: "Grete",
         middleName: "",
         familyName: "Lehner",
-
         title: `Psychoanalyst`,
+        
         birthDate: "01.11.1899",
         birthLocation: "Vienna, Austria",
         deathDate: "08.10.1977",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
             Grete Lehner Bibring obtained her degree in medicine
             from the University of Vienna in 1924. She went on to train in psychoanalysis
@@ -1325,42 +1365,45 @@ b_bios = [
             Society from 1941-1971.
 
             `,
-        otherNotes: "",
         references: ` Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.
                 <br><i>Cambridge City Directory</i>, 1972.
         `,
+        categories: ["Psychiatrist", "Refugee"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/grete bibring.jpg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Psychiatrist", "Refugee"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bishop",
         firstName: "Elizabeth",
         middleName: "",
         familyName: "",
-
         title: `Poet`,
+        
         birthDate: "02.08.1911",
         birthLocation: "Worcester, Massachusetts",
         deathDate: "10.06.1979",
         deathLocation: "",
+        
         narrative: `
 
 
@@ -1419,7 +1462,6 @@ b_bios = [
             widely acclaimed as an important modern poet.
 
             `,
-        otherNotes: "",
         references: ` &quot;Elizabeth Bishop&quot;. The Academy of American
             Poets &#8211; Elizabeth Bishop. Date accessed 30 November 2005<br>
             <a class='indent'
@@ -1429,40 +1471,45 @@ b_bios = [
             30 November 2005.<br>
             Page, Barbara. &quot;Elizabeth Bishop: American Poet&quot;.
         `,
+        categories: ["Poet"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/Elizabeth_Bishop,_1934_yearbook_portrait.jpg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage:
-            "images_bios/Elizabeth_Bishop,_1934_yearbook_portrait.jpg",
+        
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact:
             "In 1976, Bishop became the first American and the first woman to be awarded the <b>Books" +
             " Abroad/Neustadt International Prize for Literature</b>",
-        firstFact: "First American and first woman awarded the Books Abroad/Nesutadt International Prize for Literature",
+        funFactImage:
+            "images_bios/Elizabeth_Bishop,_1934_yearbook_portrait.jpg",
+        firstFact:
+            "First American and first woman awarded the Books Abroad/Nesutadt International Prize for Literature",
         firstFactYear: "1976",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Poet"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
         lastName: "Black Women Oral History Project",
         firstName: "",
         middleName: "",
         familyName: "",
-
         title: `Documented the lives of Black Women in America<br>1976 - 1981`,
+        
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
 
@@ -1485,41 +1532,44 @@ b_bios = [
             the Schlesinger Library, includes transcripts, biographies and photographs, all accessible online. 
 
             `,
-        otherNotes: "",
         references: `<a
                 href="https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project" >https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project</a>
         `,
+        categories: ["Historian/History Project"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/black womens oral history.avif"],
         photoTitles: ["BWOHP board members, c.1980"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: true,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Blackwell",
         firstName: "Alice",
         middleName: "Stone",
         familyName: "",
-
         title: `Writer, editor, translator, suffragist, social activist`,
+        
         birthDate: "09.14.1857",
         birthLocation: "Orange, New Jersey",
         deathDate: "03.18.1950",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -1571,7 +1621,6 @@ b_bios = [
             undergone for two generations in order to wrest a respected status...."
             </blockquote>
             `,
-        otherNotes: "",
         references: `
             Cambridge Historical Commission (files), Obituary from <i>Cambridge Chronicle</i>.<br>
             <i>Notable American Women</i> (1607-1950) Vol I.
@@ -1582,42 +1631,46 @@ b_bios = [
 
 
         `,
-        photos: ["images_bios/Alice Stone Blackwell LOC small.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
         categories: [
             "Activist",
             "Author",
             "Suffragists/Suffrage Group",
             "Editor",
         ],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
+        photos: ["images_bios/Alice Stone Blackwell LOC small.jpeg"],
+        photoTitles: [],
+        photoHeights: [],
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bodecker",
         firstName: "Mary",
         middleName: "Anne",
         familyName: "",
-
         title: `Aids activist, wilderness adventurer`,
+        
         birthDate: "08.06.1929",
         birthLocation: "Saranac Lake, New York",
         deathDate: "08.06.2007",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
             Born in upstate New York in a tuberculosis sanatorium,
             Mary Anne was adopted at the age of six months by Gertrude and Edric Weld, and
@@ -1678,51 +1731,55 @@ b_bios = [
             birthday.
 
             `,
-        otherNotes: "",
         references: ` <i>The Boston Globe </i>September 3, 2007, obituary.<br>
             <i>Cambridge Chronicle</i>, obituary, August 23, 2007.<br>
             <i>The Cambridge Chronicle</i>, 20 April 1995.<br>
                <i>The Boston Globe</i>, Oct 08, 1989, Page 443.
 
         `,
+        categories: ["Activist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/bodecker.png"],
         photoTitles: [
             "April 1995 Photo of Bodecker, bottom left, in <i>the Cambridge Chronicle</i>",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["2"],
-
         photoHeights: ["250"],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/bodecker_sm.png",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact:
             "Bodecker set up the first case management program in the country to <b>work with incarcerated women with AIDS. </b>" +
             "She was also a naturalist, who traveled to Quebec to see baby seals, to Labrador and Newfoundland to study polar bears and snowy owls, and to Antarctica to view the penguin colonies. " +
             "When almost seventy, <b>she took a dog sledding trip to Alaska, camping in deep snow.</b>",
-        firstFact: "Set up the first case management program in the country to work with incarcerated women with AIDS",
+        funFactImage: "images_bios/bodecker_sm.png",
+        firstFact:
+            "Set up the first case management program in the country to work with incarcerated women with AIDS",
         firstFactYear: "c.1990",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist"],
+        otherNotes: "",
+        photoPos: ["2"],
     },
 
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Boring",
         firstName: "Alice",
         middleName: "Middleton",
         familyName: "",
-
         title: `Biologist, educator`,
+        
         birthDate: "02.22.1883",
         birthLocation: "Philadelphia, Pennsylvania",
         deathDate: "09.18.1955",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -1758,44 +1815,47 @@ b_bios = [
 
 
             `,
-        otherNotes: "",
         references: ` Ogilvie, Marilyn. <i>A Dame full of Vim and Vigor.</i>
             1998.<br>
             Ogilvie, Marilyn and Joy Harvey. <i>Biographical Dictionary of Women
                 Scientists</i>. Routledge Press, 2000.<br>
                 <i> Cambridge City Directory</i> 1954.
         `,
+        categories: ["Teacher/Educator", "Scientist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Scientist"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Boulanger",
         firstName: "Nadia",
         middleName: "",
         familyName: "",
-
         title: `Music teacher, conductor`,
+        
         birthDate: "09.16.1887",
         birthLocation: "Paris, France",
         deathDate: "10.22.1979",
         deathLocation: "Paris, France",
+        
         narrative: `
             Nadia Boulanger was born to a family of musicians in Paris. Her mother was the
             Russian princess, Raissa Myskatskaya, and her father was famed French musician,
@@ -1846,7 +1906,6 @@ b_bios = [
             She died in Paris at the age of ninety-two in 1979.
 
             `,
-        otherNotes: "",
         references: `Abeel,
             Daphne, Ed. <i>Cambridge in the Twentieth Century</i>, Cambridge MA: Cambridge
             Historical
@@ -1862,37 +1921,42 @@ b_bios = [
             https://en.wikipedia.org/wiki/Nadia_Boulanger#/media/File:Nadia_Boulanger_1925.jpg</a>
 
         `,
+        categories: ["Teacher/Educator", "Musician"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/Nadia_Boulanger_1925.jpg"],
         photoTitles: ["1925"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
-        firstFact: "First woman to conduct symphony orchestras in New York, Boston and Philadelphia",
+        firstFact:
+            "First woman to conduct symphony orchestras in New York, Boston and Philadelphia",
         firstFactYear: "c.1924",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Musician"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bradstreet",
         firstName: "Anne",
         middleName: "",
         familyName: "Dudley",
-
         title: `America's first published poet`,
+        
         birthDate: "03.00.1612",
         birthLocation: "Northampton, England",
         deathDate: "09.16.1672",
         deathLocation: "Andover, Massachusetts",
+        
         narrative: `
 
             Daughter of Dorothy (Yorke) and Thomas Dudley,
@@ -1929,7 +1993,6 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: `Hannah Winthrop, <i>Historic Guide to Cambridge</i>,
             1907<br><i>The Oxford Companion to Women's Writing in the United States</i>
             (1995).
@@ -1937,37 +2000,41 @@ b_bios = [
             Photo from wikipedia:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Anne_Bradstreet">https://en.wikipedia.org/wiki/Anne_Bradstreet</a>
         `,
+        categories: ["Poet"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/bradstreet.jpg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Poet"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Brand",
         firstName: "Hermine",
         middleName: '"Mina"',
         familyName: "Brokczyna",
-
         title: `Librarian, book seller`,
+        
         birthDate: "08.07.1908",
         birthLocation: "Vienna, Austria",
         deathDate: "07.10.2005",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
             Born in Vienna Austria, Hermine Brokcyzyna was a Holocaust survivor whose
@@ -1989,7 +2056,6 @@ b_bios = [
 
 
             `,
-        otherNotes: "",
         references: `<i>The Boston Globe </i>July 17, 2005.
         <br><i>Cambridge City Directory</i>, 1971.<br>
         Legacy.com obituary:<br>
@@ -1997,37 +2063,41 @@ b_bios = [
         https://www.legacy.com/us/obituaries/bostonglobe/name/hermine-brand-obituary?id=26471657</a><br>
         <i>U.S., Social Security Death Index</i>, 1935-2014.
         `,
+        categories: ["Librarian", "Businesswoman"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Librarian", "Businesswoman"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Brass",
         firstName: "Marilynn",
         middleName: "Pearl",
         familyName: "",
-
         title: `Culinary historian, cookbook author, television producer`,
+        
         birthDate: "00.00.1941",
         birthLocation: "Winthrop, Massachusetts",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
             Marilynn Brass is the daughter of Dorothy (Katziff)
@@ -2122,7 +2192,6 @@ b_bios = [
             series. They publish a blog offering memories of Cambridge along with delightful
             recipes.<br>
             `,
-        otherNotes: "",
         references: `Marilynn Brass, Sheila Brass. <i>Heirloom Baking
                 with the Brass Sisters: more than 100 years of recipes discovered from family
                 cookbooks, original journals, scraps of paper, and grandmother's kitchen.</i>
@@ -2143,45 +2212,49 @@ b_bios = [
 
 
         `,
-        photos: [
-            "images_bios/brass_marilynn.jpg",
-            "images_bios/Brass sisters.jpg",
-        ],
-        photoTitles: ["", "The Brass Sisters"],
-        dateCreated: "00.00.2016",
-        dateEdited: "04.06.2025",
-
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
         categories: [
             "Historian/History Project",
             "Television Producer",
             "Author",
         ],
-    },
-    {
+        authors: "CWHP volunteers",
+        dateCreated: "00.00.2016",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.06.2025",
+        mostRecentEditNotes: "",
+        
+        photos: [
+            "images_bios/brass_marilynn.jpg",
+            "images_bios/Brass sisters.jpg",
+        ],
+        photoTitles: ["", "The Brass Sisters"],
+        photoHeights: ["200"],
+        
         carouselMember: true,
         addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
+        workInProgress: false,
         organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
+    {
         lastName: "Brass",
         firstName: "Sheila",
         middleName: "Janet",
         familyName: "",
-
         title: `Culinary historian, fashion designer, 
                 television producer`,
+        
         birthDate: "00.00.1937",
         birthLocation: "Winthrop, Massachusetts",
         deathDate: "09.07.2022",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
     
@@ -2255,7 +2328,6 @@ b_bios = [
           Food Heroes.&rdquo;
 
             `,
-        otherNotes: "",
         references: `Marilynn Brass, Sheila Brass.
         <i>&nbsp;Heirloom Baking with the Brass Sisters: more than 100 years of recipes discovered from family 
         cookbooks, original journals, scraps of paper, and grandmother&apos;s kitchen</i>. New York, NY: Black
@@ -2273,45 +2345,49 @@ b_bios = [
      
 
         `,
-        photos: [
-            "images_bios/brass_sheila.jpg",
-            "images_bios/Brass sisters.jpg",
-        ],
-        photoTitles: ["", "The Brass Sisters"],
-        dateCreated: "00.00.2016",
-        dateEdited: "07.29.2025",
-
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Jan Gardner",
-        authors: "CWHP Volunteers",
         categories: [
             "Fashion Designer",
             "Historian/History Project",
             "Television Producer",
             "Author",
         ],
+        authors: "CWHP Volunteers",
+        dateCreated: "00.00.2016",
+        editors: "Jan Gardner",
+        dateEdited: "07.29.2025",
+        mostRecentEditNotes: "",
+        
+        photos: [
+            "images_bios/brass_sheila.jpg",
+            "images_bios/Brass sisters.jpg",
+        ],
+        photoTitles: ["", "The Brass Sisters"],
+        photoHeights: ["200"],
+        
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
+        funFact: "",
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Brazier",
         firstName: "Mary",
         middleName: "Agnes",
         familyName: "Burniston",
-
         title: `Neurophysiologist,historian of science`,
+        
         birthDate: "05.17.1904",
         birthLocation: "Western-Super-Mare, England",
         deathDate: "05.09.1995",
         deathLocation: "Falmouth, Massachusetts",
+        
         narrative: `
 
 
@@ -2338,7 +2414,6 @@ b_bios = [
             end of her life she retired to Massachusetts, dying at the age of 91.
 
             `,
-        otherNotes: "",
         references: `Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.<br>
                 <i>Massachusetts, Death Index</i>, 1970-2003.<br>
@@ -2346,37 +2421,41 @@ b_bios = [
 
 
         `,
+        categories: ["Historian/History Project", "Scientist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project", "Scientist"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
         lastName: "Bread and Roses",
         firstName: "",
         middleName: "",
         familyName: "",
-
         title: `Women's liberation group`,
+        
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
 
@@ -2409,7 +2488,6 @@ b_bios = [
         materials at Schlesinger library.
         See also <a href="bios.html?ln=WomensCenter&mN=&fN=">Women's Educational Center</a>
             `,
-        otherNotes: "",
         references: `Annie Popkin (doctoral dissertation on Bread and
             Roses, Brandeis University).<br>
             Annie Popkin. &quot;Bread and Roses&quot;: An Early Movement in the Development
@@ -2423,38 +2501,42 @@ b_bios = [
             <a class='indent' href="https://www.bu.edu/wgs/files/2013/10/Ewing-Bread-and-Roses.pdf">https://www.bu.edu/wgs/files/2013/10/Ewing-Bread-and-Roses.pdf</a>
 
         `,
+        categories: ["Feminist Organization"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.23.2025",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.23.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: true,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Feminist Organization"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
         lastName: "Bread and Roses Restaurant",
         firstName: "",
         middleName: "",
         familyName: "",
-
         title: `Gourmet vegetarian restaurant and center for feminism<br>1974 - 1978
                `,
+        
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
             Bread and Roses was co-founded by Pat Hynes and Gill Gane. It opened its doors as a
             woman-owned business for &ldquo;women and their friends&rdquo; after five months of renovating a
@@ -2492,46 +2574,49 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: ` Written by Kimm Topping, printed in Mapping Feminist Cambridge guidebook, 2019:
             <a href="https://historycambridge.org/self-guided-tours/self-guided-tour-mapping-feminist-cambridge-inman-square-1970s-1990s/" >
             https://historycambridge.org/self-guided-tours/self-guided-tour-mapping-feminist-cambridge-inman-square-1970s-1990s/</a><br>
             Stories for Bread and Roses provided by Pat Hynes.
         `,
+        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+        authors: "Kimm Topping",
+        dateCreated: "prior to 2019",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [
             "images_bios/Bread_and_Roses_Menu.png",
             "images_bios/breadandroses.png",
         ],
         photoTitles: [],
-        dateCreated: "prior to 2019",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: true,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Brown",
         firstName: "Charlotte",
         middleName: "Eugenia",
         familyName: "Hawkins",
-
         title: `Educator, school founder, lecturer`,
+        
         birthDate: "06.11.1883",
         birthLocation: "Henderson, North Carolina",
         deathDate: "01.11.1961",
         deathLocation: "Greensboro, North Carolina",
+        
         narrative: `
 
 
@@ -2569,7 +2654,6 @@ b_bios = [
             and received a number of honorary degrees.
 
             `,
-        otherNotes: "",
         references: ` <i>Notable American Women, Modern Period</i> (Belnap
             Press: 1980).<br>
             Photo from wikipedia.com:<br>
@@ -2583,40 +2667,44 @@ b_bios = [
             Wikipedia entry:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Charlotte_Hawkins_Brown">https://en.wikipedia.org/wiki/Charlotte_Hawkins_Brown</a>
         `,
+        categories: ["Teacher/Educator"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "02.18.2026",
+        mostRecentEditNotes: "added photo and quote from Brown museum",
+        
         photos: [
             "images_bios/brown_charlotte.jpg",
             "images_bios/brown_charlotte2.jpg",
         ],
         photoTitles: ["", "1905"],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.18.2026",
-
         photoHeights: [],
-        mostRecentEditNotes: "added photo and quote from Brown museum",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Brunt",
         firstName: "Ruth",
         middleName: "Gillespie",
         familyName: "",
-
         title: `Educator and volunteer`,
+        
         birthDate: "06.04.1900",
         birthLocation: "",
         deathDate: "07.26.1999",
         deathLocation: "",
+        
         narrative: `
 
             Ruth Brunt was a life-long resident of Cambridge, one of five daughters of a carriage painter with Irish
@@ -2636,44 +2724,47 @@ b_bios = [
             she died  and at the time was the oldest living member of the Harvard Epworth Church.
 
             `,
-        otherNotes: "",
         references: ` <i>Cambridge Chronicle</i>, Oct. 20, 1999, 4 December 1975
         <br><I>Cambridge City Directory</i>, 1954<br>
         <i>Cambridge High and Latin yearbook</i>, 1917<br>
         <i>Massachusetts Birth Records</i>, 1840-1915
         `,
-        photos: ["images_bios/brunt ruth 1917 chls.png"],
-        photoTitles: [],
+        categories: ["Teacher/Educator", "Volunteer"],
+        authors: "CWHP volunteers",
         dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
         dateEdited: "01.29.2026",
-
-        photoHeights: [],
         mostRecentEditNotes:
             "added birth and death dates and new info from research",
+        
+        photos: ["images_bios/brunt ruth 1917 chls.png"],
+        photoTitles: [],
+        photoHeights: [],
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Volunteer"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bull",
         firstName: "Sara",
         middleName: "",
         familyName: "Thorp",
-
         title: `Writer, artistic leader`,
+        
         birthDate: "03.24.1850",
         birthLocation: "Oxford, New York",
         deathDate: "01.00.1911",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -2703,42 +2794,45 @@ b_bios = [
             follower of Swami Vivekanada and his Vedanta philosophy. 
 
             `,
-        otherNotes: "",
         references: ` <i>Dictionary of Wisconsin History (Ole Bull)</i>.<br>
             Sara C. Bull, <i>Ole Bull: A Memoir</i> (1883)<br>&#8220The Bull-Curtis Collection
             Guide,&#8221; Cambridge Historical Society Library.
         `,
+        categories: ["Community Leader", "Author"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/Sara_Bull_photo.png"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Author"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bunting-Smith",
         firstName: "Mary",
         middleName: "",
         familyName: "Ingraham",
-
         title: `Educator, microbiologist, university administrator`,
+        
         birthDate: "07.10.1910",
         birthLocation: "Brooklyn, New York",
         deathDate: "01.21.1998",
         deathLocation: "Hanover, New Hampshire",
+        
         narrative: `
 
 
@@ -2773,7 +2867,6 @@ b_bios = [
             New Hampshire. 
 
             `,
-        otherNotes: "",
         references: ` Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists.</i> Routledge Press, 2000. <br>Obituary in <i>Harvard
                 Gazette</i>, 1998.
@@ -2781,37 +2874,41 @@ b_bios = [
                 Photo from wikipedia.com:
                 <br><a class='indent' href="https://en.wikipedia.org/wiki/Mary_Bunting#/media/File:Mary_Bunting.jpg">https://en.wikipedia.org/wiki/Mary_Bunting#/media/File:Mary_Bunting.jpg</a>
         `,
+        categories: ["Teacher/Educator", "Scientist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/Mary_Bunting.jpg"],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: true,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Scientist"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Burke",
         firstName: "Antonia",
         middleName: "Neves",
         familyName: "",
-
         title: `Educator`,
+        
         birthDate: "03.06.1927",
         birthLocation: "Boston, Massachusetts",
         deathDate: "09.25.1999",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -2851,42 +2948,45 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: `<i>Cambridge Chronicle</i>, May 7, 1959, January 29, 1991, September 30, 1999.
         <br><i>The Boston Globe</i>
         Thu, Sep 30, 1999, page 77.
         `,
+        categories: ["Teacher/Educator"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.21.2025",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.21.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Burrell",
         firstName: "Annie",
         middleName: "Elizabeth",
         familyName: "Thurston",
-
         title: `Community leader`,
+        
         birthDate: "04.10.1915",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "08.02.1999",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -2905,41 +3005,44 @@ b_bios = [
             Street with her husband (Stanley Jones Burrell) and two children.
             
             `,
-        otherNotes: "",
         references: ` <i>Cambridge Chronicle</i>,  16 April 1953, 12 August 1999.
 
         `,
+        categories: ["Community Leader"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Burton",
         firstName: "Jeanne",
         middleName: "Vingge",
         familyName: "Washington",
-
         title: `Community activist`,
+        
         birthDate: "09.24.1929",
         birthLocation: "Boston, Massachusetts",
         deathDate: "07.14.1999",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
         Jeanne Burton was an active member of the Cambridge community, serving on a variety of boards,
@@ -2990,43 +3093,46 @@ b_bios = [
         She died in 1999 and by 2002, Cambridge had created a Jeanne V. Burton Community Service Award, to be awarded annually.
 
             `,
-        otherNotes: "",
         references: `
         <i>Cambridge Chronicle</i> 8 January 1970,  April 3, 2002, 14 July 1983, 22 September 1983, 8 March 1984, 14 February 1985, July 22, 1999.<br>
         <i>Massachusetts, U.S., Death Index</i>, 1970-2003.<br>
         <i>U.S. Census</i>, 1930.
         `,
+        categories: ["Activist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "02.03.2026",
+        mostRecentEditNotes: "added quote from racial justice award",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.03.2026",
-
         photoHeights: [],
-        mostRecentEditNotes: "added quote from racial justice award",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Butler",
         firstName: "Caroline",
         middleName: "Bernadine",
         familyName: "",
-
         title: `Teacher`,
+        
         birthDate: "08.06.1897",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "01.28.2000",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
 
@@ -3048,7 +3154,6 @@ b_bios = [
             <br><br>She was 102 yeras old when she died. 
 
             `,
-        otherNotes: "",
         references: `<i>Cambridge Chronicle</i>, 2 February, 2000.
         <br><i>Cambridge City Directory</i>, 1972.<br>
         <i>The Cambridge Tribune</i>, 23 November 1918.<br>
@@ -3056,40 +3161,44 @@ b_bios = [
         Birthdate from ancestry.com<br> <a class='indent' href="https://www.ancestry.com/family-tree/person/tree/119672567/person/230193076280/facts">https://www.ancestry.com/family-tree/person/tree/119672567/person/230193076280/facts</a>
 
         `,
+        categories: ["Teacher/Educator"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.24.2025",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/butler.png"],
         photoTitles: [
             "1918 School Committee list of new teachers.<br> Caroline Butler was 21 at the time",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.24.2025",
-        photoPos: ["2"],
-
         photoHeights: ["100"],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
+        otherNotes: "",
+        photoPos: ["2"],
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Butler",
         firstName: "Gladys",
         middleName: "Marion",
         familyName: "Canada",
-
         title: `Resident`,
+        
         birthDate: "11.27.1907",
         birthLocation: "",
         deathDate: "08.31.1999",
         deathLocation: "Needham, Massachusetts",
+        
         narrative: `
 
 
@@ -3111,44 +3220,47 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: ` <i>Cambridge Chronicle</i>, Sept. 16, 1999.<br>
         <i>US Census</i> 1910, 1941.<br>
         King Institute at Stanford University:
         <br>
         <a class='indent' href="https://kinginstitute.stanford.edu/king-preaches-cambridges-union-baptist-church">https://kinginstitute.stanford.edu/king-preaches-cambridges-union-baptist-church</a>
         `,
+        categories: [""],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.06.2025",
+        mostRecentEditNotes: "",
+        
         photos: [""],
         photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.06.2025",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: true,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [""],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Butcher",
         firstName: "Susan",
         middleName: "",
         familyName: "",
-
         title: `Champion dog sled racer`,
+        
         birthDate: "12.26.1954",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "08.05.2006",
         deathLocation: "Seattle, Washington",
+        
         narrative: `
 
 
@@ -3185,7 +3297,6 @@ b_bios = [
             
 
             `,
-        otherNotes: "",
         references: ` Bernstein, V. Susan Butcher, Pioneer in Sled Dog Racing. (August 17, 2006). New York
         Times. <br>Retrieved 7/4/2020 from
         <a href="https://www.nytimes.com/2006/08/07/sports/07butcher.html" >
@@ -3202,37 +3313,41 @@ b_bios = [
         https://commons.wikimedia.org/wiki/File:Fairbanks_-_Susan_Butcher_and_Dogs.jpg</a>.
         <br><br><b>NOTE: bio written July 2020 - added to site in 2025</b>
         `,
+        categories: ["Athlete"],
+        authors: "Siobhan Bredin",
+        dateCreated: "06.01.2025",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/susan_butcher.jpg"],
         photoTitles: [],
-        dateCreated: "06.01.2025",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "Siobhan Bredin",
-        categories: ["Athlete"],
+        otherNotes: "",
     },
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Beckwith",
         firstName: "Barbara",
         middleName: "",
         familyName: "Shutt",
-
         title: `Activist, teacher, writer`,
+        
         birthDate: "00.00.1937",
         birthLocation: "Brooklyn, New York",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
 
@@ -3347,7 +3462,6 @@ b_bios = [
 
        
             `,
-        otherNotes: "",
         references: `Source: in-person interview and email exchange with Anthony Beckwith
         <br>Slave Narrative Essay at BarbaraBeckwith.net:<br>
         <a class='indent' href="https://www.barbarabeckwith.net/2013/10/01/why-read-slave-narratives-2/">https://www.barbarabeckwith.net/2013/10/01/why-read-slave-narratives-2/</a>
@@ -3355,37 +3469,41 @@ b_bios = [
         Beckwith's memoir:<br>
         <a class="indent" href="https://abeckwith.net/paperkeeper/">https://abeckwith.net/paperkeeper/</a>
         `,
+        categories: ["Activist", "Writer", "Teacher/Educator", "Journalist"],
+        authors: "Anthony Beckwith",
+        dateCreated: "06.21.2025",
+        editors: "Anthony Beckwith",
+        dateEdited: "01.15.2026",
+        mostRecentEditNotes: "added quotes from 2013 essay",
+        
         photos: ["images_bios/barbarabeckwith.jpg"],
         photoTitles: [],
-        dateCreated: "06.21.2025",
-        dateEdited: "01.15.2026",
-
         photoHeights: [],
-        mostRecentEditNotes: "added quotes from 2013 essay",
+        
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Writer", "Teacher/Educator", "Journalist"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Bibber",
         firstName: "Florence",
         middleName: "May",
         familyName: "Campbell",
-
         title: `Astronomer`,
+        
         birthDate: "01.10.1908",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "04.07.1997",
         deathLocation: "Plymouth, Massachusetts",
+        
         narrative: `
            <i>Florence Bibber was born in Cambridge, lived at 2 Traymore Street as a child, and worked with the Harvard College Observatory from 1889 until 1927.
            </i>
@@ -3402,42 +3520,45 @@ b_bios = [
         
         </center>
 `,
-        otherNotes: "",
         references: ` 
           <i>Cambridge City Directory</i>, 1908.
         
              `,
+        categories: ["Astronomer"],
+        authors: "CWHP Volunteers",
+        dateCreated: "11.15.2025",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["", ""],
         photoTitles: [],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
-
         photoHeights: [],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "CWHP Volunteers",
-        categories: ["Astronomer"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Butterfield",
         firstName: "Elizabeth",
         middleName: '"Betty"',
         familyName: "Eaton",
-
         title: `Nonprofit bookstore co-founder, social activist`,
+        
         birthDate: "06.05.1913",
         birthLocation: "Cleveland, Ohio",
         deathDate: "07.12.1978",
         deathLocation: "Cambridge, Massachusetts",
+        
         narrative: `
 
         Betty Butterfield was a volunteer at the annual Bryn Mawr College used book sale in Princeton, New Jersey, 
@@ -3476,7 +3597,6 @@ b_bios = [
 
        
             `,
-        otherNotes: "",
         references: `
         "Elizabeth Eaton Butterfield, 65, Founder of Bryn Mawr Book Sale" (July 14,
         1978)
@@ -3509,6 +3629,13 @@ b_bios = [
             <i>Cambridge City Directory</i>, 1972.<br>
         <i>U.S., Social Security Death Index</i>, 1935-2014.
         `,
+        categories: ["Activist", "Non-profit Owner"],
+        authors: "Jan Gardner",
+        dateCreated: "11.15.2025",
+        editors: "Barbara Beckwith",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: [
             "images_bios/butterfield.png",
             "images_bios/butterfield_mawr.jpg",
@@ -3517,35 +3644,32 @@ b_bios = [
             "Source: findagrave.com",
             "Source: Brywn Mawr Bookstore facebook page",
         ],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
-
         photoHeights: ["400"],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Barbara Beckwith",
-        authors: "Jan Gardner",
-        categories: ["Activist", "Non-profit Owner"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Boudreau",
         firstName: "Alma",
         middleName: "Marie",
         familyName: "",
-
         title: `Telephone company worker, library trustee`,
+        
         birthDate: "07.27.1908",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "05.05.1995",
         deathLocation: "Medford, Massachusetts",
+        
         narrative: `
 
        Alma Boudreau was a book lover (in the 1970s, she stated
@@ -3588,51 +3712,53 @@ b_bios = [
 
        
             `,
-        otherNotes: "",
         references: `
             <i>Cambridge Chronicle</i>:<br>30 July 1910<br>9 May 1925<br>24 September 1927<br>22 August 1930
             <br>9 February 1950<br>24 May 1962<br>14 June 1979<br>5 October 1989<br>
             <i>Cambridge City Directory</i> 1954, 1961.
         `,
+        categories: ["Telephone company worker", "Library Trustee"],
+        authors: "Anthony Beckwith",
+        dateCreated: "12.10.2025",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/boudreau_alma2.png"],
         photoTitles: [
             "Dedication of the Boudreau library branch in Alma's name, 1989 (Alma at center)",
         ],
-        dateCreated: "12.10.2025",
-        dateEdited: "",
-
         photoHeights: [""],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/boudreau_alma3.png",
+        
+        carouselMember: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact:
             "Boudreau grew up in Cambridge and worked at the Temple Street office of the New England " +
             "Telephone Company <B>for 47 years</b>. As a <B>trustee of the Cambridge Public Library </b>for decades, " +
             "she was honored in 1989 by having the Concord Avenue CPL branch named after her. At a celebration honoring" +
             ' her work, she retorted:<br> <i>"You might have thought I put every brick in every branch library building. Well, I' +
             " didn't. Now let's go have some tea!\"</i>",
-
+        funFactImage: "images_bios/boudreau_alma3.png",
         firstFact: "",
         firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Telephone company worker", "Library Trustee"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
         lastName: "Blackburn",
         firstName: "Chris",
         middleName: "",
         familyName: "",
-
         title: `Human rights activist`,
+        
         birthDate: "00.00.1948",
         birthLocation: "Chicago, Illinois",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
 
       Chicago-born Chris Blackburn attended seminary in Newton, Massachusetts, and later moved to Wisconsin to work as a 
@@ -3713,7 +3839,6 @@ b_bios = [
 
        
             `,
-        otherNotes: "",
         references: `
          City of Cambridge Peace Commission Awardees:<Br>
          <a class='indent' href="https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf">https://www.cambridgema.gov/-/media/Files/peacecommission/peaceandjusticeawardees19952006.pdf</a>
@@ -3728,40 +3853,44 @@ b_bios = [
         Correspondence with Chris Blackburn
 
         `,
+        categories: ["Activist", "Nun"],
+        authors: "Anthony Beckwith",
+        dateCreated: "05.08.2026",
+        editors: "Meta Partenheimer",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/chrisanddar2.jpg", "images_bios/chrisanddar.jpg"],
         photoTitles: [
             "Chris (L) and Dar (R), North Cambridge, c.1992",
             "Chris (L) and Dar (R), at a 2017 demonstration in California",
         ],
-        dateCreated: "05.08.2026",
-        dateEdited: "",
-
         photoHeights: [""],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "",
         firstFactYear: "",
-        editors: "Meta Partenheimer",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Nun"],
+        otherNotes: "",
     },
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
         lastName: "Brown",
         firstName: "Edna",
         middleName: "Corinna",
         familyName: "Robinson",
-
         title: `Dentist, dental surgeon`,
+        
         birthDate: "03.12.1892",
         birthLocation: "New York, New York",
         deathDate: "",
         deathLocation: "",
+        
         narrative: `
            <i>After graduating from Columbia Dental School in New York City, Edna Brown became the first female Black 
            dentist in Cambridge in 1916. She later went on to practice as a
@@ -3769,7 +3898,6 @@ b_bios = [
            This profile is a work in progress. If you are intested in helping to tell the stories of Cambridge women like Edna Brown, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
         references: `
         <i>The Cambridge Chronicle</i>, 8 February 1919 (Dentist advertisement)<br><Br>
 
@@ -3783,22 +3911,30 @@ b_bios = [
     
 
             `,
+        categories: ["Dentist"],
+        authors: "Anthony Beckwith",
+        dateCreated: "10.13.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
+        
         photos: ["images_bios/ednabrown.jpg", "images_bios/ednabrown2.png"],
         photoTitles: [
             "Source: Alpha Kappa Alpha Sorority webpage",
             "Cambridge Chronicle, Feb. 8, 1919",
         ],
-        dateCreated: "10.13.2026",
-        dateEdited: "",
-
         photoHeights: ["", "120"],
-        mostRecentEditNotes: "",
+        
+        carouselMember: false,
+        addressFound: false,
+        workInProgress: true,
+        organization: false,
+        poc: false,
+        
         funFact: "",
         funFactImage: "",
         firstFact: "First Black female dentist in Cambridge",
         firstFactYear: "1916",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Dentist"],
+        otherNotes: "",
     },
 ];

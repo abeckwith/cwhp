@@ -1,21 +1,17 @@
 i_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Ireson",
-        firstName: "Adeline",
-        middleName: "M.",
-        familyName: "",
-
-        title: `Teacher, member of first class of first teacher-training
+lastName: "Ireson",
+firstName: "Adeline",
+middleName: "M.",
+familyName: "",
+title: `Teacher, member of first class of first teacher-training
                 school`,
+
         birthDate: "06.07.1823",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "11.25.1914",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "11.25.1914",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Adeline M. Ireson was the daughter of Mary and
             Samuel Ireson. The family lived on Ash Street in Cambridge. 
@@ -63,8 +59,7 @@ i_bios = [
             flowered dress of Adeline Ireson from 1839 and included a history of the early
             school. The Historical Commission holds a silhouette of her as a young woman.
             `,
-        otherNotes: "",
-        references: ` &#8221;Miss Ireson's Fifty Years of Service&#8221;.
+references: ` &#8221;Miss Ireson's Fifty Years of Service&#8221;.
             Records of the First Class of the First State Normal School of Lexington Boston,
             1903 pp; 204-208; Files of the Historical Commission, Cambridge MA.
             <br>150th commemoration
@@ -73,21 +68,29 @@ i_bios = [
             <i>Boston Evening Transcript</i>
                 Wed, Jun 15, 1892, Page 1.
         `,
-        photos: ["images_bios/ireson.png"],
-        photoTitles: ["1892 Boston Evening Transcript"],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
-        photoPos: [],
-        photoPos: ["2"],
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes:"",
 
-        photoHeights: ["200"],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/ireson.png"],
+photoTitles: ["1892 Boston Evening Transcript"],
+photoHeights: ["200"],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",
-        firstFactYear: "1839",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",
+firstFactYear: "1839",
+otherNotes: "",
+photoPos: [],
+photoPos: ["2"]
+},
 ];

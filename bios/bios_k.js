@@ -1,21 +1,17 @@
 k_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Kendall",
-        firstName: "Phebe",
-        middleName: "",
-        familyName: "Mitchell",
-
-        title: `School committee member,
+lastName: "Kendall",
+firstName: "Phebe",
+middleName: "",
+familyName: "Mitchell",
+title: `School committee member,
                 biographer`,
+
         birthDate: "02.23.1828",
-        birthLocation: "Nantucket, Massachusetts",
-        deathDate: "06.04.1907",
-        deathLocation: "Belmont, Massachusetts",
+birthLocation: "Nantucket, Massachusetts",
+deathDate: "06.04.1907",
+deathLocation: "Belmont, Massachusetts",
+
         narrative: `Phebe Mitchell and her sister Maria were largely educated by their father,
             William Mitchell, a teacher, banker, and amateur astronomer. Phebe married Joshua
             Kendall, a private boys' school teacher, and moved to to Bristol, Rhode Island, by 1860.
@@ -45,8 +41,7 @@ k_bios = [
             at MIT. From 1882 until his death in 1941 he worked for the renowned New York
             architectural firm of McKim, Mead &amp; White.
             `,
-        otherNotes: "",
-        references: `
+references: `
             Cambridge Vital Records; City of Cambridge Annual
             Reports.<br>
             Federal Census.<br>
@@ -63,36 +58,41 @@ k_bios = [
             online archives.<br>
             Image from Cambridge Historical Commission archives.
         `,
-        photos: ["images_bios/phebe_mitchell.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.06.2025",
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFactYear: "1879",
-        firstFact: "First woman elected to the Cambridge School Committee, along with Sarah Jacobs",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Political Leader", "Writer"],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Kistiakowsky",
-        firstName: "Vera",
-        middleName: "",
-        familyName: "",
+categories: ["Political Leader", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.06.2025",
+mostRecentEditNotes: "",
 
-        title: `Physicist`,
+        photos: ["images_bios/phebe_mitchell.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "First woman elected to the Cambridge School Committee, along with Sarah Jacobs",
+firstFactYear: "1879",
+otherNotes: ""
+},
+    {
+lastName: "Kistiakowsky",
+firstName: "Vera",
+middleName: "",
+familyName: "",
+title: `Physicist`,
+
         birthDate: "09.09.1928",
-        birthLocation: "Princeton, New Jersey",
-        deathDate: "12.11.2021",
-        deathLocation: "Providence, Rhode Island",
+birthLocation: "Princeton, New Jersey",
+deathDate: "12.11.2021",
+deathLocation: "Providence, Rhode Island",
+
         narrative: `
             The daughter of the renowned physicist George
             B. Kistiakowsky and his Swedish wife Hildegard Moebius, Vera was interested in
@@ -132,8 +132,7 @@ k_bios = [
             In 1987, she was awarded an honorary doctoral degree by Mount Holyoke College.
             She retired from MIT as professor <i>emerita</i> in 1994. Her papers are at
             MIT Library archives. `,
-        otherNotes: "",
-        references: `<i> Notable Women in the Physical Sciences</i>.
+references: `<i> Notable Women in the Physical Sciences</i>.
             Benjamin F. Shearer and Barbara S. Shearer (eds). Westport, CN,. 1997<br>
              Interview,
             Oral History Project, MIT archives; Vera Kistiakowsky Papers, MIT Library archives.<br>
@@ -142,37 +141,41 @@ k_bios = [
                 <br>
                 Image from <a href="https://en.wikipedia.org/wiki/Vera_Kistiakowsky" >https://en.wikipedia.org/wiki/Vera_Kistiakowsky</a>
         `,
+categories: ["Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Vera_K.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Scientist"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Kennedy",
-        firstName: "Boomer",
-        middleName: "Patricia",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Entrepreneur, car repair shop owner`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Kennedy",
+firstName: "Boomer",
+middleName: "Patricia",
+familyName: "",
+title: `Entrepreneur, car repair shop owner`,
+
         birthDate: "12.01.1956",
-        birthLocation: "Westport, Connecticut",
-        deathDate: "06.10.2024",
-        deathLocation: "Troy, New Hampshire",
+birthLocation: "Westport, Connecticut",
+deathDate: "06.10.2024",
+deathLocation: "Troy, New Hampshire",
+
         narrative: `
             
         Boomer Kennedy worked as a waitress, chamber maid, store detective, farm worker, social worker, and watchband 
@@ -239,8 +242,7 @@ k_bios = [
           The Harvard Library has a nice collection of images of Boomer, some with her at work in her garage, here:<Br>
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
         `,
-        otherNotes: "",
-        references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
+references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
         15 October 1998.<br>
 
             <i>Cambridge Civic Journal</i>, In Memoriam:<br>
@@ -255,41 +257,44 @@ k_bios = [
 
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
             `,
+categories: ["Businesswoman", "Auto mechanic"],
+authors: "Anthony Beckwith",
+dateCreated: "02.28.2026",
+editors: "Anthony Beckwith",
+dateEdited: "12.09.2026",
+mostRecentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
 
         photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png", "images_bios/boomer3.png"],
-        photoTitles: ['Source: Schlesinger Library, Harvard Radcliffe Institute', 'Source: Schlesinger Library, Harvard Radcliffe Institute','Source: Schlesinger Library, Harvard Radcliffe Institute'],
-        dateCreated: "02.28.2026",
-        dateEdited: "12.09.2026",
+photoTitles: ['Source: Schlesinger Library, Harvard Radcliffe Institute', 'Source: Schlesinger Library, Harvard Radcliffe Institute','Source: Schlesinger Library, Harvard Radcliffe Institute'],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
-        funFactImage: "images_bios/boomer.jpg",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: `
         Kennedy worked as a waitress, chamber maid, store detective, farm worker, social worker, and watchband maker 
         before <b>founding a groundbreaking women-owned auto mechanics shop</b> in Cambridge in the mid-1980s.
     `,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Businesswoman", "Auto mechanic"],
-    },
+funFactImage: "images_bios/boomer.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
      {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: true, //true when don't want online yet
-        organization: false,
-        lastName: "Klein",
-        firstName: "Leslee",
-        middleName: "",
-        familyName: "",
+lastName: "Klein",
+firstName: "Leslee",
+middleName: "",
+familyName: "",
+title: `Legal services advocate`,
 
-        title: `Legal services advocate`,
         birthDate: "07.03.1948",
-        birthLocation: "New York, New York",
-        deathDate: "11.01.2026",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "11.01.2026",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
             
             
@@ -309,8 +314,7 @@ k_bios = [
         If 
         you are intested in helping to tell the stories of Cambridge women like Leslee Klein, consider <a href="nominations.html">joining us as a volunteer</a>.
         </i>`,
-        otherNotes: "",
-        references: `
+references: `
         Bell-O'Dea obituary:<Br>
         <A class="indent" href="https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy">https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy</a>
         <Br><Br>
@@ -318,20 +322,27 @@ k_bios = [
 
         <i>The Cambridge Chronicle</i>, 13 December 1979, 9 July 2003.
             `,
+categories: ["Legal services advocate"],
+authors: "Anthony Beckwith",
+dateCreated: "11.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
         photos: ["images_bios/Klein2.png", "images_bios/Klein.png"],
-        photoTitles: ["Source: Bell-O'Dea 2026 obituary", "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003"],
-        dateCreated: "11.15.2026",
-        dateEdited: "",
+photoTitles: ["Source: Bell-O'Dea 2026 obituary", "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: ``,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Legal services advocate"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

@@ -1,20 +1,16 @@
 d_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Dana",
-        firstName: "Elizabeth",
-        middleName: "Ellery",
-        familyName: "",
+lastName: "Dana",
+firstName: "Elizabeth",
+middleName: "Ellery",
+familyName: "",
+title: `Family and city historian`,
 
-        title: `Family and city historian`,
         birthDate: "04.03.1846",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "02.15.1939",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "02.15.1939",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             A daughter of the author Richard Henry Dana, Jr
             and Sarah (Watson) Dana, she was a life long resident of Boston and Cambridge
@@ -29,8 +25,7 @@ d_bios = [
             history of the Dana family <i>The Dana Family in America</i> was published
             only after her death. Her papers are useful in reflecting the life of a middle-class
             woman of a well-known family. `,
-        otherNotes: "",
-        references: ` 
+references: ` 
             Finding aid, Elizabeth Ellery Dana Personal Papers,
             Longfellow House archives. Cambridge.<br>
             Additional correspondence in the Dana
@@ -40,37 +35,41 @@ d_bios = [
             Birth and death dates frome FindaGrave.com:
             <br><a class='indent' href="https://www.findagrave.com/memorial/58495296/elizabeth-ellery-dana">https://www.findagrave.com/memorial/58495296/elizabeth-ellery-dana</a>
         `,
+categories: ["Historian/History Project"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.07.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/elizabeth_dana.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.07.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Historian/History Project"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization:  true,
-        lastName: "Dandelion School",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Dandelion School",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Pre-school<br>Founded 1971`,
 
-        title: `Pre-school<br>Founded 1971`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             This school for young children was opened and co-founded by Kathy Roberts and
             Beth Rumnorzy in 1971 at 319 Huron Avenue in Cambridge. It is a childcare center influenced by the
@@ -89,42 +88,45 @@ d_bios = [
             children with some ability to handle the influence of television when they
             entered elementary school. <br>
             `,
-        otherNotes: "",
-        references: `<i>Teaching Tolerance</i> magazine, Number
+references: `<i>Teaching Tolerance</i> magazine, Number
             24, Fall 2003.
             <br><i>Cambridge Chronicle</i>, 30 Nov 1972.
         `,
+categories: ["Educational Institution/School"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/dandelion.png"],
-        photoTitles: ["November 28, 1985 Cambridge Chronicle ad"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: ["November 28, 1985 Cambridge Chronicle ad"],
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes:"",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  true,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Educational Institution/School"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Daniels",
-        firstName: "Mabel",
-        middleName: "Wheeler",
-        familyName: "",
+lastName: "Daniels",
+firstName: "Mabel",
+middleName: "Wheeler",
+familyName: "",
+title: `Composer`,
 
-        title: `Composer`,
         birthDate: "11.27.1876",
-        birthLocation: "Swampscott, Massachusetts",
-        deathDate: "03.10.1971",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Swampscott, Massachusetts",
+deathDate: "03.10.1971",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Mabel Wheeler Daniels was the daughter of Sarah
             (Wheeler) and George Frank Daniels. Her father who was in shoe manufacturing
@@ -157,8 +159,7 @@ d_bios = [
             from 1940-1951. She was living at 29 Garden Street a few years before her death in 1971.
             
             <br><br>Her papers are held at Schlesinger Library, Radcliffe Institute.`,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
                 Notable American Women, Modern Period</i>
             (1980).<br>
             Madeline Goss, <i>Modern Music-Makers: Contemporary American Composers</i>
@@ -167,38 +168,42 @@ d_bios = [
             Library, Radcliffe Institute.<br>
             <I>Cambridge City Directory</i>, 1968.
         `,
-        photos: ["images_bios/mabel daniels.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Musician"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/mabel daniels.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Musician"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "D'Arbeloff",
-        firstName: "Sybil",
-        middleName: "Noble",
-        familyName: "Coe",
+lastName: "D'Arbeloff",
+firstName: "Sybil",
+middleName: "Noble",
+familyName: "Coe",
+title: `Hospital administrator, volunteer`,
 
-        title: `Hospital administrator, volunteer`,
         birthDate: "11.11.1931",
-        birthLocation: "Waterbury, Connecticut",
-        deathDate: "12.31.2000",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Waterbury, Connecticut",
+deathDate: "12.31.2000",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         Sybil Coe married Dimitri d'Arbeloff and by the time she was in her mid-20s, the couple had moved
          to Cambridge from Waterbury, Connecticut.
@@ -224,8 +229,7 @@ d_bios = [
         Association for Hospital Philanthropy. She was awarded the Cambridge YWCA's
         Tribute to Women Award in 1993. 
             `,
-        otherNotes: "",
-        references: ` <i>Cambridge Chronicle</i>, May 4, 1961, 4 February 1965, 10 January 1974, Jan 17, 2001.
+references: ` <i>Cambridge Chronicle</i>, May 4, 1961, 4 February 1965, 10 January 1974, Jan 17, 2001.
         <br>Image from <i>The Boston Globe</i>Sept. 13, 1993.
         <br><i>U.S., Social Security Applications and Claims Index</i>, 1936-2007.
         <br>FindAGrave.com:<br>
@@ -233,37 +237,41 @@ d_bios = [
         https://www.findagrave.com/memorial/210753844/sybil-noble-darbeloff</a>
 
         `,
+categories: ["Businesswoman", "Community Leader", "Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.10.2026",
+mostRecentEditNotes:"added birth location and date info and other results of new research",
+
         photos: ["images_bios/darbeloff.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.10.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"added birth location and date info and other results of new research",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman", "Community Leader", "Volunteer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Darling",
-        firstName: "Louise",
-        middleName: "Agnes",
-        familyName: "Nelson",
+lastName: "Darling",
+firstName: "Louise",
+middleName: "Agnes",
+familyName: "Nelson",
+title: `Second female Cambridge Police officer, military veteran`,
 
-        title: `Second female Cambridge Police officer, military veteran`,
         birthDate: "11.27.1919",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "07.14.1995",
-        deathLocation: "Wells, Maine",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "07.14.1995",
+deathLocation: "Wells, Maine",
+
         narrative: `
             
         Louise Agnes Nelson was born in Cambridge to Irish immigrants Neal and Julia Nelson. 
@@ -307,8 +315,7 @@ d_bios = [
         Maine, where she died at age 76.  Darling is still celebrated today by the 
         Cambridge Police Department for her groundbreaking role and excellence as a police officer.
             `,
-        otherNotes: "",
-        references: ` 
+references: ` 
 
         <i>Cambridge Chronicle</i>,  17 December 1953, 30 March 1967, 3 May 1977, 18 October 1979.<br>
         <i>The Boston Globe</i>, July 17 1995. <br>
@@ -321,37 +328,41 @@ d_bios = [
         Image from Cambridge Police Department Facebook page post: Mar. 7, 2019:<br>
         <a class='indent' href="https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl">https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl</a>
         `,
+categories: ["Law Enforcement", "Military"],
+authors: "CWHP volunteers",
+dateCreated: "04.06.2025",
+editors: "Anthony Beckwith",
+dateEdited: "01.09.2026",
+mostRecentEditNotes:"added 1953 quote from Darling",
+
         photos: ["images_bios/louise_nelson.jpg"],
-        photoTitles: [],
-        dateCreated: "04.06.2025",
-        dateEdited: "01.09.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"added 1953 quote from Darling",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Law Enforcement", "Military"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  true,
-        lastName: "Daughters of Bilitis",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Daughters of Bilitis",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Feminist and lesbian rights organization<br>Formed in the late 1950s`,
 
-        title: `Feminist and lesbian rights organization<br>Formed in the late 1950s`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             The Cambridge Chapter of the Daughters of Bilities (DOB) was a
             chapter of one of the first lesbian rights organizations formed in
@@ -391,8 +402,7 @@ d_bios = [
             Barbara
             Gittings.<br>
             `,
-        otherNotes: "",
-        references: `Gallo, Marcia M. <i>Different Daughters: A history
+references: `Gallo, Marcia M. <i>Different Daughters: A history
                 of the Daughters of
                 Bilitis and the Birth of the Lesbian Rights Movement</i>, Carroll &amp; Graf, 2006.<br>
                 <i>Cambridge Day</i>, October 31, 2024. <br>
@@ -402,38 +412,42 @@ d_bios = [
 
 
         `,
+categories: ["Feminist Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.23.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/bilitis1.png", "images_bios/bilitis2.png"],
-        photoTitles: ["1984 Cambridge Chronicle", "1993 Cambridge Chronicle"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.23.2025",
-        photoPos: ["2"],
+photoTitles: ["1984 Cambridge Chronicle", "1993 Cambridge Chronicle"],
+photoHeights: ["150"],
 
-        photoHeights: ["150"],
-        mostRecentEditNotes:"",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Feminist Organization"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Davis",
-        firstName: "Henrietta",
-        middleName: "",
-        familyName: "",
+lastName: "Davis",
+firstName: "Henrietta",
+middleName: "",
+familyName: "",
+title: `Mayor, city councilor, school committee member`,
 
-        title: `Mayor, city councilor, school committee member`,
         birthDate: "00.00.1945",
-        birthLocation: "Newton, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Newton, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
 
@@ -502,8 +516,7 @@ d_bios = [
        
         
         `,
-        otherNotes: "",
-        references: `
+references: `
             Henrietta Davis website bio:<br>
             <a  class='indent'  href="http://www.henriettadavis.org">http://www.henriettadavis.org</a> <br>
             Oral history interview with Henrietta Davis:<br>
@@ -514,37 +527,41 @@ d_bios = [
             <a class='indent' href="https://infinite.mit.edu/video/henrietta-davis/">https://infinite.mit.edu/video/henrietta-davis/</a>
 
         `,
+categories: ["Environmentalist", "Political Leader", "Journalist"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2016",
+editors: "Anthony Beckwith",
+dateEdited: "02.06.2026",
+mostRecentEditNotes:"added quote from 2015 interview",
+
         photos: ["images_bios/Henrietta Davis Bio Photo_small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2016",
-        dateEdited: "02.06.2026",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"added quote from 2015 interview",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Environmentalist", "Political Leader", "Journalist"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Deihl",
-        firstName: "Marcia",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Singer, songwriter, writer, political activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Deihl",
+firstName: "Marcia",
+middleName: "",
+familyName: "",
+title: `Singer, songwriter, writer, political activist`,
+
         birthDate: "07.20.1949",
-        birthLocation: "Asheville, North Carolina",
-        deathDate: "03.11.2015",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Asheville, North Carolina",
+deathDate: "03.11.2015",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
                 Marcia
                 Deihl was a folk musician, singer, writer, political and cultural activist and founding member of The
@@ -599,8 +616,7 @@ d_bios = [
                 supporter of the Theater Offensive, a LGBTQ theater company. Additionally, she performed for many
                 Cambridge organizations throughout her career.
                 `,
-        otherNotes: "",
-        references: `
+references: `
                 Deihl, Marcia. &ldquo;Marcia Deihl Home.&rdquo; Marcia-Mellow-D Blogspot. 2013<br> 
                 &nbsp;&nbsp;&nbsp;&nbsp;<a
                     href="http://marcia-mellow-d.blogspot.com" >http://marcia-mellow-d.blogspot.com</a>.
@@ -628,43 +644,47 @@ d_bios = [
                  Photo courtesy of Deborah Silverstein. <br>
                  <i>Cambridge Chronicle</i>, 2 November 1995
         `,
+categories: ["Activist", "Musician", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: [
             "images_bios/Marcia Deihl photo by Betsy Sowers_small.jpg",
             "images_bios/Marcia_Deihl_New Harmony.jpg",
         ],
-        photoTitles: [
+photoTitles: [
             "Photo by Betsy Sowers",
             "Photo courtesy of Deborah Silverstein. Pictured: Marcia Deihl, at center, with bandmates of the New Harmony Sisterhood Band--Katie Tolles, Kendal Hale, Pat Oullette and Deborah Silverstein.",
         ],
-        dateCreated: "00.00.2014",
-        dateEdited: "",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Musician", "Author"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Denison",
-        firstName: "Mary",
-        middleName: "",
-        familyName: "Andrews",
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Popular novelist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Denison",
+firstName: "Mary",
+middleName: "",
+familyName: "Andrews",
+title: `Popular novelist`,
+
         birthDate: "05.26.1826",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "10.11.1911",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "10.11.1911",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Mary Andrews was daughter of Thomas Jefferson
             Andrews and his wife Juliette Robbins. She was educated in the Boston public
@@ -698,42 +718,45 @@ d_bios = [
             <br><br>After his death in 1881, she remained at her home in Baltimore.
             Fourteen months before her death she came back to Cambridge to live in the house
             of her brother Dr. R. R. Andrews, where she died.`,
-        otherNotes: "",
-        references: `<i>American Women Writers</i> (1979).<br>
+references: `<i>American Women Writers</i> (1979).<br>
             <i>Boston
                 Evening Transcript</i>, October 17, 1911.
         `,
+categories: [""],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Mary_A._Denison.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: [""],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Der-Hovanessian",
-        firstName: "Diana",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Poet, translator`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Der-Hovanessian",
+firstName: "Diana",
+middleName: "",
+familyName: "",
+title: `Poet, translator`,
+
         birthDate: "05.21.1934",
-        birthLocation: "Worcester, Massachusetts",
-        deathDate: "03.01.2018",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Worcester, Massachusetts",
+deathDate: "03.01.2018",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Of
             Armenian heritage, Diana Der-Hovanessian was born and lived until age five
@@ -771,8 +794,7 @@ d_bios = [
             the Armenian Scholar, and the Armenian Ministry of Culture.<br><br>
             
             She died in Cambridge, Massachusetts in 2018.`,
-        otherNotes: "",
-        references: `
+references: `
             Sally Cragin, &#8220;Worcester-born poet Diana Der-Hovanessian visits the old
             neighborhood,&#8221.<br>
             <i>The Worcester Phoenix</i>, November 12 - 19, 1999.<br>
@@ -784,37 +806,41 @@ d_bios = [
             <i>The Cambridge Chronicle</i>, 9 June 1988.<br>
             <i>The Boston Globe</i>, obit, March 4, 2018.
         `,
+categories: ["Poet"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "Anthony Beckwith",
+dateEdited: "12.20.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/der_hovanessian.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "12.20.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Poet"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Deutsch",
-        firstName: "Helene",
-        middleName: "",
-        familyName: "Rosenbach",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Psychoanalyst`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Deutsch",
+firstName: "Helene",
+middleName: "",
+familyName: "Rosenbach",
+title: `Psychoanalyst`,
+
         birthDate: "10.09.1884",
-        birthLocation: "Przemysl, Poland",
-        deathDate: "03.29.1982",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Przemysl, Poland",
+deathDate: "03.29.1982",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Helene (Rosenbach) Deutsch was born in Przemysl,
             Poland to Wilhelm and Regina Rosenbach. As a young girl she wrote for the local
@@ -853,8 +879,7 @@ d_bios = [
             <br><br>She died
             in 1982 in Cambridge at the age of 97. Her papers, including some correspondence
             with Freud, are deposited at Schlesinger Library.`,
-        otherNotes: "",
-        references: `
+references: `
             Sayers, J. <i>Mothers of Psychoanalysis</i>.
             New York, 1991. <br>
             Roazen, Paul. <i>Helene Deutsch, A Psychoanalyst's Life</i>,
@@ -863,37 +888,41 @@ d_bios = [
             Library.<br>
             <i>Cambridge City Directory</i>, 1963.
         `,
+categories: ["Psychiatrist", "Refugee"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Helene-Deutsch.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "Wrote \"The Psychology of Women's Sexual Functions,\" the first psychoanalytic study of women by a woman",
-        firstFactYear: "1925",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Psychiatrist", "Refugee"],
-    },
+funFactImage: "",
+firstFact: "Wrote \"The Psychology of Women's Sexual Functions,\" the first psychoanalytic study of women by a woman",
+firstFactYear: "1925",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Dix",
-        firstName: "Dorothea",
-        middleName: "Lynde",
-        familyName: "",
+lastName: "Dix",
+firstName: "Dorothea",
+middleName: "Lynde",
+familyName: "",
+title: `Educator, reformer`,
 
-        title: `Educator, reformer`,
         birthDate: "04.04.1802",
-        birthLocation: "Hampden, Maine",
-        deathDate: "07.18.1887",
-        deathLocation: "Trenton, New Jersey",
+birthLocation: "Hampden, Maine",
+deathDate: "07.18.1887",
+deathLocation: "Trenton, New Jersey",
+
         narrative: `
             Dorothea
             Dix was the daughter of Joseph and Mary (Bigelow) Dix. She opened her own school
@@ -950,8 +979,7 @@ d_bios = [
             <br><br>She died in New Jersey,
             at the age of eighty-five and was buried in Mount Auburn Cemetery,
             Cambridge.`,
-        otherNotes: "",
-        references: `Ogilvie, Marilyn and Joy Harvey. <i>Biographical
+references: `Ogilvie, Marilyn and Joy Harvey. <i>Biographical
                 Dictionary of Women Scientists</i>. Routledge Press, 2000.<br>
             <i>Notable American
                 Women</i> (1950) Vol I.<br>
@@ -963,37 +991,41 @@ d_bios = [
 
       
         `,
+categories: ["Teacher/Educator", "Reformer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Dorothea_Dix.jpg"],
-        photoTitles: ["Half-plate daguerreotype of Dorothea Dix, c. 1849"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: ["Half-plate daguerreotype of Dorothea Dix, c. 1849"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Reformer"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Driscoll",
-        firstName: "Ellen",
-        middleName: "",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Sculptor, public artist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Driscoll",
+firstName: "Ellen",
+middleName: "",
+familyName: "",
+title: `Sculptor, public artist`,
+
         birthDate: "00.00.1954",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Ellen
             Driscoll is the daughter of Philip Driscoll and Eileen Driscoll. She earned
@@ -1022,45 +1054,48 @@ d_bios = [
             
             <br><br>Her work is included in a variety of museum collections
             including the Metropolitan Museum and Whitney Museum. `,
-        otherNotes: "",
-        references: `
+references: `
             Charles Hagen, &#8220;Review/Art.<br>
             When the Outside World Is Danger <i>New York Times</i> December 27, 1991.<br>
             Cambridge Arts Council website.<br>
             Ellen Driscoll's website:<br>
             <a class='indent' href="http://www.ellendriscoll.net">http://www.ellendriscoll.net</a>
         `,
+categories: [""],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/driscoll_small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: [""],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "DuBois",
-        firstName: "Cora",
-        middleName: "",
-        familyName: "",
+lastName: "DuBois",
+firstName: "Cora",
+middleName: "",
+familyName: "",
+title: `Anthropologist`,
 
-        title: `Anthropologist`,
         birthDate: "10.26.1903",
-        birthLocation: "Brooklyn, New York",
-        deathDate: "04.07.1991",
-        deathLocation: "Brookline, Massachusetts",
+birthLocation: "Brooklyn, New York",
+deathDate: "04.07.1991",
+deathLocation: "Brookline, Massachusetts",
+
         narrative: `
             Educated at Barnard, Cora Du Bois obtained her
             Ph.D. at University of California, Berkeley in 1932. After teaching at U.C.
@@ -1081,45 +1116,48 @@ d_bios = [
             
             <br><br>She returned to Brookline at the end of
             her life where she died at the age of 88.`,
-        otherNotes: "",
-        references: `
+references: `
             Ogilvie, Marilyn and Joy Harvey. Biographical Dictionary
             of Women Scientists. Routledge Press, 2000.<br>
             <i>Cambridge City Directory</i> 1968.<br>
             <i>Massachusetts Death Index</i>, 1970-2003.
 
         `,
+categories: ["Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Cora_Du_Bois_(cropped).jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Scientist"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Dunlap",
-        firstName: "Louise",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Writer, teacher, social activist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Dunlap",
+firstName: "Louise",
+middleName: "",
+familyName: "",
+title: `Writer, teacher, social activist`,
+
         birthDate: "00.00.1938",
-        birthLocation: "Berkeley, California",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Berkeley, California",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Born
             in Berkeley to Elizabeth and David Dunlap, Louise Dunlap attended the University
@@ -1163,8 +1201,7 @@ d_bios = [
             Dunlap was a member of the Cambridge Peace Commission from 1998-2008. She is
             a member of the Order of Interbeing formed by Vietnamese Buddhist teacher Thich
             Nhat Hanh to link and support peacemakers. `,
-        otherNotes: "",
-        references: `
+references: `
             Information from Skip Schiel and Louise Dunlap.<br>
             Louise Dunlap, &#8220;Hiroshima Flame Interfaith Pilgrimage&#8221; <i>Peacework</i>
             December 2001.<br>
@@ -1175,37 +1212,41 @@ d_bios = [
             Author Page from New Village Press:<br>
             <a class='indent' href="https://www.newvillagepress.org/nvp_authors/louise-dunlap/">https://www.newvillagepress.org/nvp_authors/louise-dunlap/</a>
         `,
+categories: ["Activist", "Teacher/Educator", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Louise%20Dunlap.jpg"],
-        photoTitles: ["Louise Dunlap. Photo by Skip Schiel"],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
+photoTitles: ["Louise Dunlap. Photo by Skip Schiel"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator", "Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Dunster",
-        firstName: "Elizabeth",
-        middleName: "Glover",
-        familyName: "Harris",
+lastName: "Dunster",
+firstName: "Elizabeth",
+middleName: "Glover",
+familyName: "Harris",
+title: `First proprietor of a printing press in America`,
 
-        title: `First proprietor of a printing press in America`,
         birthDate: "ca.1600",
-        birthLocation: "England",
-        deathDate: "08.00.1643",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "England",
+deathDate: "08.00.1643",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Elizabeth Harris Glover established the first printing office in colonial
             America.
@@ -1238,8 +1279,7 @@ d_bios = [
             1640-1654,
             who took over the supervision of the printing business upon her death in 1643.
             The Glover children later sued Dunster for a share of the estate. `,
-        otherNotes: "",
-        references: `
+references: `
             Hudak, Leona M. <i>Early American Women Printers
                 and Publishers 1639-1820</i>, The Scarecrow Press, Inc.
             Metuchen, New Jersey, 1978.<br>
@@ -1249,37 +1289,41 @@ d_bios = [
                 of Printing
                 in America</i> (1878).
         `,
+categories: ["Businesswoman"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/dunster.jpeg"],
-        photoTitles: ["Image depicting early American women printers"],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: ["Image depicting early American women printers"],
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes:"",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "DeGuglielmo",
-        firstName: "Mary",
-        middleName: "Onesta",
-        familyName: "Grosso",
+lastName: "DeGuglielmo",
+firstName: "Mary",
+middleName: "Onesta",
+familyName: "Grosso",
+title: `Parish founder, mother`,
 
-        title: `Parish founder, mother`,
         birthDate: "12.24.1885",
-        birthLocation: "Tufo, Italy",
-        deathDate: "01.05.1969",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Tufo, Italy",
+deathDate: "01.05.1969",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             
         Mary Grosso immigrated to the United States in 1891 at age 6, with her siblings and her parents 
@@ -1334,8 +1378,7 @@ d_bios = [
         <li>
         Frances DeGuglielmo Tingle was a social worker in Cambridge.
         </ul>`,
-        otherNotes: "",
-        references: `
+references: `
            <i>The Cambridge Sentinel</i>, 3 January 1920, 10 December 1938.<br>
             <i>The Cambridge Chronicle</i>, 9 October 1947, 9 January 1969, 13 February 2002.<br>
             <i>The Cambridge Tribune</i>, 2 August 1935.<br>
@@ -1350,37 +1393,41 @@ d_bios = [
             See instead:<br>
             <a class="indent" href="https://web.archive.org/web/20260927063706/http://www.elsadorfman.com/">https://web.archive.org/web/20260927063706/http://www.elsadorfman.com/</a>
                     `,
+categories: ["Church member"],
+authors: "Anthony Beckwith",
+dateCreated: "02.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/deguglielmo.png"],
-        photoTitles: [""],
-        dateCreated: "02.15.2026",
-        dateEdited: "",
+photoTitles: [""],
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes:"",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Church member"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
         {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "DeVito",
-        firstName: "Jennie",
-        middleName: "",
-        familyName: "Grosso",
+lastName: "DeVito",
+firstName: "Jennie",
+middleName: "",
+familyName: "Grosso",
+title: `Parish founder, cook, volunteer`,
 
-        title: `Parish founder, cook, volunteer`,
         birthDate: "00.00.1894",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "10.31.1995",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "10.31.1995",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             
             
@@ -1414,8 +1461,7 @@ d_bios = [
         at Boston University. He served as the director of the Cambridge Public Libraries in the 1940s. The music
          room at the Main Branch was named after him in 1996.<br><Br>
         `,
-        otherNotes: "",
-        references: `
+references: `
                 <i>The Cambridge Tribune</i>, 12 October 1929.<br>
         <i>The Cambridge Chronicle</i>, 19 November 1936, 18 January 1940, 27 January 1944, 26 September 1946, 
         4 April 1974,  15 September 1994,  9 November 1995,  28 November 1996.<br>
@@ -1424,39 +1470,43 @@ d_bios = [
         <i>The Cambridge Sentinel<i>, 16 January 1937.
         <br>Photo of Musty's: Cambridge Historical Commission archives.
                     `,
+categories: ["Church member", "Cook", "Volunteer"],
+authors: "Anthony Beckwith",
+dateCreated: "02.16.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/devito_camb_sentinel_jan_16_1937.png", "images_bios/devito_sep_15_1994.png",
             "images_bios/devito2.jpg"
         ],
-        photoTitles: ["1937: The restaurant that Jennie ran with her husband", "The Cambridge Chronicle, Sept. 15, 1994", "Musty's, 1941"],
-        dateCreated: "02.16.2026",
-        dateEdited: "",
+photoTitles: ["1937: The restaurant that Jennie ran with her husband", "The Cambridge Chronicle, Sept. 15, 1994", "Musty's, 1941"],
+photoHeights: [""],
 
-        photoHeights: [""],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Church member", "Cook", "Volunteer"],
-    },
-     {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Dorfman",
-        firstName: "Elsa",
-        middleName: "B.",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
 
-        title: `Photographer, Author`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+     {
+lastName: "Dorfman",
+firstName: "Elsa",
+middleName: "B.",
+familyName: "",
+title: `Photographer, Author`,
+
         birthDate: "04.26.1937",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "05.30.2020",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "05.30.2020",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
           
         Except for a brief stint in New York City, Elsa Dorfman spent her life in Cambridge as a
@@ -1470,8 +1520,7 @@ d_bios = [
         If you are intested in helping to tell the stories of Cambridge women like Elsa Dofrman, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
      a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         WBUR profile:<br>
        <Br><a class="indent" href="https://www.wbur.org/news/2017/07/14/b-side-elsa-dorfman-errol-morris">https://www.wbur.org/news/2017/07/14/b-side-elsa-dorfman-errol-morris</a>
         <Br>Wikipedia entry:
@@ -1481,37 +1530,41 @@ d_bios = [
         <Br>Elsa Dorfman personal website:
         <Br><a class="indent" href="http://archive.elsadorfman.com/">http://archive.elsadorfman.com/</a>
             `,
+categories: ["Photographer", "Author"],
+authors: "Anthony Beckwith",
+dateCreated: "10.15.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Elsa_Dorfman.jpg"],
-        photoTitles: ["Elsa with her Polaroid<Br>Source: wikimedia commons"],
-        dateCreated: "10.15.2026",
-        dateEdited: "",
+photoTitles: ["Elsa with her Polaroid<Br>Source: wikimedia commons"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        carouselMember: false,
+addressFound: true,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Photographer", "Author"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
      {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "Dunn",
-        firstName: "Elizabeth",
-        middleName: "St.John",
-        familyName: "Meyer",
+lastName: "Dunn",
+firstName: "Elizabeth",
+middleName: "St.John",
+familyName: "Meyer",
+title: `Activist, mathematician, social scientist`,
 
-        title: `Activist, mathematician, social scientist`,
         birthDate: "00.00.1925",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "02.24.2019",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "02.24.2019",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
           Elizabeth "Betsy" Dunn was a feminist and Democratic party activist, who was raised in Cambridge and worked
            at Harvard and MIT. Dunn lived at 27 Walker Street in Cambridge and became an activist in the 1970s, dedicating
@@ -1522,8 +1575,7 @@ d_bios = [
     
              
             `,
-        otherNotes: "",
-        references: `
+references: `
         <i>Cambridge City Directory</i>, 1972<br><br>
 
         Legacy.com obit:<br>
@@ -1538,40 +1590,41 @@ d_bios = [
        Findagrave:<br>
         <a class="indent" href="https://www.findagrave.com/memorial/242556255/elizabeth-st_john-dunn">https://www.findagrave.com/memorial/242556255/elizabeth-st_john-dunn </a> 
                     `,
+categories: ["Activist", "Mathematician"],
+authors: "Anthony Beckwith",
+dateCreated: "10.24.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/dunn_betsy.jpeg", "images_bios/dunn_betsy.png"],
-        photoTitles: ["Source: FindAGrave", "Dunn's headstone in Wilton, New Hampshire"],
-        
-        authors: "Anthony Beckwith",
-        dateCreated: "10.24.2026",
-        
-        editors: "",
-        dateEdited: "",
-        mostRecentEditNotes:"",
+photoTitles: ["Source: FindAGrave", "Dunn's headstone in Wilton, New Hampshire"],
+photoHeights: [],
 
-        photoHeights: [],
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-   
-        categories: ["Activist", "Mathematician"],
-    },
-       {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false,
-        organization: false,
-        lastName: "DeLouchrey",
-        firstName: "Eileen",
-        middleName: "Marie",
-        familyName: "Holleran",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `City worker`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+       {
+lastName: "DeLouchrey",
+firstName: "Eileen",
+middleName: "Marie",
+familyName: "Holleran",
+title: `City worker`,
+
         birthDate: "00.00.1948",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "02.03.2023",
-        deathLocation: "Grafton, New Hampshire",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "02.03.2023",
+deathLocation: "Grafton, New Hampshire",
+
         narrative: `
           Eileen DeLouchrey  was the daughter of Irish immigrants. She was born in Cambridge and lived and worked 
           in the city up until her retirement in 2008. Her family lived at 184 Elm Street  and she attended St. Mary's Grammar School and graduated from Cambridge
@@ -1583,8 +1636,7 @@ d_bios = [
         Public Works.  She was a recipient of the 1995 Cambridge's Commissioner’s Award for Oustanding performance and the City Council passed
         a resolution honoring her upon her death. 
             `,
-        otherNotes: "",
-        references: `
+references: `
        <i>Cambridge High and Latin Yearbook</i>, 1968.<br>
         <i>The Cambridge Chronicle</i>, 15 June 1989.<br>
         <i>Cambidge City Council resolutions</i>, 2023:<Br>
@@ -1598,19 +1650,27 @@ d_bios = [
 
 
                     `,
-        photos: ["images_bios/delouchrey1.png", "images_bios/delouchrey2.png"],
-        photoTitles: ["Source: CHLS Yearbook, 1968", "Source: DeLouchrey's facebook page"],
-        dateCreated: "11.19.2026",
-        dateEdited: "",
+categories: ["City worker"],
+authors: "Anthony Beckwith",
+dateCreated: "11.19.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/delouchrey1.png", "images_bios/delouchrey2.png"],
+photoTitles: ["Source: CHLS Yearbook, 1968", "Source: DeLouchrey's facebook page"],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["City worker"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

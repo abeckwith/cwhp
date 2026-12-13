@@ -1,20 +1,16 @@
 u_bios = [
        {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Ulich",
-        firstName: "Elsa",
-        middleName: "",
-        familyName: "Br&auml;ndstr&ouml;m",
+lastName: "Ulich",
+firstName: "Elsa",
+middleName: "",
+familyName: "Br&auml;ndstr&ouml;m",
+title: `Teacher, refugee activist, nurse`,
 
-        title: `Teacher, refugee activist, nurse`,
         birthDate: "03.26.1888",
-        birthLocation: "Saint Petersburg, Russia",
-        deathDate: "03.04.1948",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Saint Petersburg, Russia",
+deathDate: "03.04.1948",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         
          Long before she moved to Cambridge, Elsa Br&auml;ndstr&ouml;m became known as the "Angel of Siberia" for her work during World War
@@ -28,8 +24,7 @@ u_bios = [
            <Br>If you are intested in helping to tell the stories of Cambridge women like Elsa Ulich, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         <i>Cambridge City Directory</i>, 1941<Br>
         <i>The Cambridge Chronicle</i>, 5 Jan 1939, 28 Apr 1939<Br><Br>
         Biographical Dictionary of Swedish Women (SKBL):<Br>
@@ -41,19 +36,27 @@ u_bios = [
         Wikipedia:<Br>
         <a class="indent" href="https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m">https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m</a>
         `,
-        photos: ["images_bios/ulich_elsa.jpg"],
-        photoTitles: ["Source: wikipedia"],
-        dateCreated: "10.16.2026",
-        dateEdited: "",
+categories: ["Teacher", "Nurse", "Activist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.16.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes:"",
 
-        photoHeights: [],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/ulich_elsa.jpg"],
+photoTitles: ["Source: wikipedia"],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher", "Nurse", "Activist"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ]

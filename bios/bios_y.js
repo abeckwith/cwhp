@@ -1,20 +1,16 @@
 y_bios = [
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Yanow",
-        firstName: "Susan",
-        middleName: "",
-        familyName: "",
-        
-        title: `Reproductive rights activist, writer, social worker`,
+lastName: "Yanow",
+firstName: "Susan",
+middleName: "",
+familyName: "",
+title: `Reproductive rights activist, writer, social worker`,
+
         birthDate: "00.00.1952",
-        birthLocation: "Oregon",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Oregon",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
 
             
@@ -104,8 +100,7 @@ y_bios = [
             Susan Yanow for her work &ldquo;toward the advancement of reproductive freedom&rdquo;. Also in 2016, she was
             honored by the Jane Fund, the abortion Fund in Central Massachusetts that raises funds for those seeking
             abortion. `,
-        otherNotes: "",
-        references: `
+references: `
             Arvind Dilawar, &ldquo;Advocates For Self-managed Abortions Are Preparing For a Post-Roe World&rdquo;,
             <i>Pacific Standard</i>, 7/12/2019,<br> <a class='indent' 
                 href="https://psmag.com/social-justice/advocates-for-self-managed-abortions-are-preparing-for-a-post-roe-world" >Link</a>
@@ -150,37 +145,42 @@ y_bios = [
             Yanow, Susan. &ldquo;It is time to integrate abortion into primary care.&rdquo; <i>American journal of
                 public health</i> vol. 103,1 (2013): 14-6. doi:10.2105/AJPH.2012.3011196
         `,
+categories: ["Activist", "Writer"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors:"",
+dateEdited: "",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Sarah Yanow_headshot 2018_small.jpg"],
-        photoTitles: ["Photo by Phyllis Bretholtz"],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: ["Photo by Phyllis Bretholtz"],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Yona",
-        firstName: "Anna",
-        middleName: "",
-        familyName: "Foa",
-        
-        title: `Teacher, radio host`,
+lastName: "Yona",
+firstName: "Anna",
+middleName: "",
+familyName: "Foa",
+title: `Teacher, radio host`,
+
         birthDate: "04.17.1908",
-        birthLocation: "Turin, Italy",
-        deathDate: "10.00.2006",
-        deathLocation: "Newton, Massachusetts",
+birthLocation: "Turin, Italy",
+deathDate: "10.00.2006",
+deathLocation: "Newton, Massachusetts",
+
         narrative: `
         Anna Foa was the middle daughter of Lelia and
         Ettore Foa of Turin, Italy. She married David Yona, a civil engineer, in that
@@ -214,8 +214,7 @@ y_bios = [
         it also involved everyday life. Likewise, Yona's emigration was both a political
          exile and a personal displacement."</blockquote>
         `,
-        otherNotes: "",
-        references: `Sergio Parussa. <i>I Would Have Liked to Flee
+references: `Sergio Parussa. <i>I Would Have Liked to Flee
             to Patagonia: Conversations with Anna Yona Bridges: A Jewish Feminist Journal</i>
         Autumn 2005, Vol. 10, No. 2: Pages 10-27.
         <br> Alexander Stille. <i>Benevolence
@@ -232,37 +231,42 @@ y_bios = [
         https://primolevicenter.org/printed-matter/our-life-was-divided/</a><br>
 
     `,
+categories: ["Radio Host", "Refugee"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/yona.jpg"],
-        photoTitles: ["Anna, left, with her family, c.1921"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
-        photoPos: ["3"],
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Radio Host", "Refugee"],
-    },
-    {
+photoTitles: ["Anna, left, with her family, c.1921"],
+photoHeights: [],
+
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  true,
-        lastName: "YWCA of Cambridge 7 Temple Street",
-        firstName: "",
-        middleName: "",
-        familyName: "",
-        
-        title: `Founded ca.1892`,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
+    {
+lastName: "YWCA of Cambridge 7 Temple Street",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Founded ca.1892`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
                 
         The YWCA of Cambridge was established by women
@@ -286,24 +290,32 @@ y_bios = [
         of Cambridge from 1891 to 1981.</p>
   
     `,
-        otherNotes: "",
-        references: `YWCA
+references: `YWCA
         papers, Schlesinger Library, Radcliffe Institute<br><i>YWCA of Cambridge</i> website:<br>
         <a class='indent' href="https://ywcacam.org/">https://ywcacam.org/</a>
         `,
+categories: ["Social/Philanthropic Organization"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/YWCA%201916%20girls%20basketball%20team.jpeg"],
-        photoTitles: ["Cambridge YWCA Girls Basketball Team, 1916. Photo from Cambridge Historical Commission archives."],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
-        photoPos: ["3"],
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: ["Cambridge YWCA Girls Basketball Team, 1916. Photo from Cambridge Historical Commission archives."],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Social/Philanthropic Organization"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
 ];

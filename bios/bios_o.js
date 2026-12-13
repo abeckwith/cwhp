@@ -1,20 +1,16 @@
 o_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  true,
-        lastName: "Oral History Center",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Oral History Center",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Collaborative oral history center<br>1980 - 1992`,
 
-        title: `Collaborative oral history center<br>1980 - 1992`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             The Oral History Center emerged in 1980, envisioned by oral historian Cindy Cohen, as a
             collaboration between the Cambridge Arts Council and the Cambridge Social History Resource Center. The goal
@@ -58,8 +54,7 @@ o_bios = [
             across identities and documenting everyday people. The Black Women&rsquo;s Oral History Project included
             interviews with 72 African American women from
             Cambridge.`,
-        otherNotes: "",
-        references: `
+references: `
             Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019:<br>
              <a class='indent' 
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
@@ -72,39 +67,43 @@ o_bios = [
         <a class='indent' href="https://repository.library.northeastern.edu/files/neu:m0427d80x">
         https://repository.library.northeastern.edu/files/neu:m0427d80x</a>
                 `,
-        photos: ["images_bios/oralhistory.jpg"],
-        photoTitles: ["OHC Logo <br>(Northeatern Univ. Archives)"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.20.25",
-        photoPos: ["2"],
+categories: ["Historian/History Project"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.20.25",
+mostRecentEditNotes:"",
 
-        photoHeights: ["250"],
-        mostRecentEditNotes:"",
+        photos: ["images_bios/oralhistory.jpg"],
+photoTitles: ["OHC Logo <br>(Northeatern Univ. Archives)"],
+photoHeights: ["250"],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  true,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Kimm Topping",
-        categories: ["Historian/History Project"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
 
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Orne",
-        firstName: "Caroline",
-        middleName: "Frances",
-        familyName: "",
+lastName: "Orne",
+firstName: "Caroline",
+middleName: "Frances",
+familyName: "",
+title: `Poet, author, librarian`,
 
-        title: `Poet, author, librarian`,
         birthDate: "09.05.1818",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "02.07.1905",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "02.07.1905",
+deathLocation: "",
+
         narrative: `
             Caroline Frances Orne was the daughter of John
             Gerry Orne and his wife, Ann (Stone). She was brought up in Cambridge and educated
@@ -153,8 +152,7 @@ o_bios = [
                 to Cambridge</i> in 1907, it included an account of her publications. Orne
             lived in her family home at 107 Auburn Street until her death in 1905. She is
             buried in Mount Auburn Cemetery with the rest of her family. `,
-        otherNotes: "",
-        references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
+references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
             obituary of Caroline F. Orne. <br>
             <i>Cambridge Chronicle</i>, February 11, 1905.<br>
             Orne family biographies and landmark
@@ -164,19 +162,27 @@ o_bios = [
             <a class='indent' href="https://books.google.com/books?id=jLcRAAAAYAAJ">https://books.google.com/books?id=jLcRAAAAYAAJ</a><br>
             Image from Cambridge Public Library.
         `,
-        photos: ["images_bios/caroline_orne.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "03.04.2026",
+categories: ["Librarian", "Poet", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "03.04.2026",
+mostRecentEditNotes:"added poem from Orne",
 
-        photoHeights: [],
-        mostRecentEditNotes:"added poem from Orne",
+        photos: ["images_bios/caroline_orne.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "The city of Cambridge purchased the Athenaeum and renamed it the Dana Library; Caroline Orne became its first librarian",
-        firstFactYear: "1858",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Librarian", "Poet", "Author"],
-    },
+funFactImage: "",
+firstFact: "The city of Cambridge purchased the Athenaeum and renamed it the Dana Library; Caroline Orne became its first librarian",
+firstFactYear: "1858",
+otherNotes: ""
+},
 ];

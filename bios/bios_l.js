@@ -1,20 +1,16 @@
 l_bios = [
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Ladd",
-        firstName: "Florence",
-        middleName: "",
-        familyName: "Cawthorne",
+lastName: "Ladd",
+firstName: "Florence",
+middleName: "",
+familyName: "Cawthorne",
+title: `Psychologist, teacher, administrator`,
 
-        title: `Psychologist, teacher, administrator`,
         birthDate: "00.00.1932",
-        birthLocation: "Washington, D.C.",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Washington, D.C.",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Florence
             Ladd grew up in Washington, D.C. Her father was clerk of the local board of
@@ -55,48 +51,51 @@ l_bios = [
             2007, she was appointed as chair of the Board of Trustees of Hampshire College,
             from which her son, Michael Ladd, a poet and performer, graduated. She lives
             in Cambridge, Massachusetts, and Flavigny-sur-Ozerain in Burgundy, France.`,
-        otherNotes: "",
-        references: `
+references: `
             Wilma Slaight, &#8220;Florence Ladd&#8221; <i>Wellesley 125th anniversary</i>,
             August 28, 2000:<br>
             http://www.wellesley.edu/Anniversary/ladd.html (no longer available)<br>
             Florence Cawthorne Ladd, personal communication.<br>
             <i>Cambridge Chronicle</i>, 11 September 1975.
         `,
-        photos: ["images_bios/Florence%20Ladd%20small.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+categories: ["Psychologist", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-  funFactImage: "images_bios/Florence%20Ladd%20small.jpeg",
+        photos: ["images_bios/Florence%20Ladd%20small.jpeg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: 
             "The director of the Bunting Institute at Radcliffe College, Ladd's first novel, <i>Sarah's Psalm</i>, " +
             "was published in 1996 and won the <b>Best Fiction Award</b> from " +
             "the Black Caucus of the American Library Association",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Psychologist", "Teacher/Educator"],
-    },
+funFactImage: "images_bios/Florence%20Ladd%20small.jpeg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Larson",
-        firstName: "Linda",
-        middleName: "",
-        familyName: "",
+lastName: "Larson",
+firstName: "Linda",
+middleName: "",
+familyName: "",
+title: `Editor, writer`,
 
-        title: `Editor, writer`,
         birthDate: "00.00.1947",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Linda Larson studied at Lawrence University and
             received a master's degree in the Writing Seminars in 1970 at John Hopkins
@@ -116,45 +115,48 @@ l_bios = [
             <br><br>In 2002, she interviewed Philip Mangano, Bush's &#8220;homelessness
             czar&#8221; for the paper. A poet as well as a journalist, she has
             read her poetry at Stone Soup in Cambridge.`,
-        otherNotes: "",
-        references: `
+references: `
             Doug Holder &#8220;Farewell, to the editor of <i>Spare Change </i>Newspaper
             in Cambridge, MA.&#8221;.<br>
              <i>Cambridge Chronicle</i>, January 29, 2002.<br>
           
        <br> Image from Doug Holder blogspot:<br>
        <a class='indent' href="https://dougholder.blogspot.com/2012/01/linda-larson-poet-who-writes-what-she.html" >https://dougholder.blogspot.com/2012/01/linda-larson-poet-who-writes-what-she.html</a>`,
+categories: ["Writer", "Editor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/LindaLarson.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Writer", "Editor"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Layne",
-        firstName: "Christol",
-        middleName: "Louise",
-        familyName: "King",
+lastName: "Layne",
+firstName: "Christol",
+middleName: "Louise",
+familyName: "King",
+title: `Church member, childcare provider`,
 
-        title: `Church member, childcare provider`,
         birthDate: "11.11.1898",
-        birthLocation: "Barbados, West Indies",
-        deathDate: "06.27.1983",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Barbados, West Indies",
+deathDate: "06.27.1983",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Christol Louise was born in Barbados and raised in Cuba, before she came to the United States in 1919, at age 21. 
             She met and married her husband, Aubrey Layne in 1925 in the St. Paul
@@ -171,8 +173,7 @@ l_bios = [
             of the church. For many years she provided an inexpensive childcare service
             in her home for working parents, helping to raise between fifty and seventy-five
             children who went on to hold responsible positions in the community.`,
-        otherNotes: "",
-        references: `
+references: `
             Interview by Sandra Pullman, 2003.<br>
             <i>U.S. Census</i> 1950.<br>
             Correponsdence with Robert Layne.<br>
@@ -180,37 +181,41 @@ l_bios = [
             <i>Cambridge City Directory</i>, 1950.
 
         `,
+categories: ["Childcare Provider"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2003",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: [""],
-        photoTitles: [],
-        dateCreated: "00.00.2003",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Childcare Provider"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Leavitt",
-        firstName: "Henrietta",
-        middleName: "Swan",
-        familyName: "",
+lastName: "Leavitt",
+firstName: "Henrietta",
+middleName: "Swan",
+familyName: "",
+title: `Astronomer`,
 
-        title: `Astronomer`,
         birthDate: "07.04.1868",
-        birthLocation: "Lancaster, Massachusetts",
-        deathDate: "12.12.1921",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Lancaster, Massachusetts",
+deathDate: "12.12.1921",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             The daughter of a Congregational minister, George
             Leavitt and his wife, Henrietta (Kendrick), Henrietta Swan Leavitt was brought
@@ -229,44 +234,47 @@ l_bios = [
             foundation for the theory of the &#8220;big bang&#8221; origin of the universe.
             She worked at the observatory until her death from cancer at fifty-two. 
             `,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
                 Notable American Women</i>, Vol 2.<br>
             Ogilvie and Harvey, <i>Biographical Dictionary of Women in Science</i> (2000).<br>
             <i>The Boston Globe,</i> February 1, 2005.<br>
             Image from wikipedia.com:<br> <a class='indent' href="https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt" >https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt</a>
         `,
+categories: ["Scientist", "Astronomer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Henrietta_Swan_Leavitt.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Scientist", "Astronomer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Lesbian Avengers and LGBTQ Seniors Group",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+lastName: "Lesbian Avengers and LGBTQ Seniors Group",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Lesbian community group`,
 
-        title: `Lesbian community group`,
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             In the late 90s, the Lesbian Avengers had weekly poetry slams and other events at
             Ryle&rsquo;s Jazz Club, 
@@ -284,45 +292,48 @@ l_bios = [
             parade. Across the street at S&amp;S, another Cambridge restaurant staple, an LGBTQ+ seniors group meets
             weekly sponsored by the Cambridge Somerville Elder Services. 
             `,
-        otherNotes: "",
-        references: `NOTE: The Lesbian Avengers archive is housed at The History Project:<br>
+references: `NOTE: The Lesbian Avengers archive is housed at The History Project:<br>
             <a class='indent' href="https://www.historyproject.org" >www.historyproject.org</a><i>.<br>
             </i>Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>.
                 <br>Image from https://www.wbur.org/news/2019/06/17/lesbian-avengers, with permission from the History Project at <a href="https://historyproject.org/" >https://historyproject.org/</a>.
         `,
+categories: ["Feminist Organization"],
+authors: "Kimm Topping",
+dateCreated: "00.00.2018",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/lesbian_avengers.png"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
-        photoPos: ["3"],
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Feminist Organization"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Lesley",
-        firstName: "Edith",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
 
-        title: `Founder of Lesley University, teacher`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["3"]
+},
+    {
+lastName: "Lesley",
+firstName: "Edith",
+middleName: "",
+familyName: "",
+title: `Founder of Lesley University, teacher`,
+
         birthDate: "01.27.1872",
-        birthLocation: "New Granada (now Panama)",
-        deathDate: "05.16.1953",
-        deathLocation: "Boston, Massachusetts",
+birthLocation: "New Granada (now Panama)",
+deathDate: "05.16.1953",
+deathLocation: "Boston, Massachusetts",
+
         narrative: `
            
           
@@ -379,8 +390,7 @@ l_bios = [
             Institute of Boston in 1999. Reflecting the breadth of its academic mission
             and programs, the institution Edith Lesley founded was renamed Lesley University
             in 2000. `,
-        otherNotes: "",
-        references: `
+references: `
             &quot;Edith Lesley Wolfard,&quot; <i>American Women: The Official Who's Who
                 Among the Women of the Nation, vol. II, 1937-38.</i> Los Angeles: American
             Publishing Inc., 1937, p. 751.<br>
@@ -394,40 +404,43 @@ l_bios = [
             Kramer, Alyssa Pacy, and Will Suter.<br>
             See also, Lesley University's Centennial web page.
         `,
-        photos: ["images_bios/EdithLesley_small.jpeg"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
+categories: ["Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/EdithLesley_small2.jpeg",
+        photos: ["images_bios/EdithLesley_small.jpeg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             "After working for a time as a kindergarten teacher in Cambridge, " +
             "Edith Lesley <b>founded the Lesley School</b>, which eventually became <b>Lesley College</b> (and later Lesley University)",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator"],
-    },
+funFactImage: "images_bios/EdithLesley_small2.jpeg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Lewis",
-        firstName: "Emily",
-        middleName: "",
-        familyName: "Barron",
+lastName: "Lewis",
+firstName: "Emily",
+middleName: "",
+familyName: "Barron",
+title: `Nurse, community leader, volunteer`,
 
-        title: `Nurse, community leader, volunteer`,
         birthDate: "02.22.1908",
-        birthLocation: "Adams Run, South Carolina",
-        deathDate: "05.20.1997",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Adams Run, South Carolina",
+deathDate: "05.20.1997",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Emily Lewis was born Emily Barron on February
             22, 1908 in Adams Run, South Carolina. Shortly there after, she moved to Cambridge, 
@@ -483,8 +496,7 @@ l_bios = [
             retirement, she worked as a warden for the Election Commission, as a member
             of the Cambridge-Somerville Council of Elders and a member of the Cambridge
             City Republican Party Committee.`,
-        otherNotes: "",
-        references: `
+references: `
          
             Nomination received from Mayor Kenneth Reeves' office.<br>
             <i>Cambridge Vital Records</i>.<br>
@@ -492,37 +504,41 @@ l_bios = [
             <i>Cambridge City Directory</i>, 1920.
             <i>The Cambridge Chronicle</i>, 2 August 1973
         `,
+categories: ["Nurse", "Volunteer", "Community Leader"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "02.01.2026",
+mostRecentEditNotes: "added image from 1973 Chronicle",
+
         photos: ["images_bios/lewis.png"],
-        photoTitles: ["1973 Cambridge Chronicle"],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.01.2026",
+photoTitles: ["1973 Cambridge Chronicle"],
+photoHeights: ["500"],
 
-        photoHeights: ["500"],
-        mostRecentEditNotes: "added image from 1973 Chronicle",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "first woman of color in the first class of the Red Cross Nurses' Aides.",
-        firstFactYear: "1947",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Nurse", "Volunteer", "Community Leader"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Longfellow",
-        firstName: "Alice",
-        middleName: "Mary",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
 
-        title: `Philanthropist, preservationist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "first woman of color in the first class of the Red Cross Nurses' Aides.",
+firstFactYear: "1947",
+otherNotes: ""
+},
+    {
+lastName: "Longfellow",
+firstName: "Alice",
+middleName: "Mary",
+familyName: "",
+title: `Philanthropist, preservationist`,
+
         birthDate: "09.22.1850",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "12.07.1928",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "12.07.1928",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             A life long resident of Cambridge, Alice Mary
             Longfellow was the oldest daughter of the poet Henry Wadsworth Longfellow and
@@ -575,8 +591,7 @@ l_bios = [
             beautiful lake, the islands, the sweet fragrance of the forest, and the kind and devoted hosts."
         </blockquote>
             `,
-        otherNotes: "",
-        references: `
+references: `
             Alice M. Longfellow. <i>An account of a visit to Hiawatha's people </i>(1901): <br>
             
             &nbsp&nbsp&nbsp&nbsp&nbsp;<a href="https://archive.org/details/songofhiawathawi0000henr/page/n13/mode/2up">https://archive.org/details/songofhiawathawi0000henr/page/n13/mode/2up</a>.
@@ -586,37 +601,41 @@ l_bios = [
             Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Mary_Longfellow" >https://en.wikipedia.org/wiki/Alice_Mary_Longfellow</a>
         `,
+categories: ["Philanthropist", "Preservationist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.28.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Alice_Longfellow.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.28.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Philanthropist", "Preservationist"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Lowell",
-        firstName: "Maria",
-        middleName: "",
-        familyName: "White",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Poet, abolitionist`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Lowell",
+firstName: "Maria",
+middleName: "",
+familyName: "White",
+title: `Poet, abolitionist`,
+
         birthDate: "07.08.1821",
-        birthLocation: "Watertown, Massachusetts",
-        deathDate: "10.27.1853",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Watertown, Massachusetts",
+deathDate: "10.27.1853",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Maria (White) Lowell was born in Watertown to
             Abijah White and Anna Maria (Howard) White. Maria attended the Ursuline Convent
@@ -644,8 +663,7 @@ l_bios = [
             home in Cambridge. Although only sixteen of her poems were published during
             her lifetime, her husband published a memorial volume of Maria's poems
             in 1855. `,
-        otherNotes: "",
-        references: ` <i>
+references: ` <i>
                 Notable American Women, Vol II</i>; Vernon, Hope Jillson.<br>
             <i>The Poems of Maria Lowell</i>, with unpublished letters and a biography.
             Providence, Rhode Island: Brown University Press, 1936. <br>
@@ -653,37 +671,41 @@ l_bios = [
             letters to and from Maria White Lowell).<br>
             Image from wikipedia:<br><a  class='indent'  href="https://en.wikipedia.org/wiki/Maria_White_Lowell" >https://en.wikipedia.org/wiki/Maria_White_Lowell</a>
         `,
+categories: ["Abolitionist", "Poet"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/maria_lowell.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Abolitionist", "Poet"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Lowry",
-        firstName: "Lois",
-        middleName: "",
-        familyName: "Hammersberg",
+lastName: "Lowry",
+firstName: "Lois",
+middleName: "",
+familyName: "Hammersberg",
+title: `Author of children's literature`,
 
-        title: `Author of children's literature`,
         birthDate: "00.00.1937",
-        birthLocation: "Hawaii",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Hawaii",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Lois (Hammersberg) Lowry was born on March 20, 1937 in Hawaii to Robert and
             Katharine (Landis) Hammersberg. Since her father was an Army dentist, the family
@@ -708,8 +730,7 @@ l_bios = [
             mental illness, and the Holocaust. She is best known for her &#8220;Anastasia&#8221; series. <br>
             Lowry moved to Boston and then to West Cambridge, spending weekends in her
             19th-century farmhouse in New Hampshire.`,
-        otherNotes: "",
-        references: `
+references: `
             &quot;Lowry, Lois.&quot; <i>Contemporary Authors</i>. Ed. Susan M. Trosky. Detroit: Gale
             Research, Inc., 1994.<br>
             Smith, Amanda. &quot;PW Interviews: Lois Lowry.&quot; <i>Publisher Weekly</i>. 21
@@ -720,37 +741,41 @@ l_bios = [
             book manuscripts.<br>
             Image from wikipedia:<br> <a  class='indent' href="https://en.wikipedia.org/wiki/Lois_Lowry" >https://en.wikipedia.org/wiki/Lois_Lowry</a>.
         `,
+categories: ["Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Lois_Lowry.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Luscomb",
-        firstName: "Florence",
-        middleName: "Hope",
-        familyName: "",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Suffragist, social activist, peace activist, architect`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Luscomb",
+firstName: "Florence",
+middleName: "Hope",
+familyName: "",
+title: `Suffragist, social activist, peace activist, architect`,
+
         birthDate: "02.06.1887",
-        birthLocation: "Lowell, Massachusetts",
-        deathDate: "10.27.1985",
-        deathLocation: "Watertown, Massachusetts",
+birthLocation: "Lowell, Massachusetts",
+deathDate: "10.27.1985",
+deathLocation: "Watertown, Massachusetts",
+
         narrative: `
             Florence
             Luscomb was a committed believer in world peace, women's liberation, and
@@ -848,8 +873,7 @@ l_bios = [
             
             <br><br>
             <i>The May 2, 1914 Suffragist Parade that Luscomb helped inspire participation in:</i>`,
-        otherNotes: "",
-        references: `
+references: `
             Sharon Hartman Strom, <i>Political Woman: Florence Luscomb and the Legacy of
                 Radical Reform</i>, Philadelphia, 2001.<br>
             Rollins, Ann, <i>Women's History Tour of Cambridge</i>, Ribe: Cambridge,
@@ -863,40 +887,44 @@ l_bios = [
 <br><i>The Boston Globe</i>, May 03, 1914.<br>
             <i>Cambridge City Directory</i>, 1946.
         `,
+categories: ["Activist", "Suffragists/Suffrage Group", "Architect"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes: "",
+
         photos: [
             "images_bios/Florence%20Luscombe%201977%20small.jpeg",
             "images_bios/luscomb2.png",
         ],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
+photoTitles: [],
+photoHeights: ["", "400"],
 
-        photoHeights: ["", "400"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Suffragists/Suffrage Group", "Architect"],
-    },
-    {
         carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Leno",
-        firstName: "Mary",
-        middleName: "M.",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Feminist, social activist, photographer`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Leno",
+firstName: "Mary",
+middleName: "M.",
+familyName: "",
+title: `Feminist, social activist, photographer`,
+
         birthDate: "11.11.1940",
-        birthLocation: "Ipswich, Massachusetts",
-        deathDate: "09.04.2025",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Ipswich, Massachusetts",
+deathDate: "09.04.2025",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         Mary Leno lived and breathed social activism. She was a tireless advocate for LGBTQ+ rights and housing justice. Her 
         Cambridge-based advocacy was channeled through personal action, committee membership, and creative initiatives and
@@ -939,8 +967,7 @@ l_bios = [
         of History and Culture. After living with her diagnosis of Alzheimer's for many years, in 2025 Mary chose to die in 
         Switzerland with the help of Dignitas. 
         `,
-        otherNotes: "",
-        references: `
+references: `
         CCTV Instagram post, Sept. 7, 2025:<br>
         <a  class='indent'  href="https://www.instagram.com/p/DOTEMspDly9/" >https://www.instagram.com/p/DOTEMspDly9/</a>.<br>
         Image from legacy.com:<br><a class='indent'  href="https://www.legacy.com/us/obituaries/legacyremembers/mary-leno-obituary?id=59453208" >
@@ -949,22 +976,29 @@ l_bios = [
         <i>The Boston Globe</i>, Sept. 10, 2000, April 26, 2018, Nov. 16, 2008.<Br>
         <i>The Cambridge Chronicle</i>, 8 May 1997.
         `,
-        photos: ["images_bios/leno_mary.jpeg"],
-        photoTitles: [],
-        dateCreated: "12.03.2025",
-        dateEdited: "01.01.2026",
+categories: ["Activist", "Photographer"],
+authors: "Anthony Beckwith",
+dateCreated: "12.03.2025",
+editors: "Anthony Beckwith",
+dateEdited: "01.01.2026",
+mostRecentEditNotes: "added 1997 quote from Leno about the LEAP project",
 
-        photoHeights: [],
-        mostRecentEditNotes: "added 1997 quote from Leno about the LEAP project",
-        funFactImage: "images_bios/leno_mary.jpeg",
+        photos: ["images_bios/leno_mary.jpeg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             'A long-time social activist and photographer, Leno also created "S.L.U.T."(Senior Lesbian Urban Transport), a' +
             " transportation system where she would <b>help out her elder friends and neighbors</b> by driving them for important appointments and errands",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Anthony Beckwith",
-        categories: ["Activist", "Photographer"],
-    },
+funFactImage: "images_bios/leno_mary.jpeg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

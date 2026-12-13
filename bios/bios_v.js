@@ -1,20 +1,16 @@
 v_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Valenzuela",
-        firstName: "Julia",
-        middleName: "Silvia",
-        familyName: "",
-        
-        title: `Activist for the Latino community`,
+lastName: "Valenzuela",
+firstName: "Julia",
+middleName: "Silvia",
+familyName: "",
+title: `Activist for the Latino community`,
+
         birthDate: "11.17.1899",
-        birthLocation: "Chile",
-        deathDate: "05.05.1999",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Chile",
+deathDate: "05.05.1999",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Julia Valenzuela was a Chilean teacher who came
             to this country in her fifties and made her home in the Central Square area. She made a significant 
@@ -41,41 +37,44 @@ v_bios = [
             In 1992, she was living at 38 Plymouth Street in Cambridge. On her death,
             a resolution was passed in her honor by the Cambridge City Council.
             `,
-        otherNotes: "",
-        references: `Nomination materials from Sylvia S. Keber.<br>
+references: `Nomination materials from Sylvia S. Keber.<br>
         <i>Cambridge Chronicle</i>, January 31 1985.
         `,
+categories: ["Activist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited:"04.06.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/JuliaV.jpg"],
-        photoTitles: ["Photo Courtesy of Sylvia Saavedra-Keber"],
-        dateCreated: "prior to 2009",
-        dateEdited:"04.06.2025",
-        
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFactYear: "c.1970",
-        firstFact: "Founded and organized the first Latino conference on day care",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist"],
-    },
-    {
+photoTitles: ["Photo Courtesy of Sylvia Saavedra-Keber"],
+photoHeights: [],
+
         carouselMember: false,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Viggiani",
-        firstName: "Flavia",
-        middleName: "Steiner",
-        familyName: "",
-        
-        title: `Educator, actress, singer`,
-        birthDate: "00.00.1963",//april 11, 1963
-        birthLocation: "Buenos Aires, Argentina",
-        deathDate: "",
-        deathLocation: "",
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: true,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "Founded and organized the first Latino conference on day care",
+firstFactYear: "c.1970",
+otherNotes: ""
+},
+    {
+lastName: "Viggiani",
+firstName: "Flavia",
+middleName: "Steiner",
+familyName: "",
+title: `Educator, actress, singer`,
+
+        birthDate: "00.00.1963",
+birthLocation: "Buenos Aires, Argentina",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Born and raised in Buenos Aires, Argentina, Flavia
             Steiner Viggiani received her degree in early childhood and elementary education
@@ -129,25 +128,32 @@ v_bios = [
             </blockquote>
 
 `,
-        otherNotes: "",
-        references: `
+references: `
         2004 learner.og profile.<br>
         2004 Kennedy Center artist detail. 
         <br> <i>The Boston Globe</i>, Apr 01, 2001, p.238.<br>
         Birthdate from <i>U.S., Public Records Index</i>, 1950-1993, Volume 1.`,
+categories: ["Actress", "Teacher/Educator", "Musician"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited:"12.31.2025",
+mostRecentEditNotes:"",
+
         photos: [""],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited:"12.31.2025",
-        
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization:  false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Actress", "Teacher/Educator", "Musician"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];

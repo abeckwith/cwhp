@@ -1,20 +1,16 @@
 e_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Eliot",
-        firstName: "Martha",
-        middleName: "May",
-        familyName: "",
+lastName: "Eliot",
+firstName: "Martha",
+middleName: "May",
+familyName: "",
+title: `Pediatrician, public health administrator, educator`,
 
-        title: `Pediatrician, public health administrator, educator`,
         birthDate: "04.07.1891",
-        birthLocation: "Dorchester, Massachusetts",
-        deathDate: "02.14.1978",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Dorchester, Massachusetts",
+deathDate: "02.14.1978",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Martha May Eliot was born in 1891 in Dorchester
             to Christopher Rhodes Eliot, a Unitarian minister, and Mary Jackson May. She
@@ -69,8 +65,7 @@ e_bios = [
             at 21 Francis Avenue in Cambridge). 
            
             `,
-        otherNotes: "",
-        references: ` Phyllis J. Read and Bernard L. Witlieb, <i>The
+references: ` Phyllis J. Read and Bernard L. Witlieb, <i>The
                 Book of Women's Firsts</i> (1992); &#8220;Changing the Face of Medicine&#8221;
             National Library of Medicine web site. <br>
             <a class='indent'
@@ -82,38 +77,42 @@ e_bios = [
              <i>Cambridge City Directory</i>, 1972.<br>
              Second Image from the National Library of Medicine:<br>
              <a class='indent' href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1448446/">https://pmc.ncbi.nlm.nih.gov/articles/PMC1448446/<.a> `,
+categories: ["Doctor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2026",
+mostRecentEditNotes: "added quote about Eliot",
 
         photos: ["images_bios/martha_may_eliot.jpg", "images_bios/eliot2.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.08.2026",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "added quote about Eliot",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "First woman elected president of the American Public Health Association",
-        firstFactYear: "1947",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Doctor"],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Evelyn",
-        firstName: "Zelma",
-        middleName: "Olivia",
-        familyName: "Bradshaw",
+photoTitles: [],
+photoHeights: [],
 
-        title: `African American activist, city employee, volunteer`,
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "First woman elected president of the American Public Health Association",
+firstFactYear: "1947",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Evelyn",
+firstName: "Zelma",
+middleName: "Olivia",
+familyName: "Bradshaw",
+title: `African American activist, city employee, volunteer`,
+
         birthDate: "06.11.1921",
-        birthLocation: "",
-        deathDate: "08.12.2011",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "",
+deathDate: "08.12.2011",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Zelma
             Olivia (Bradshaw) Evelyn was born in 1921 to Reginald Bradshaw and Estelle Olivia
@@ -139,44 +138,48 @@ e_bios = [
             the corner of Walden and Garden streets, was dedicated to Zelma Olivia Evelyn
             and her late husband, Frank Louis Evelyn, on June 13, 2009. They had lived at 300 Walden Street
             for many years.`,
-        otherNotes: "",
-        references: ` <i>Cambridge Chronicle, </i>January 20, 2005.<br>
+references: ` <i>Cambridge Chronicle, </i>January 20, 2005.<br>
             Cambridge Public Library <i>Annual Report</i> FY99.
             <br>Image from <i>The Boston Globe</i>, Aug. 17, 2011.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
             <i>U.S., Social Security Death Index</i>, 1935-2014.
         `,
-        photos: ["images_bios/ZelmaEvelyn.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Volunteer"],
-    },
-    {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Ewing",
-        firstName: "Tess",
-        middleName: "",
-        familyName: "",
+categories: ["Activist", "Volunteer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
 
-        title: `Labor and community activist, educator`,
+        photos: ["images_bios/ZelmaEvelyn.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Ewing",
+firstName: "Tess",
+middleName: "",
+familyName: "",
+title: `Labor and community activist, educator`,
+
         birthDate: "00.00.1946",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Boston, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Tess
             Ewing was one of a group of women that occupied the Harvard-owned building at
@@ -222,8 +225,7 @@ e_bios = [
             and has been a part of the Cambridge Committee to Raise the Minimum Wage.<br><br>
             Watch some <a href="https://bostonlocaltv.org/catalog/BPL_HAEN4MXSID7PQAV"> video footage of the 888 Memorial Drive event</a>
             from the early 1970's on WHDH TV, `,
-        otherNotes: "",
-        references: `
+references: `
             Tess Ewing staff biography (autobiographical statement), College of Public and
             Community Service, UMass Boston.
             <br>
@@ -231,37 +233,42 @@ e_bios = [
             <a class='indent' href="https://www.faireconomy.org/board_tess_ewing" >https://www.faireconomy.org/board_tess_ewing</a><br>
             Tess Ewing, personal communication.<br>
         `,
-        photos: ["images_bios/tess_ewing.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2014",
-        dateEdited: "05.31.2026",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "added link to video footage",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator"],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Easterling",
-        firstName: "Dr. Ruth",
-        middleName: "Marguerite",
-        familyName: "",
+categories: ["Activist", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2014",
+editors: "Anthony Beckwith",
+dateEdited: "05.31.2026",
+mostRecentEditNotes: "added link to video footage",
 
-        title: `Pathologist, first African American woman admitted to Tufts Medical School`,
+        photos: ["images_bios/tess_ewing.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Easterling",
+firstName: "Dr. Ruth",
+middleName: "Marguerite",
+familyName: "",
+title: `Pathologist, first African American woman admitted to Tufts Medical School`,
+
         birthDate: "02.17.1898",
-        birthLocation: "Georgetown County, South Carolina",
-        deathDate: "06.16.1943",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Georgetown County, South Carolina",
+deathDate: "06.16.1943",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
  
         Dr. Ruth Marguerite Easterling was born in South Carolina and raised in Cambridge, Massachusetts, 
@@ -292,8 +299,7 @@ e_bios = [
         School of Graduate Biomedical Sciences and a scholarship in her name.
 
            `,
-        otherNotes: "",
-        references: `
+references: `
         Obituary from <i>The Boston Globe</i>, June 1943.<br>
         Photo Source NIH US National Library of Medicine, Public Domain.<br><br>
 
@@ -316,40 +322,44 @@ e_bios = [
         <br>Retrieved by June 5, 2020: <a href="https://www.findagrave.com/memorial/139844089" >https://www.findagrave.com/memorial/139844089</a>
 <br><br><b>NOTE: bio written July 2020 - added to site in 2025.
         `,
+categories: ["Doctor"],
+authors: "Joanna Shea O'Brien",
+dateCreated: "06.01.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/easterling.png", "images_bios/easterling2.png"],
-        photoTitles: [],
-        dateCreated: "06.01.2025",
-        dateEdited: "",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/easterling.png",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact:
             "Easterling attended Cambridge High and Latin School and eventually became " +
             "the <b>first African American woman </b>to be admitted to Tufts University School of Medicine",
-
-        firstFact: "First African American woman to be admitted to Tufts University School of Medicine",
-        firstFactYear: "1917",
-        editors: "",
-        authors: "Joanna Shea O'Brien",
-        categories: ["Doctor"],
-    },
+funFactImage: "images_bios/easterling.png",
+firstFact: "First African American woman to be admitted to Tufts University School of Medicine",
+firstFactYear: "1917",
+otherNotes: "",
+photoPos: []
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: true, //true when don't want online yet
-        organization: false,
-        lastName: "Edelstein",
-        firstName: "Rebecca",
-        middleName: "",
-        familyName: "Seagal",
+lastName: "Edelstein",
+firstName: "Rebecca",
+middleName: "",
+familyName: "Seagal",
+title: `Restaurant owner, community volunteer`,
 
-        title: `Restaurant owner, community volunteer`,
         birthDate: "02.12.1875",
-        birthLocation: "Poland",
-        deathDate: "12.12.1963",
-        deathLocation: "Lynn, Massachusetts",
+birthLocation: "Poland",
+deathDate: "12.12.1963",
+deathLocation: "Lynn, Massachusetts",
+
         narrative: `
  
         Rebecca “Ma” Edelstein opened the S&S Restaurant and Deli on Cambridge Street in 1919, after having emigrated from Poland in the 
@@ -367,8 +377,7 @@ e_bios = [
             a volunteer</a> </i>
 
            `,
-        otherNotes: "",
-        references: `
+references: `
         <i>The Boston Globe</i>, Dec. 13, 1963.<Br>
         <i>Cambridge City Directory</i>, 1944.<Br>
         Naturalization records Sept. 26, 1931.<Br>
@@ -385,21 +394,30 @@ e_bios = [
 
     
         `,
+categories: ["Restaurant owner", "Volunteer"],
+authors: "Anthony Beckwith",
+dateCreated: "11.01.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/edelstein.png"],
-        photoTitles: [
+photoTitles: [
             "Source: findagrave.com<Br> From the menu of the S&S Restaurant",
         ],
-        dateCreated: "11.01.2026",
-        dateEdited: "",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: true,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Restaurant owner", "Volunteer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
 ];

@@ -1,20 +1,16 @@
 r_bios = [
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Rey",
-        firstName: "Margaret",
-        middleName: "Elizabeth",
-        familyName: "Waldsetin",
-        
-        title: `Co-Author of Curious George children's books`,
+lastName: "Rey",
+firstName: "Margaret",
+middleName: "Elizabeth",
+familyName: "Waldsetin",
+title: `Co-Author of Curious George children's books`,
+
         birthDate: "05.16.1906",
-        birthLocation: "Hamburg, Germany",
-        deathDate: "12.21.1996",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Hamburg, Germany",
+deathDate: "12.21.1996",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Margret Rey was born Margarete Elisabeth Waldstein
             in Germany. She studied at the Klosterschule in Hamburg where she graduated
@@ -83,8 +79,7 @@ r_bios = [
             <br><br>The de Grummond Children's Literature Collection at the
             University of Southern Mississppi, Hattiesburg holds the H. A. and Margret Rey
             Papers.`,
-        otherNotes: "",
-        references: `
+references: `
             Dinitia Smith, &#8220;How Curious George Escaped the Nazis&#8221; NY Times September
             13, 2005.<br>
             Louise Borden, <i>The Journey That Saved Curious George: The True Wartime Escape
@@ -101,38 +96,42 @@ r_bios = [
                 <br>Image from wikipedia.com:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Margret_Rey" >https://en.wikipedia.org/wiki/Margret_Rey</a>
                 `,
+categories: ["Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/reys.jpg"],
-        photoTitles: ["Margaret and Hans Rey"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
-        
-        photoHeights: [225],
-        mostRecentEditNotes:"",
+photoTitles: ["Margaret and Hans Rey"],
+photoHeights: [225],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Roe",
-        firstName: "Anne",
-        middleName: "",
-        familyName: "",
-        
-        title: `Clinical psychologist, educator`,
+lastName: "Roe",
+firstName: "Anne",
+middleName: "",
+familyName: "",
+title: `Clinical psychologist, educator`,
+
         birthDate: "08.20.1904",
-        birthLocation: "Denver, Colorado",
-        deathDate: "06.00.1991",
-        deathLocation: "Tucson, Arizona",
+birthLocation: "Denver, Colorado",
+deathDate: "06.00.1991",
+deathLocation: "Tucson, Arizona",
+
         narrative: `
             Anne Roe, was a psychologist and second wife of
             the evolutionary biologist George Gaylord Simpson, whom she married in 1938.
@@ -156,8 +155,7 @@ r_bios = [
             honorary degree. <br><br>
             
             Roe died in Tucson Arizona in 1991.`,
-        otherNotes: "",
-        references: `<i>
+references: `<i>
                 New York Times</i> Anne Roe obit June 4, 1991.<br>
             Super, Donald E., &#8220;Anne Roe 1904-1991&#8221;, <i>The Counseling Psychologist</i>,
             Vol. 20, No. 4, 734-736 (1992).<br>
@@ -170,37 +168,41 @@ r_bios = [
                 <br>Image from wikipedia.com:<br>
                  <a class='indent' href="https://en.wikipedia.org/wiki/Anne_Roe">https://en.wikipedia.org/wiki/Anne_Roe</a>
         `,
+categories: ["Teacher/Educator", "Psychologist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited:"04.07.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Anne_Roe.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited:"04.07.2025",
-        
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Psychologist"],
-    },
-    {
+photoTitles: [],
+photoHeights: [],
+
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Roorbach",
-        firstName: "Anne",
-        middleName: "Elizabeth",
-        familyName: "Hubble",
-        
-        title: `Teacher, political reformer, women's rights advocate`,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Roorbach",
+firstName: "Anne",
+middleName: "Elizabeth",
+familyName: "Hubble",
+title: `Teacher, political reformer, women's rights advocate`,
+
         birthDate: "03.30.1882",
-        birthLocation: "West Huntington, Ontario, Canada",
-        deathDate: "03.01.1964",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "West Huntington, Ontario, Canada",
+deathDate: "03.01.1964",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Anne
             Roorbach was born on March 30, 1882 in the farming community of West Huntingdon,
@@ -250,8 +252,7 @@ r_bios = [
             homes in Cambridge including 86 Sparks Street and 74 Avon Hill Street. Her residence
             was 8 Craigie Circle, in Cambridge, when she died on March 1, 1964 at the age of
             eighty-two.`,
-        otherNotes: "",
-        references: `<i>
+references: `<i>
             </i>Nomination and family information provided by George Roorbach.<br>
             Obituary, <i>The Boston Herald</i>, March 2, 1964.<br>
             Obituary, <i>Boston Traveler</i>, March 2, 1964.<br>
@@ -259,37 +260,41 @@ r_bios = [
                 Review</i>, June 1937, 14-17.
                 <br><i>Cambridge City Directory</i>, 1921.
         `,
+categories: ["Activist", "Teacher/Educator", "Reformer"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"",
+dateEdited:"",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/Anne%20Roorbach%20small.jpeg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited:"",
-        
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator", "Reformer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Rubinow",
-        firstName: "Betty",
-        middleName: "Ann",
-        familyName: "Orlov",
-        
-        title: `Editor, activist`,
+lastName: "Rubinow",
+firstName: "Betty",
+middleName: "Ann",
+familyName: "Orlov",
+title: `Editor, activist`,
+
         birthDate: "12.23.1925",
-        birthLocation: "Brookline, Massachusetts",
-        deathDate: "01.05.2007",
-        deathLocation: "Tucson, Arizona",
+birthLocation: "Brookline, Massachusetts",
+deathDate: "01.05.2007",
+deathLocation: "Tucson, Arizona",
+
         narrative: `
             Betty Ann Rubinow (who went by "Ann") was the daughter
             of Meyer and Beverley Orlov in Brookline, Massachusetts. She attended Bryn Mawr College,
@@ -327,8 +332,7 @@ r_bios = [
             
             <br><br>Dr. Rubinow died there four years later, seven
             months before Orlov's own death. `,
-        otherNotes: "",
-        references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
+references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
             article by Bryan Marquard, <i>Boston Globe</i>, January 25, 2007.<br>
             Obituary, <i>Cambridge Chronicle</i>
             (under Betty A. Rubinow) January 22, 2007.<br>
@@ -338,38 +342,42 @@ r_bios = [
             <A class='indent' href="https://www.vtcng.com/stowereporter/archives/betty-ann-orlov-rubinow/article_5b7f7b21-06cb-5708-ae30-d74b45d2059f.html" >
             https://www.vtcng.com/stowereporter/archives/betty-ann-orlov-rubinow/article_5b7f7b21-06cb-5708-ae30-d74b45d2059f.html</a>
         `,
+categories: ["Activist", "Writer", "Editor"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited:"12.27.2025",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/rubinow.webp"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited:"12.27.2025",
-        photoPos:[],
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Writer", "Editor"],
-        
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos:[]
+},
      {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Ronchetti",
-        firstName: "Alice",
-        middleName: "Mary",
-        familyName: "",
-        
-        title: `Librarian`,
+lastName: "Ronchetti",
+firstName: "Alice",
+middleName: "Mary",
+familyName: "",
+title: `Librarian`,
+
         birthDate: "05.24.1912",
-        birthLocation: "Boston, Massachusetts",
-        deathDate: "10.01.1986",
-        deathLocation: "Waltham, Massachusetts",
+birthLocation: "Boston, Massachusetts",
+deathDate: "10.01.1986",
+deathLocation: "Waltham, Massachusetts",
+
         narrative: `
         Alice Ronchetti's family moved from Boston to Cambridge when Alice was 9 years old. She went on to serve as a librarian 
         for the Cambridge Public Library system for 38 years, from 1935 to 1973, working with countless community groups and 
@@ -377,8 +385,7 @@ r_bios = [
         and the Mount Auburn (Collins) Branch of the library. She is buried in the North Cambridge Catholic Cemetery. 
         A collection at the Cambridge Room contains her papers and photographs that Ronchetti at work.    
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
         Photograph collection:
         <br>
         <a class="indent" href="https://www.digitalcommonwealth.org/search/commonwealth:q237mb88f">https://www.digitalcommonwealth.org/search/commonwealth:q237mb88f</a>
@@ -392,38 +399,42 @@ r_bios = [
         <br><br>
 
         <i>The Cambridge Chronicle</i>, 20 December 1973        `,
+categories: ["Librarian"],
+authors: "Anthony Beckwith",
+dateCreated: "10.27.2026",
+editors:"",
+dateEdited:"",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/ronchetti.png", "images_bios/ronchetti.jpg"],
-        photoTitles: ["1935", "1950"],
-        dateCreated: "10.27.2026",
-        dateEdited:"",
-        photoPos:[],
-        photoHeights: [],
-        mostRecentEditNotes:"",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "Anthony Beckwith",
-        categories: ["Librarian"],
-        
-    },
-     {
+photoTitles: ["1935", "1950"],
+photoHeights: [],
+
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Regan",
-        firstName: "Jennifer",
-        middleName: "",
-        familyName: "Read",
-        
-        title: `Poet and artist`,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos:[]
+},
+     {
+lastName: "Regan",
+firstName: "Jennifer",
+middleName: "",
+familyName: "Read",
+title: `Poet and artist`,
+
         birthDate: "07.16.1934",
-        birthLocation: "Orchard Park, New York",
-        deathDate: "01.07.2016",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Orchard Park, New York",
+deathDate: "01.07.2016",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
       Jennifer Regan was born near Buffalo, New York, and went on to graduate from Smith College in Northampton, Massachusetts. Regan 
       returned to Buffalo, where she published poetry in numerous journals, and reviewed books for <i>The Buffalo News</i>. <br><Br>
@@ -453,8 +464,7 @@ r_bios = [
         </li><li><b>January, 1994:</b> Regan presented "Telling Stories with Fabric, Etc." at the children's room of the Cambridge Public Library.
         </li><li><b>March, 1994:</b> Regan had a show at the Blacksmith Poetry House on Brattle Street entitled "Subversive Stitchery."</li></ul>
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
        Ancestry.com results for <i>U.S. Phone and Address Directories</i>, 1995-1997, 1998-2002<Br>
         <i>The Boston Globe</i>, October 21, 1993<Br>
         <i>The Buffalo News</i>, Jan 30, 2016<Br>
@@ -465,20 +475,28 @@ r_bios = [
         The Cambridge Room post:<br>
         <a class="indent" href="https://thecambridgeroom.wordpress.com/2023/04/11/opening-reception-for-symbolism-and-subversion-an-exhibition-of-jennifer-regans-stitched-narratives/">https://thecambridgeroom.wordpress.com/2023/04/11/opening-reception-for-symbolism-and-subversion-an-exhibition-of-jennifer-regans-stitched-narratives/ </a>
               `,
+categories: ["Poet","Artist"],
+authors: "Anthony Beckwith",
+dateCreated: "10.27.2026",
+editors:"",
+dateEdited:"",
+mostRecentEditNotes:"",
+
         photos: ["images_bios/regan_jennifer.jpg"],
-        photoTitles: ["Read with one of her art pieces<Br>Source: Burchfield Art Center at Buffalo State University"],
-        dateCreated: "10.27.2026",
-        dateEdited:"",
-        photoPos:[],
-        photoHeights: [],
-        mostRecentEditNotes:"",
+photoTitles: ["Read with one of her art pieces<Br>Source: Burchfield Art Center at Buffalo State University"],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"",
-        authors: "Anthony Beckwith",
-        categories: ["Poet","Artist"],
-        
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos:[]
+},
 ];

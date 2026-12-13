@@ -1,20 +1,16 @@
 s_bios = [
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Saavedra-Keber",
-        firstName: "Sylvia",
-        middleName: "",
-        familyName: "",
+lastName: "Saavedra-Keber",
+firstName: "Sylvia",
+middleName: "",
+familyName: "",
+title: `Factory worker, educator, counselor, community leader`,
 
-        title: `Factory worker, educator, counselor, community leader`,
         birthDate: "00.00.1948",
-        birthLocation: "Chile",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Chile",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Born in Chile, Sylvia Saavedra-Keber finished
             the first three years of college, and then planned to work in southern Chile
@@ -60,42 +56,45 @@ s_bios = [
             is the point which is so important for you as an immigrant, to really continue
             to contribute to your society here.&#8221;</blockquote>
             `,
-        otherNotes: "",
-        references: `Oral interview by Sarah Boyer.<br>
+references: `Oral interview by Sarah Boyer.<br>
         Image from <i>Community Training and Assistance Center</i>:<br>
         <a class='indent' href="https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/" >https://ctacusa.com/about-us/staff/sylvia-saavedra-keber/</a>
         `,
+categories: ["Community Leader", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.11.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Saavedra.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.11.2025",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Teacher/Educator"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Sarton",
-        firstName: 'Eleanore ("May")',
-        middleName: "Marie",
-        familyName: "",
+lastName: "Sarton",
+firstName: 'Eleanore ("May")',
+middleName: "Marie",
+familyName: "",
+title: `Poet, novelist`,
 
-        title: `Poet, novelist`,
         birthDate: "05.03.1912",
-        birthLocation: "Wondelgem, Belgium",
-        deathDate: "07.16.1995",
-        deathLocation: "York, Maine",
+birthLocation: "Wondelgem, Belgium",
+deathDate: "07.16.1995",
+deathLocation: "York, Maine",
+
         narrative: `
             May Sarton was born Eleanore Marie Sarton, the
             daughter of George Sarton, a historian of science, and his Welsh wife, Eleanor
@@ -167,8 +166,7 @@ s_bios = [
                 Woman and Poet</i> by Constance Hunting, was published by the National Poetry
             Foundation. In 1996, a plaque commemorating her life and work was erected on
             the grounds of the main branch of the Cambridge Public Library. `,
-        otherNotes: "",
-        references: ` May Sarton, <i>I Knew a Phoenix</i>,<i>Plant
+references: ` May Sarton, <i>I Knew a Phoenix</i>,<i>Plant
                 Dreaming Deep</i>, <i>A World of Light</i>. <br>Constance Hunting <i>May Sarton:
                 Woman and Poet</i>.
                 <br><br>National Poetry Foundation, 1982; <i>Great Women Writers</i>.
@@ -176,39 +174,42 @@ s_bios = [
             Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/May_Sarton" >https://en.wikipedia.org/wiki/May_Sarton</a>
         `,
+categories: ["Refugee", "Poet", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.07.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/May_Sarton.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.07.2025",
+photoTitles: [],
+photoHeights: ["250"],
 
-        photoHeights: ["250"],
-        photoPos: ["2"],
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        mostRecentEditNotes: "",
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Refugee", "Poet", "Author"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["2"]
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Schlesinger",
-        firstName: "Marian",
-        middleName: "",
-        familyName: "Cannon",
+lastName: "Schlesinger",
+firstName: "Marian",
+middleName: "",
+familyName: "Cannon",
+title: `Writer, artist`,
 
-        title: `Writer, artist`,
         birthDate: "09.13.1913",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "10.14.2017",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "10.14.2017",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Marian Cannon was the fourth and youngest daughter
             of the well-known Harvard physiologist, Walter B. Cannon, and his wife, Cornelia
@@ -243,8 +244,7 @@ s_bios = [
             details about her life in Cambridge, this time as an adult.
 
 `,
-        otherNotes: "",
-        references: `Marian Cannon Schlesinger, <i>Snatched from Oblivion</i>,
+references: `Marian Cannon Schlesinger, <i>Snatched from Oblivion</i>,
             (Little Brown, 1979).<br>
             Arthur Schlesinger, Jr. <i>A Life in the 20th Century: Innocent Beginnings,
                 1917-1950</i>. Houghton Mifflin, 2000.<br>
@@ -252,41 +252,44 @@ s_bios = [
                 Image from wikipedia.com:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Marian_Cannon_Schlesinger" >https://en.wikipedia.org/wiki/Marian_Cannon_Schlesinger</a>
         `,
+categories: ["Artist", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.17.2026",
+mostRecentEditNotes: "added Schelinger quote about CHLS in the 1930s",
+
         photos: ["images_bios/Marian_Schlesinger.jpg"],
+photoTitles: [],
+photoHeights: [],
 
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.17.2026",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        photoHeights: [],
-        mostRecentEditNotes: "added Schelinger quote about CHLS in the 1930s",
-        funFactImage: "images_bios/Marian_Schlesinger.jpg",
         funFact:
             "Schleshinger <b>wrote two memoirs about Cambridge</b>. The first was about growing up " +
             "in Cambridge in the 1920s and 1930s (<i>Snatched From Oblivion</i>, 1979) and the second centered " +
             "on her her adult life in Cambridge (<i>I Remember: A Life of Politics, Painting and People</i>, 2012)",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Artist", "Author"],
-    },
+funFactImage: "images_bios/Marian_Schlesinger.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Spence",
-        firstName: "Helen",
-        middleName: "",
-        familyName: "Federer",
+lastName: "Spence",
+firstName: "Helen",
+middleName: "",
+familyName: "Federer",
+title: `Astronomer`,
 
-        title: `Astronomer`,
         birthDate: "09.28.1911",
-        birthLocation: "New York, New York",
-        deathDate: "04.11.1983",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "04.11.1983",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
            Helen Federer lived in Cambridge for more than four decades. <br><br>She worked with the Harvard College Observatory for 21 years and co-founded the magazine
            <i>Sky & Telescope</i>
@@ -304,42 +307,45 @@ s_bios = [
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           
         
              `,
+categories: ["Astronomer"],
+authors: "",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["", ""],
-        photoTitles: [],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "",
-        categories: ["Astronomer"],
-    },
-    {
         carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Shea",
-        firstName: "Mary",
-        middleName: "Rose",
-        familyName: "Merlesena",
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Activist, childcare provider`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Shea",
+firstName: "Mary",
+middleName: "Rose",
+familyName: "Merlesena",
+title: `Activist, childcare provider`,
+
         birthDate: "ca.1925",
-        birthLocation: "",
-        deathDate: "01.08.2005",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "",
+deathDate: "01.08.2005",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Mary Shea was a wife, mother, and grandmother,
             as well as a childcare teacher and tireless activist for affordable housing
@@ -385,8 +391,7 @@ s_bios = [
             "To be near Mary was to have a web of community wound around you. [She was] a really beautiful person."<br>
             - Vice Mayor Marjorie Decker, 2005, Vice Mayor of Cambridge at the time,
             </blockquote>`,
-        otherNotes: "",
-        references: `Oral interview by Sarah Boyer. <br>For information
+references: `Oral interview by Sarah Boyer. <br>For information
             on the Simplex Steering Committee, see <i>The Tech</i>, 1990.<br>
             Christopher
             Montgomery, &#8220;Boston project creates new niche,&#8221; <i>Cleveland Plain
@@ -395,38 +400,42 @@ s_bios = [
                 <i>The Cambridge Chronicle</i>, 13 January 2005.
 
         `,
+categories: ["Activist", "Child Care Provider"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "12.27.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/MaryRoseShea.jpg"],
-        photoTitles: ["Photo Courtesy of the Shea Family"],
-        dateCreated: "prior to 2009",
-        dateEdited: "12.27.2025",
+photoTitles: ["Photo Courtesy of the Shea Family"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "First African American openly lesbian mayor in the country (and the first African American female mayor in Massachusetts)",
-        firstFactYear: "2008",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Child Care Provider"],
-    },
+funFactImage: "",
+firstFact: "First African American openly lesbian mayor in the country (and the first African American female mayor in Massachusetts)",
+firstFactYear: "2008",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Simmons",
-        firstName: "E. Denise",
-        middleName: "",
-        familyName: "",
-
-        title: `Business owner,
+lastName: "Simmons",
+firstName: "E. Denise",
+middleName: "",
+familyName: "",
+title: `Business owner,
                 city councilor, mayor, school committee member`,
+
         birthDate: "00.00.1951",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             <strong>First African American Openly Lesbian Mayor in the Nation</strong>
         
@@ -499,8 +508,7 @@ s_bios = [
             officiated by Rev. Leslie Sterling, Reverend Irene Monroe, and Simmons&rsquo; daughter, Jada D. Simmons who,
             like her mother, is a Justice of the Peace. </p>
         `,
-        otherNotes: "",
-        references: `
+references: `
             MIT Oral history interview with Joe McMaster, video and transcript, Feb. 25, 2016:<br>
             <a class='indent'
                 href="https://infinitehistory.mit.edu/video/denise-simmons">https://infinitehistory.mit.edu/video/denise-simmons</a> <br>
@@ -519,42 +527,46 @@ s_bios = [
    
             Photo Credit: Stephen Maclone.
         `,
-        photos: ["images_bios/Simmons Blue Suit_small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "02.01.2026",
-        photoPos: ["6"],
-
-        photoHeights: [],
-        mostRecentEditNotes: "added 2024 Simmons quote",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [
+categories: [
             "Community Leader",
             "Historian/History Project",
             "Political Leader",
         ],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Smith",
-        firstName: "Alice",
-        middleName: "Marchant",
-        familyName: "Kimball",
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "Anthony Beckwith",
+dateEdited: "02.01.2026",
+mostRecentEditNotes: "added 2024 Simmons quote",
 
-        title: `Historian, editor, administrator`,
+        photos: ["images_bios/Simmons Blue Suit_small.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["6"]
+},
+    {
+lastName: "Smith",
+firstName: "Alice",
+middleName: "Marchant",
+familyName: "Kimball",
+title: `Historian, editor, administrator`,
+
         birthDate: "05.08.1907",
-        birthLocation: "Oak Park, Illinois",
-        deathDate: "02.06.2001",
-        deathLocation: "Ellensburg, Washington",
+birthLocation: "Oak Park, Illinois",
+deathDate: "02.06.2001",
+deathLocation: "Ellensburg, Washington",
+
         narrative: `
             Born Alice Marchant Kimball in Illinois, she attended
             Mount Holyoke College, graduating in 1928. She continued her education, studying
@@ -610,8 +622,7 @@ s_bios = [
             to the state of Washington to be near her daughter.
         
         `,
-        otherNotes: "",
-        references: `
+references: `
             Obituary, <i>Resonance</i> June 2006.<br>
             Oral interview in Schlesinger Library.<br>
             DMS<i>E News</i> (MIT). April 2001. <br>
@@ -624,40 +635,44 @@ s_bios = [
             Birthdate from FindAGrave:<br>
             <a class='indent' href="https://www.findagrave.com/memorial/194193560/alice-marchant-smith">https://www.findagrave.com/memorial/194193560/alice-marchant-smith</a>
            `,
+categories: ["Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "02.04.2026",
+mostRecentEditNotes: "added image and quote from 1982 interview",
+
         photos: [
             "images_bios/Alice_Kimball_Smith.jpg",
             "images_bios/smith2.png",
         ],
-        photoTitles: ["", "1927 Mt. Holyoke Yearbook"],
-        dateCreated: "prior to 2009",
-        dateEdited: "02.04.2026",
+photoTitles: ["", "1927 Mt. Holyoke Yearbook"],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "added image and quote from 1982 interview",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Author"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Sprague",
-        firstName: "Joan",
-        middleName: "",
-        familyName: "Forrester",
+lastName: "Sprague",
+firstName: "Joan",
+middleName: "",
+familyName: "Forrester",
+title: `Feminist, architect`,
 
-        title: `Feminist, architect`,
         birthDate: "02.09.1932",
-        birthLocation: "New York, New York",
-        deathDate: "04.06.1998",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "04.06.1998",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born Joan Forrester in New York City in 1935,
             she received a bachelor's degree in architecture from Cornell in 1953
@@ -702,8 +717,7 @@ s_bios = [
              She won the Massachusetts Women's Political Caucus's
             Abigail Adams award in 1988. <br><br>She died of brain cancer in Cambridge. Her papers
             are held at Schlesinger Library, Radcliffe Institute.`,
-        otherNotes: "",
-        references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
+references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
             Library, Radcliffe Institute.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
             Birthdate from <i>U.S. Social Security Death Index</i>, 1935-2014.<br>
@@ -712,38 +726,42 @@ s_bios = [
          <br>
                 <i>The Boston Globe</i>Sep 08, 1986, page 15.
             `,
-        photos: ["images_bios/sprague.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.11.2026",
-
-        photoHeights: ["400"],
-        mostRecentEditNotes:
+categories: ["Writer", "Architect"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.11.2026",
+mostRecentEditNotes:
             "added birth location and excerpt of letter to Boston Globe",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Writer", "Architect"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Stevens",
-        firstName: "Mabel",
-        middleName: "",
-        familyName: "Cushman",
 
-        title: `Astronomer`,
+        photos: ["images_bios/sprague.png"],
+photoTitles: [],
+photoHeights: ["400"],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Stevens",
+firstName: "Mabel",
+middleName: "",
+familyName: "Cushman",
+title: `Astronomer`,
+
         birthDate: "01.29.1867",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "01.25.1917",
-        deathLocation: "Chicago, Illinois",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "01.25.1917",
+deathLocation: "Chicago, Illinois",
+
         narrative: `
            <i>Mabel Stevens was born in Cambridge and worked with her sister Harriet Stevens 
            at the Harvard College Observatory for almost 20 years. She lived at 3 Walker Place in Cambridge.
@@ -765,45 +783,48 @@ s_bios = [
         
         </center>
 `,
-        otherNotes: "",
-        references: ` 
+references: ` 
           <i>Cambridge City Directory</i>, 1903.<br>
           Image from Harvard University Plate Stacks:<br>
           <a class='indent' href="https://platestacks.cfa.harvard.edu/women-at-hco/mabel-cushman-stevens">
           https://platestacks.cfa.harvard.edu/women-at-hco/mabel-cushman-stevens</a>
         
              `,
+categories: ["Astronomer"],
+authors: "",
+dateCreated: "11.15.2025",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/stevens.jpg", ""],
-        photoTitles: [""],
-        dateCreated: "11.15.2025",
-        dateEdited: "",
+photoTitles: [""],
+photoHeights: ["200"],
 
-        photoHeights: ["200"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "",
-        categories: ["Astronomer"],
-    },
-    {
         carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Sunksqa",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Indigenous chief of the Misticke band of the Massachusett Tribe`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Sunksqa",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Indigenous chief of the Misticke band of the Massachusett Tribe`,
+
         birthDate: "ca.1585",
-        birthLocation: "Massachusetts",
-        deathDate: "ca.1650",
-        deathLocation: "Medford, Massachusetts",
+birthLocation: "Massachusetts",
+deathDate: "ca.1650",
+deathLocation: "Medford, Massachusetts",
+
         narrative: `
             No birth date or name has been discovered for
             the Sachem (female ruler) Sunksqa, widow of Nanpashemet, who ruled over the
@@ -833,8 +854,7 @@ s_bios = [
             In 1644, she signed a treaty of submission to the English, agreeing to place
             her land and people under the control of the Massachusetts Bay Colony. She died
             around 1650 and is buried somewhere in what is now Medford.`,
-        otherNotes: "",
-        references: ` Benjamin Bussey Thatcher, <i>Indian Biography</i>.
+references: ` Benjamin Bussey Thatcher, <i>Indian Biography</i>.
             New York (1832); Lucius R. Paige. <i>History of Cambridge 1630-1877</i>, Boston
             1877.
             <br>Menotomy Journal timeline.
@@ -843,39 +863,43 @@ s_bios = [
             Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Saunkskwa_of_Missitekw#/media/File:Squaw_Sachem_-_Robbins_Memorial_Flagstaff_-_Arlington,_MA_-_DSC02798.jpg">https://en.wikipedia.org/wiki/Saunkskwa_of_Missitekw#/media/File:Squaw_Sachem_-_Robbins_Memorial_Flagstaff_-_Arlington,_MA_-_DSC02798.jpg</a>
         `,
+categories: ["Community Leader", "Political Leader"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.12.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/misticke.jpg"],
-        photoTitles: [
+photoTitles: [
             "Statue of Squaw Sachem Misticke, grounds of Robbins Library, Arlington, Massachusetts",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.12.2025",
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: ["Community Leader", "Political Leader"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Scott",
-        firstName: "Alberta",
-        middleName: "Virginia",
-        familyName: "",
+lastName: "Scott",
+firstName: "Alberta",
+middleName: "Virginia",
+familyName: "",
+title: `Teacher, first Black graduate of Radcliffe College`,
 
-        title: `Teacher, first Black graduate of Radcliffe College`,
         birthDate: "00.00.1875",
-        birthLocation: "Green Spring, Virginia",
-        deathDate: "08.30.1902",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Green Spring, Virginia",
+deathDate: "08.30.1902",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
         Alberta Scott was the first African-American graduate of Radcliffe College.
         <br><br>
@@ -901,8 +925,7 @@ s_bios = [
           a placard in her honor. (The first family of color to reside at 28 Union was that of Peter Charles Woods and his
         wife, Virginia Welford Woods, who lived there from 1887-1894.) 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
                 <i>The Dighton Herald</i> (Dighton, Kansas), Aug. 18, 1898.<br>
         <i>The Cambridge Tribune</i>,  2 July 1898.<br>
         <i>Final Landmark Designation Report Alberta Scott House</i>, Sarah Burks, Cambridge Historical Commission, June 30, 2021:<br>
@@ -922,37 +945,41 @@ s_bios = [
         <a class='indent' href="https://en.wikipedia.org/wiki/Alberta_Virginia_Scott">https://en.wikipedia.org/wiki/Alberta_Virginia_Scott</a>
 
         `,
+categories: ["Teacher"],
+authors: "",
+dateCreated: "01.31.2026",
+editors: "Anthony Beckwith",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/scott2.png", "images_bios/scott.jpg"],
-        photoTitles: [],
-        dateCreated: "01.31.2026",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFactYear: "1898",
-        firstFact: "First Black woman from Massachusetts and the fourth Black woman from any state to graduate from a college in Massachusetts (Radcliffe)",
-        editors: "Anthony Beckwith",
-        authors: "",
-        categories: ["Teacher"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Squier",
-        firstName: "Dorothy",
-        middleName: "Allegra",
-        familyName: "McKay",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Author, copywriter`,
+        funFact: "",
+funFactImage: "",
+firstFact: "First Black woman from Massachusetts and the fourth Black woman from any state to graduate from a college in Massachusetts (Radcliffe)",
+firstFactYear: "1898",
+otherNotes: ""
+},
+    {
+lastName: "Squier",
+firstName: "Dorothy",
+middleName: "Allegra",
+familyName: "McKay",
+title: `Author, copywriter`,
+
         birthDate: "08.11.1902",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "01.01.1995",
-        deathLocation: "Weymouth, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "01.01.1995",
+deathLocation: "Weymouth, Massachusetts",
+
         narrative: `
        
         From 1982 to 1989 Dorothy Squier wrote dozens of essays that were published in the <i>Cambridge
@@ -1003,8 +1030,7 @@ s_bios = [
         the Stop & Shop companies and it was only upon her retirement that she studied with the Famous Writers 
         School and began writing her nostalgia pieces, eventually leading to her memoir.
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
             Squier, Dorothy. <i>A Lighthearted Look at Growing Up: Treasured Memories of Cambridge.</i> Cambridge Public Library, 1993 (available at the <a href="https://www.cambridgema.gov/Departments/cambridgepubliclibrary/Locations/mainlibrary/cambridgeroom">Cambridge Room</a>, main branch, Cambridge Public Library).<br>
             Image source: <i>Treasured Memories of Cambridge</i>, 1993.<br>
             <i>The Boston Globe</i>, Dec 16, 1971.<br>
@@ -1014,40 +1040,43 @@ s_bios = [
             <i>The Cambridge Chronicle</i>, 26 January 1995.
 
         `,
-        photos: ["images_bios/squier1.png", "images_bios/squier2.png"],
-        photoTitles: [],
-        dateCreated: "02.04.2026",
-        dateEdited: "",
+categories: ["Author", "Copywriter"],
+authors: "Anthony Beckwith",
+dateCreated: "02.04.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-   funFactImage: "images_bios/squier1.png",
+        photos: ["images_bios/squier1.png", "images_bios/squier2.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:  `Squier wrote dozens of essays for the Cambridge Chronicle with <b>remembrances of 
         growing up in Cambridge</b>, from 1982 to 1989. In 1993, the Cambridge Public Library published
         her essays in book form.`,
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Author", "Copywriter"],
-    },
+funFactImage: "images_bios/squier1.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Solano",
-        firstName: "Louisa",
-        middleName: "",
-        familyName: "",
+lastName: "Solano",
+firstName: "Louisa",
+middleName: "",
+familyName: "",
+title: `Bookshop owner, businesswoman`,
 
-        title: `Bookshop owner, businesswoman`,
         birthDate: "11.22.1941",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "04.20.2022",
-        deathLocation: "Brookline, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "04.20.2022",
+deathLocation: "Brookline, Massachusetts",
+
         narrative: `
        
         
@@ -1089,8 +1118,7 @@ s_bios = [
           able to create: <a href="https://www.youtube.com/watch?v=v6K6zXTkLcY">https://www.youtube.com/watch?v=v6K6zXTkLcY</a>
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
          
         TributeArchive obituary:<Br>
         <a class="indent" href="https://www.tributearchive.com/obituaries/24620687/louisa-solano/">https://www.tributearchive.com/obituaries/24620687/louisa-solano/</a>
@@ -1109,40 +1137,44 @@ s_bios = [
         Solano image source: <a href="https://upload.wikimedia.org/wikipedia/commons/f/f8/Louisa-solano.jpg?_=20170218060814">https://upload.wikimedia.org/wikipedia/commons/f/f8/Louisa-solano.jpg?_=20170218060814</a>
         
         `,
+categories: ["Bookstore owner", "Businesswoman"],
+authors: "Anthony Beckwith",
+dateCreated: "10.19.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Louisa-solano.jpg", "images_bios/grolier.jpg"],
-        photoTitles: [
+photoTitles: [
             "Photo of Solano by Cambridge Photographer Elsa Dorfman",
             "Grolier today",
         ],
-        dateCreated: "10.19.2026",
-        dateEdited: "",
+photoHeights: ["400", "400"],
 
-        photoHeights: ["400", "400"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Bookstore owner", "Businesswoman"],
-    },
-    {
         carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Salvi",
-        firstName: "Takako",
-        middleName: "Grace",
-        familyName: "Sato",
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
 
-        title: `Nurse, educator, and counselor`,
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Salvi",
+firstName: "Takako",
+middleName: "Grace",
+familyName: "Sato",
+title: `Nurse, educator, and counselor`,
+
         birthDate: "05.16.1919",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "12.29.2020",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "12.29.2020",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
        
             Takako Salvi was a third-generation Cantagbridian, attending the Webster School, Cambridge High and Latin School, and 
@@ -1170,8 +1202,7 @@ s_bios = [
         at the Cambridge Public Library
 
         `,
-        otherNotes: "",
-        references: ` 
+references: ` 
 
         <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 June 1936<br>
         <i>The Cambridge Chronicle</i>, 13 May 1932, 10 June 1932, 8 June 1944, 30 January 1964, 15 February 1968<br>
@@ -1191,27 +1222,35 @@ s_bios = [
 
 
         `,
+categories: ["Nurse", "Teacher/Educator", "Counselor"],
+authors: "Anthony Beckwith",
+dateCreated: "11.01.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/salvi1.jpg", "images_bios/salvi2.jpg"],
-        photoTitles: [
+photoTitles: [
             "Source: AJ Spears website ",
             "Source: AJ Spears website ",
         ],
-        dateCreated: "11.01.2026",
-        dateEdited: "",
+photoHeights: ["", ""],
 
-        photoHeights: ["", ""],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: `
         In the 1940s, Salvi became <b>the first Black nursing student at Cambridge City Hospital</b>.
 
         She earned a B.S. in Education, a Master's degree in Counseling, and a PhD in Applied Child Development from 
         MIT and worked with Mt. Auburn Hospital, the Lesley Ellis School and Boston's Floating Hospital and was a board member
         at the Museum of African American History. `,
-        funFactImage: "images_bios/salvi1.jpg",
-        firstFact: "First Black nursing student at Cambridge City Hospital",
-        firstFactYear: "c.1940",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Nurse", "Teacher/Educator", "Counselor"],
-    },
+funFactImage: "images_bios/salvi1.jpg",
+firstFact: "First Black nursing student at Cambridge City Hospital",
+firstFactYear: "c.1940",
+otherNotes: ""
+},
 ];

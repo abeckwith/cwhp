@@ -1,20 +1,16 @@
 z_bios = [
  {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization:  false,
-        lastName: "Zappala",
-        firstName: "Dolores",
-        middleName: "M.",
-        familyName: "Totsi",
-        
-        title: `Community director`,
+lastName: "Zappala",
+firstName: "Dolores",
+middleName: "M.",
+familyName: "Totsi",
+title: `Community director`,
+
         birthDate: "01.31.1926",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "07.14.2010",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "07.14.2010",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
          Dolores Zappala was born and raised in Cambridge, the daugther of Anthony and Dolores (Totsi) Zappala. She was educated in 
          Cambridge schools, graduating from Matignon High School in 1965. In the 1960s, while living at 23 Florence Street, she joined the Blessed
@@ -66,8 +62,7 @@ z_bios = [
             was an officer for the Cambridge Baseball League.
         References:
         `,
-        otherNotes: "",
-        references: `From a Sarah Boyer oral interview.<br>
+references: `From a Sarah Boyer oral interview.<br>
         Blessed Sacrament Color Guards:<br> <a class='indent' href="https://blessedsaccg.com/history/" >https://blessedsaccg.com/history/</a> 
         (this includes a photograph of the Zappala family)<br>
         World Guard International:
@@ -77,21 +72,30 @@ z_bios = [
         <br><i>Cambridge Chronicle</i>, 17 November 1955, 16 December 1965, April 11, 1968.<br>
         <i>The Boston Globe</i>, July 18, 2010.
 `,
+categories: ["Community Leader"],
+authors: "Sarah Boyle",
+dateCreated: "prior to 2009",
+editors:"Anthony Beckwith",
+dateEdited: "11.30.2026",
+mostRecentEditNotes:"added quote from Zappala",
+
         photos: ["images_bios/zappala_dolores.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "11.30.2026",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes:"added quote from Zappala",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization:  false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors:"Anthony Beckwith",
-        authors: "Sarah Boyle",
-        categories: ["Community Leader"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
 ]
 
 

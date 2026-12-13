@@ -1,20 +1,16 @@
 f_bios = [
     {
-        carouselMember: true,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Fleischmann",
-        firstName: "Susan",
-        middleName: "",
-        familyName: "",
+lastName: "Fleischmann",
+firstName: "Susan",
+middleName: "",
+familyName: "",
+title: `Exec. Dir. of Cambridge Community Television, photographer`,
 
-        title: `Exec. Dir. of Cambridge Community Television, photographer`,
         birthDate: "00.00.1955",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Susan 
             Fleischmann is a photographer who has worked on behalf of community-based media 
@@ -44,8 +40,7 @@ f_bios = [
             photography and more recently as Person of the Year from TAB Community Newspaper 
             in 1998. The Cambridge Lavender Alliance awarded her a Community Recognition 
             Award in 2003, and CCTV recognized her with an award in 2008. `,
-        otherNotes: "",
-        references: ` Personal information, biographical information 
+references: ` Personal information, biographical information 
             in Susan Fleischmann, &#8220;TV Station: How To Create An Award-Winning Public 
             Access Station&#8221;.<br> 
             <i>Be the Media</i>, online book:
@@ -53,37 +48,42 @@ f_bios = [
 
             Photo by Sean Effel. <br>
             Used with permission of Susan Fleischmann.`,
-        photos: ["images_bios/Fleischmann_small.jpg"],
-        photoTitles: [],
-        dateCreated: "00.00.2018",
-        dateEdited: "",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Activist", "Teacher/Educator"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: true,
-        lastName: "Focus Counseling and Consultation, Inc.",
-        firstName: "",
-        middleName: "",
-        familyName: "",
+categories: ["Activist", "Teacher/Educator"],
+authors: "CWHP volunteers",
+dateCreated: "00.00.2018",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Feminist therapy collective<br>1973-2013`,
+        photos: ["images_bios/Fleischmann_small.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Focus Counseling and Consultation, Inc.",
+firstName: "",
+middleName: "",
+familyName: "",
+title: `Feminist therapy collective<br>1973-2013`,
+
         birthDate: "",
-        birthLocation: "",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Focus Counseling for Women and Their Friends, founded by Bonnie Engelhardt, Sarah Greenberg, Beverly Sclar, and 
             Libby Zimmerman at 186 and 186 1/2 Hampshire Street, started with a mission to offer a feminist approach for clients 
@@ -113,46 +113,50 @@ f_bios = [
             
           
   `,
-        otherNotes: "",
-        references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
+references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
         <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
         <br>Ad listing:<i>The Cambridge Chronicle</i>, 21 March 1974.<br>
         Photo of building: Cambridge Historical Commission archives.
 `,
+categories: ["Business or Service Provider (Women-Owned, Feminist)"],
+authors: "Kimm Topping",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/focus1.png", "images_bios/focus.png"],
-        photoTitles: [
+photoTitles: [
             "186 Hampshire Street in the late 1970s",
             "Listing in 1974 Cambridge Chronicle",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: ["4"],
-        photoHeights: ["250", "550"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Kimm Topping",
-        categories: ["Business or Service Provider (Women-Owned, Feminist)"],
-    },
-    {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Friedler",
-        firstName: "Gladys",
-        middleName: "",
-        familyName: "",
+photoHeights: ["250", "550"],
 
-        title: `Developmental pharmacologist`,
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: true,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["4"]
+},
+    {
+lastName: "Friedler",
+firstName: "Gladys",
+middleName: "",
+familyName: "",
+title: `Developmental pharmacologist`,
+
         birthDate: "09.07.1926",
-        birthLocation: "Lewiston, Maine",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Lewiston, Maine",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
   Gladys Friedler, called &#8220;Gaby&#8221; by 
       her friends, was born in Lewiston, Maine to Anna and Max Herman Friedler. After 
@@ -191,8 +195,7 @@ f_bios = [
       and Woods Hole. She has been politically active in the life of Cambridge
       throughout
       her residency in the city.`,
-        otherNotes: "",
-        references: ` Karma Kitaj <i>Women Who Could . . . and Did: 
+references: ` Karma Kitaj <i>Women Who Could . . . and Did: 
       Lives of 26 Exemplary Artists and Scientists</i>. (2002).<br>
       Cynthia R. Daniels, &#8221;Between Fathers and Fetuses: The Social Construction of Male Reproduction 
       and the Politics of Fetal Harm.&#8221; Signs, Vol. 22, No. 3 (Spring, 1997),
@@ -203,38 +206,43 @@ f_bios = [
       Men: The Science and Politics of Male Reproduction</i>. New York (2006).<br>
       Woods Hole Museum profile:<br>
       <a class='indent' href="https://woodsholemuseum.org/WHHWomen/GladysFriedler.html">https://woodsholemuseum.org/WHHWomen/GladysFriedler.html</a>`,
+categories: ["Scientist"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "04.11.2025",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/Friedler_Gaby.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.11.2025",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/Friedler_Gaby.jpg",
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact:
             "Friedler sang <b>folk songs in the cafés of Cambridge</b> in the late 1950s before becoming a developmental pharmacologist",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Scientist"],
-    },
+funFactImage: "images_bios/Friedler_Gaby.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
     {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Frye",
-        firstName: "Mary",
-        middleName: "Hamilton",
-        familyName: "",
+lastName: "Frye",
+firstName: "Mary",
+middleName: "Hamilton",
+familyName: "",
+title: `Artist`,
 
-        title: `Artist`,
         birthDate: "04.18.1890",
-        birthLocation: "Salem, Massachusetts",
-        deathDate: "05.18.1951",
-        deathLocation: "Brookline, Massachusetts",
+birthLocation: "Salem, Massachusetts",
+deathDate: "05.18.1951",
+deathLocation: "Brookline, Massachusetts",
+
         narrative: `
  Mary 
     Hamilton Frye was born in Salem, Massachusetts on April 18, 1890 to Nathan Frye and 
@@ -273,48 +281,52 @@ f_bios = [
     cancer at the age of 61 on May 18, 1951 and is buried in Sleepy Hollow Cemetery 
     in Concord.
   `,
-        otherNotes: "",
-        references: ` 
+references: ` 
     Nomination by Robin Hein<br>Source: Cambridge newspapers.<br>
     Image from picyrl.com:<br>
      <a class='indent' href="https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d">https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d</a>
     <br><i>The Boston Globe</i>, Jun 17, 1921, page 11.
         <br><i>The Houston Post</i>  Dec 07, 1913, page 56.
     `,
+categories: ["Artist"],
+authors: "Robin Hein",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "01.11.2026",
+mostRecentEditNotes: "added 1913 Houston Post quote about Frye",
+
         photos: ["images_bios/frye.jpg", "images_bios/frye2.png"],
-        photoTitles: [
+photoTitles: [
             "Illustration from The Adventures of Nils by Mary Hamilton Frye, page 154",
             "The Boston Globe, June 1921",
         ],
-        dateCreated: "prior to 2009",
-        dateEdited: "01.11.2026",
-        photoPos: [],
-        photoHeights: ["", "580"],
-        mostRecentEditNotes: "added 1913 Houston Post quote about Frye",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "Robin Hein",
-        categories: ["Artist"],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Fuller",
-        firstName: "Margaret",
-        middleName: "",
-        familyName: "",
+photoHeights: ["", "580"],
 
-        title: `Author, feminist, transcendentalist<br>`,
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Fuller",
+firstName: "Margaret",
+middleName: "",
+familyName: "",
+title: `Author, feminist, transcendentalist<br>`,
+
         birthDate: "05.23.1810",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "07.19.1850",
-        deathLocation: "Fire Island, New York",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "07.19.1850",
+deathLocation: "Fire Island, New York",
+
         narrative: `
     Born to Timothy and Margaret (Crane) Fuller in 
     1810, Sarah Margaret Fuller grew up in Cambridge. She also went by the name Marchesa Margaret F. Ossoli. Her father gave her a very 
@@ -363,8 +375,7 @@ In
     settlement house in 1902. The Margaret Fuller Neighborhood House is still actively 
     serving the local community today, assisting over 1,500 people each year with 
     educational, support, outreach, and community services.`,
-        otherNotes: "",
-        references: `<i>Notable American Women</i> (1607-1950) Vol 
+references: `<i>Notable American Women</i> (1607-1950) Vol 
     I.
     <br>Robert N Hudspeth, <i>The Letters of Margaret Fuller </i>Vol 1-V (1988).<br>
     Margaret Fuller Neighborhood House website:<br> 
@@ -373,37 +384,42 @@ In
      Image from wikipedia.com:<br>
       <a class='indent' href="https://en.wikipedia.org/wiki/Margaret_Fuller" >https://en.wikipedia.org/wiki/Margaret_Fuller</a>
   `,
-        photos: ["images_bios/margaret_fuller.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
-        photoPos: [],
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Social/Philanthropic Organization", "Author"],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Franks",
-        firstName: "Goldie",
-        middleName: "Theresa",
-        familyName: "Lane",
+categories: ["Social/Philanthropic Organization", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        title: `Teacher and essayist`,
+        photos: ["images_bios/margaret_fuller.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: []
+},
+    {
+lastName: "Franks",
+firstName: "Goldie",
+middleName: "Theresa",
+familyName: "Lane",
+title: `Teacher and essayist`,
+
         birthDate: "00.00.1882",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "03.21.1916",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "03.21.1916",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
     
         Goldie Lane grew up at 189 Windsor Street in Cambridge, the daughter of William Lane
@@ -442,8 +458,7 @@ In
          Her death was attributed to "heart trouble." The couple had been living at 99 Howard Street at the time. The CWHP could 
         not find a photograph of Goldie, but have included one of her daughter Elsie May Franks.
     `,
-        otherNotes: "",
-        references: `
+references: `
 
         <i>The Cambridge Chronicle</i>, 5 March 1910.<br>
         <i>The Boston Globe</i>, Sep 4 1906, Oct 16, 1908, Sep 24, 1909, Mar 22, 1916.<br>
@@ -452,40 +467,45 @@ In
         <a class='indent' href="https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15">https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15</a><br>
         <i>Cambridge High and Latin School yearbook</i> 1932.
 `,
+categories: ["Teacher", "Writer"],
+authors: "Anthony Beckwith",
+dateCreated: "01.11.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/franks_sep_4_1906.png", "images_bios/franks.png"],
-        photoTitles: [
+photoTitles: [
             "Boton Globe, Sept. 4, 1906",
             "Goldie Franks' daughter Elsie May Franks, CHLS Yearbook, 1932",
         ],
-        dateCreated: "01.11.2026",
-        dateEdited: "",
-        photoPos: ["1"],
-        photoHeights: ["160"],
-        mostRecentEditNotes: "",
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Teacher", "Writer"],
-    },
-    {
-        carouselMember: true,
-        addressFound: false,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Fenton",
-        firstName: "Elizabeth",
-        middleName: "",
-        familyName: "",
+photoHeights: ["160"],
 
-        title: `Poet, astrologer, activist`,
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
+        funFact: "",
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: ["1"]
+},
+    {
+lastName: "Fenton",
+firstName: "Elizabeth",
+middleName: "",
+familyName: "",
+title: `Poet, astrologer, activist`,
+
         birthDate: "06.22.1943",
-        birthLocation: "New York, New York",
-        deathDate: "06.22.2021",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "New York, New York",
+deathDate: "06.22.2021",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Elizabeth Fenton grew up in Minneapolis, Minnesota, but by 1972 had settled in Cambridge, where she 
             remained for the next 50 years.<br><br>
@@ -516,8 +536,7 @@ In
          
          
     `,
-        otherNotes: "",
-        references: `
+references: `
         <i>The Boston Phoenix</i>, June 19, 1973.<br>
         <i>The Boston Globe</i>, Feb. 19, 1976, Oct 16, 1980,  April 27, 1991,  Sep 07, 1997.<br>
         <i>The Cambridge Chronicle</i>, 11 January 1973, 19 February 1976.<Br>
@@ -533,22 +552,31 @@ In
         
 
 `,
+categories: ["Poet", "Astrologer"],
+authors: "Anthony Beckwith",
+dateCreated: "10.30.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/fenton.png", "images_bios/fenton_cover.png"],
-        photoTitles: [
+photoTitles: [
             "Source: back cover of <i>Public Testimony</i>, photo by Patricia Walsh",
             "Source: Cambridge Public Library",
         ],
-        dateCreated: "10.30.2026",
-        dateEdited: "",
-        photoPos: [""],
-        photoHeights: [""],
-        mostRecentEditNotes: "",
+photoHeights: [""],
+
+        carouselMember: true,
+addressFound: false,
+workInProgress: false,
+organization: false,
+poc: true,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Poet", "Astrologer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: "",
+photoPos: [""]
+},
 ];

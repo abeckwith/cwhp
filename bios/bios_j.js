@@ -1,20 +1,16 @@
 j_bios = [
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: true,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Jacobs",
-        firstName: "Harriet",
-        middleName: "A.",
-        familyName: "",
+lastName: "Jacobs",
+firstName: "Harriet",
+middleName: "A.",
+familyName: "",
+title: `Abolitionist, escaped slave`,
 
-        title: `Abolitionist, escaped slave`,
         birthDate: "ca.1813",
-        birthLocation: "Edenton, North Carolina",
-        deathDate: "03.07.1897",
-        deathLocation: "Washington, DC",
+birthLocation: "Edenton, North Carolina",
+deathDate: "03.07.1897",
+deathLocation: "Washington, DC",
+
         narrative: `
             Born into slavery in North Carolina, to Deliah
             Horniblow and Daniel Jacobs. She and her brother John were orphaned at a young
@@ -53,8 +49,7 @@ j_bios = [
             her
             life. She is buried in Mount Auburn Cemetery.
             `,
-        otherNotes: "",
-        references: ` <i>Incidents in the Life of a Slave Girl, Written
+references: ` <i>Incidents in the Life of a Slave Girl, Written
                 by
                 Herself </i>(London 1861) reprinted as <i>Harriet Jacobs, Incidents in the
                 Life of a
@@ -67,46 +62,49 @@ j_bios = [
             <a class='indent' href="https://en.wikipedia.org/wiki/Harriet_Jacobs" >https://en.wikipedia.org/wiki/Harriet_Jacobs</a>
         <br><i>Cambridge City Directory</i>, 1872.
             `,
-        photos: ["images_bios/harriet_jacobs.jpg"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.05.2025",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/harriet_jacobs.jpg",
-        funFact:
-            "Jacobs lived in Cambridge after the Civil War, but <b>for seven years, she lived hidden from her enslavers in an " +
-            "attic</b> in North Carolina, reading, writing, and sewing, before fleeing in 1842 to New York City and freedom",
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [
+categories: [
             "Reformer",
             "Suffragists/Suffrage Group",
             "Abolitionist",
             "Refugee",
         ],
-    },
-    {
-        carouselMember: false,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Jacobs",
-        firstName: "Sarah",
-        middleName: "Sprague",
-        familyName: "",
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.05.2025",
+mostRecentEditNotes: "",
 
-        title: `Politician,
+        photos: ["images_bios/harriet_jacobs.jpg"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: true,
+
+        funFact:
+            "Jacobs lived in Cambridge after the Civil War, but <b>for seven years, she lived hidden from her enslavers in an " +
+            "attic</b> in North Carolina, reading, writing, and sewing, before fleeing in 1842 to New York City and freedom",
+funFactImage: "images_bios/harriet_jacobs.jpg",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Jacobs",
+firstName: "Sarah",
+middleName: "Sprague",
+familyName: "",
+title: `Politician,
                 teacher, author, poet, copy editor`,
+
         birthDate: "03.17.1813",
-        birthLocation: "Cranston, Rhode Island",
-        deathDate: "05.14.1902",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Cranston, Rhode Island",
+deathDate: "05.14.1902",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Born in Cranston, Rhode Island, Sarah Sprague
             Jacobs was the eldest child of the Reverend Bela Jacobs and Sarah (&#8220;Sally&#8221;)
@@ -160,8 +158,7 @@ j_bios = [
             
             <br><br>She died at home on 14 May 1902 age 89 years and was buried at Mount
             Auburn Cemetery. `,
-        otherNotes: "",
-        references: `<i>Virtual American Biographies</i> <br>
+references: `<i>Virtual American Biographies</i> <br>
        http://www.famousamericans.net/sarahspraguejacobs (no longer available)<br>
             <i>Appleton's Encylcopedia of American Biography</i> (1888)
             <br><i>Cambridge
@@ -170,37 +167,41 @@ j_bios = [
             Federal Census.<br>Prefaces to
             the <i>Proprietors Records </i>and <i>Records of the Town of Cambridge.</i>.
         `,
+categories: ["Teacher/Educator", "Political Leader", "Poet", "Author"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: [""],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: false,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFactYear: "1879",
-        firstFact: "First woman elected to the Cambridge School Committee, along with Phebe Kendall",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Teacher/Educator", "Political Leader", "Poet", "Author"],
-    },
+funFactImage: "",
+firstFact: "First woman elected to the Cambridge School Committee, along with Phebe Kendall",
+firstFactYear: "1879",
+otherNotes: ""
+},
     {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Johnson",
-        firstName: "Grace",
-        middleName: "Allen",
-        familyName: "Fitch",
+lastName: "Johnson",
+firstName: "Grace",
+middleName: "Allen",
+familyName: "Fitch",
+title: `Social activist, suffragist, political leader`,
 
-        title: `Social activist, suffragist, political leader`,
         birthDate: "09.29.1871",
-        birthLocation: "Maples, Indiana",
-        deathDate: "01.17.1952",
-        deathLocation: "Cambridge, Massachusetts",
+birthLocation: "Maples, Indiana",
+deathDate: "01.17.1952",
+deathLocation: "Cambridge, Massachusetts",
+
         narrative: `
             Grace Allen Fitch was born in Indiana to Elizabeth
             Harriet (Bennett) and Appleton Howe Fitch who were from New England. Grace Fitch's
@@ -253,8 +254,7 @@ j_bios = [
             <br><br>In 1940, she represented Massachusetts before the Woman's
             Centennial Congress and after the Second World War, she supported the United
             Nations.`,
-        otherNotes: "",
-        references: ` Grace A Johnson papers, Schlesinger Library, Radcliffe
+references: ` Grace A Johnson papers, Schlesinger Library, Radcliffe
             Institute. <br>http://oasis.lib.harvard.edu/oasis/deliver/~sch01027 (no longer available)<br>
         
             <i>Cambridge City Directory</i>, 1896.
@@ -262,45 +262,48 @@ j_bios = [
             <i>The Cambridge Tribune</i>,  6 November 1915.
 
         `,
-        photos: ["images_bios/grace_johnson.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "04.08.2025",
-
-        photoHeights: [],
-        mostRecentEditNotes: "",
-        funFactImage: "images_bios/grace_johnson.png",
-        funFact:
-            "A member of the Massachusetts, as well as the National, Women's Suffrage Associations, " +
-            'Johnson wrote a <b>1915 letter to the Cambridge Tribune</b>, arguing:<br><i> "Though woman suffrage is delayed in Massachusetts, ' +
-            'it is surely coming. Justice demands it. The spirit of the century claims the help of women in the government."</i>',
-
-        firstFact: "",
-        firstFactYear: "",
-        editors: "Anthony Beckwith",
-        authors: "CWHP volunteers",
-        categories: [
+categories: [
             "Activist",
             "Political Leader",
             "Suffragists/Suffrage Group",
         ],
-    },
-    {
-        carouselMember: true,
-        addressFound: true,
-        poc: false,
-        workInProgress: false, //true when don't want online yet
-        organization: false,
-        lastName: "Jones",
-        firstName: "Alice",
-        middleName: "",
-        familyName: "Palache",
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "Anthony Beckwith",
+dateEdited: "04.08.2025",
+mostRecentEditNotes: "",
 
-        title: `Bank vice president, birth control advocate`,
+        photos: ["images_bios/grace_johnson.png"],
+photoTitles: [],
+photoHeights: [],
+
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
+        funFact:
+            "A member of the Massachusetts, as well as the National, Women's Suffrage Associations, " +
+            'Johnson wrote a <b>1915 letter to the Cambridge Tribune</b>, arguing:<br><i> "Though woman suffrage is delayed in Massachusetts, ' +
+            'it is surely coming. Justice demands it. The spirit of the century claims the help of women in the government."</i>',
+funFactImage: "images_bios/grace_johnson.png",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
+    {
+lastName: "Jones",
+firstName: "Alice",
+middleName: "",
+familyName: "Palache",
+title: `Bank vice president, birth control advocate`,
+
         birthDate: "04.12.1907",
-        birthLocation: "Cambridge, Massachusetts",
-        deathDate: "06.12.1989",
-        deathLocation: "Mount Kisco, New York",
+birthLocation: "Cambridge, Massachusetts",
+deathDate: "06.12.1989",
+deathLocation: "Mount Kisco, New York",
+
         narrative: `
             Alice (Palache) Jones, daughter of Charles Palache
             and Helen (Markham) Palache, was born in Cambridge, Massachusetts, on April
@@ -334,8 +337,7 @@ j_bios = [
             the North Salem Planning Board. She also served on the Bryn Mawr College board
             of directors from 1951. Some of her correspondence and information about her
             early life is in the Schlesinger Library in the Palache family papers.`,
-        otherNotes: "",
-        references: `
+references: `
             Palache family papers, Schlesinger Library, finding guide.<br>
             &#8220;A P. Jones&#8221; <i>New York Times</i> obituary June 13, 1989.<br>
             Photograph of Alice Palache and Katharine Hepburn at Bryn Mawr in the 1920s,
@@ -343,37 +345,41 @@ j_bios = [
             <br>Image from <a href="https://en.wikipedia.org/wiki/Alice_Palache_Jones" >https://en.wikipedia.org/wiki/Alice_Palache_Jones</a>
         <br><i>Cambridge City Directory</i>, 1950.
             `,
+categories: ["Businesswoman"],
+authors: "CWHP volunteers",
+dateCreated: "prior to 2009",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
+
         photos: ["images_bios/AlicePalache.png"],
-        photoTitles: [],
-        dateCreated: "prior to 2009",
-        dateEdited: "",
+photoTitles: [],
+photoHeights: [],
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        carouselMember: true,
+addressFound: true,
+workInProgress: false,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "CWHP volunteers",
-        categories: ["Businesswoman"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
     {
-        carouselMember: false,
-        addressFound: false,
-        poc: false,
-        workInProgress: true,
-        organization: false,
-        lastName: "Jen",
-        firstName: "Lillian",
-        middleName: "Gish",
-        familyName: "",
+lastName: "Jen",
+firstName: "Lillian",
+middleName: "Gish",
+familyName: "",
+title: `Author`,
 
-        title: `Author`,
         birthDate: "00.00.1955",
-        birthLocation: "Long Island, New York",
-        deathDate: "",
-        deathLocation: "",
+birthLocation: "Long Island, New York",
+deathDate: "",
+deathLocation: "",
+
         narrative: `
             Lillian "Gish" Jen has written more than 20 novels as well as two non-fiction works focused on comparing 
             Eastern and Western cultures. She has also published articles in the <i>New York Times, The New Yorker</i>, 
@@ -390,8 +396,7 @@ j_bios = [
             If you are intested in helping to tell the stories of Cambridge women like Gish Jen , <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        otherNotes: "",
-        references: `
+references: `
         <i>The Cambridge Chronicle</i>, Volume 167, Number 44, 29 August 2013<br><Br>
         Wikipedia page:
         <Br><a class="indent" href="https://en.wikipedia.org/wiki/Gish_Jen">https://en.wikipedia.org/wiki/Gish_Jen</a>
@@ -401,19 +406,27 @@ j_bios = [
     
 
             `,
-        photos: ["images_bios/gishjen.jpg"],
-        photoTitles: ["Source: wikipedia"],
-        dateCreated: "10.13.2026",
-        dateEdited: "",
+categories: ["Writer"],
+authors: "Anthony Beckwith",
+dateCreated: "10.13.2026",
+editors: "",
+dateEdited: "",
+mostRecentEditNotes: "",
 
-        photoHeights: [],
-        mostRecentEditNotes: "",
+        photos: ["images_bios/gishjen.jpg"],
+photoTitles: ["Source: wikipedia"],
+photoHeights: [],
+
+        carouselMember: false,
+addressFound: false,
+workInProgress: true,
+organization: false,
+poc: false,
+
         funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        editors: "",
-        authors: "Anthony Beckwith",
-        categories: ["Writer"],
-    },
+funFactImage: "",
+firstFact: "",
+firstFactYear: "",
+otherNotes: ""
+},
 ];
