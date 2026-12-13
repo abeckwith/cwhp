@@ -50,7 +50,7 @@ u_bios = [
         mostRecentEditNotes:"",
         funFact: "",
         funFactImage: "",
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors: "",
         authors: "Anthony Beckwith",

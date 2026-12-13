@@ -86,7 +86,7 @@ z_bios = [
         mostRecentEditNotes:"added quote from Zappala",
         funFact: "",
         funFactImage: "",
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors:"Anthony Beckwith",
         authors: "Sarah Boyle",

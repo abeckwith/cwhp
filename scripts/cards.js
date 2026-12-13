@@ -36,7 +36,7 @@ function getCards() {
 function getFirstsCards() {
     all_bios.forEach((bioLtr) => {
         bioLtr.forEach((bio) => {
-            if (bio.first.trim() !== "" && bio.first !== undefined) {
+            if (bio.firstFact.trim() !== "" && bio.firstFact !== undefined) {
                 n = bio.firstName + " " + bio.lastName;
                 l =
                     "bios.html?last=" +
@@ -49,7 +49,7 @@ function getFirstsCards() {
                 j = {
                     name: n,
                     link: l,
-                    description: bio.first,
+                    description: bio.firstFact,
                     year: bio.firstYear,
                 };
                 firstsCards.push(j);

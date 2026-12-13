@@ -120,7 +120,7 @@ OR:
 `funFactImage:`
 - the name of the image that will be included - just take from one from the "photos:" field
 
-`first:`
+`firstFact:`
 - if applicable, a short description (sentence fragment) of what the "first" is
 
 EXAMPLE: "First woman principal in Massachusetts"

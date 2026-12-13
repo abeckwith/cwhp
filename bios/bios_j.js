@@ -79,7 +79,7 @@ j_bios = [
             "Jacobs lived in Cambridge after the Civil War, but <b>for seven years, she lived hidden from her enslavers in an " +
             "attic</b> in North Carolina, reading, writing, and sewing, before fleeing in 1842 to New York City and freedom",
 
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors: "Anthony Beckwith",
         authors: "CWHP volunteers",
@@ -180,7 +180,7 @@ j_bios = [
         funFact: "",
         funFactImage: "",
         firstYear: "1879",
-        first: "First woman elected to the Cambridge School Committee, along with Phebe Kendall",
+        firstFact: "First woman elected to the Cambridge School Committee, along with Phebe Kendall",
         editors: "",
         authors: "CWHP volunteers",
         categories: ["Teacher/Educator", "Political Leader", "Poet", "Author"],
@@ -275,7 +275,7 @@ j_bios = [
             'Johnson wrote a <b>1915 letter to the Cambridge Tribune</b>, arguing:<br><i> "Though woman suffrage is delayed in Massachusetts, ' +
             'it is surely coming. Justice demands it. The spirit of the century claims the help of women in the government."</i>',
 
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors: "Anthony Beckwith",
         authors: "CWHP volunteers",
@@ -352,7 +352,7 @@ j_bios = [
         mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors: "",
         authors: "CWHP volunteers",
@@ -410,7 +410,7 @@ j_bios = [
         mostRecentEditNotes: "",
         funFact: "",
         funFactImage: "",
-        first: "",
+        firstFact: "",
         firstYear: "",
         editors: "",
         authors: "Anthony Beckwith",

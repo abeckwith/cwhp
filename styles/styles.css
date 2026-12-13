@@ -413,7 +413,7 @@ td > a {
     background-color: white; /*rgb(250, 235, 223);*/
 }
 
-.first {
+.firstFact {
     display: flex;
     flex-direction: column;
     max-width: 900px;
