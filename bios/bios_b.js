@@ -1519,7 +1519,7 @@ b_bios = [
         firstName: "",
         middleName: "",
         familyName: "",
-        title: `Documented the lives of Black Women in America<br>1976 - 1981`,
+        title: `Documented the lives of Black Women in America`,
         
         birthDate: "",
         birthLocation: "",
@@ -1532,9 +1532,9 @@ b_bios = [
             Beginning in the 1970s in Cambridge, oral histories became a community organizing
             tool.
             
-            The Black Women&rsquo;s Oral History Project, like the <a href="https://cwhp.cambridgema.gov/bios.html?last=OralHistoryCenter&middle=&first=">Oral History Center</a>, highlighted the importance of
+            The Black Women&rsquo;s Oral History Project (1976-1981), like the <a href="https://cwhp.cambridgema.gov/bios.html?last=OralHistoryCenter&middle=&first=">Oral History Center</a>, highlighted the importance of
             communicating across identities and documenting everyday people. The Black Women&rsquo;s Oral History
-            Project included interviews with 72 African American women from Cambridge.
+            Project included interviews with 72 African American women.
             
             <br><br>
             
@@ -3948,7 +3948,7 @@ b_bios = [
             `,
         
         references: `
-        <i>The Cambridge Chronicle</i>, 8 February 1919 (Dentist advertisement)<br><Br>
+        <i>The Cambridge Chronicle</i>, 8 February 1919.<br><Br>
 
         Psi Omega:<br>
 
