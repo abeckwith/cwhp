@@ -1,16 +1,16 @@
 k_bios = [
     {
-lastName: "Kendall",
-firstName: "Phebe",
-middleName: "",
-familyName: "Mitchell",
-title: `School committee member,
+        lastName: "Kendall",
+        firstName: "Phebe",
+        middleName: "",
+        familyName: "Mitchell",
+        title: `School committee member,
                 biographer`,
 
         birthDate: "02.23.1828",
-birthLocation: "Nantucket, Massachusetts",
-deathDate: "06.04.1907",
-deathLocation: "Belmont, Massachusetts",
+        birthLocation: "Nantucket, Massachusetts",
+        deathDate: "06.04.1907",
+        deathLocation: "Belmont, Massachusetts",
 
         narrative: `Phebe Mitchell and her sister Maria were largely educated by their father,
             William Mitchell, a teacher, banker, and amateur astronomer. Phebe married Joshua
@@ -59,40 +59,41 @@ deathLocation: "Belmont, Massachusetts",
             online archives.<br>
             Image from Cambridge Historical Commission archives.
         `,
-categories: ["Political Leader", "Writer"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "04.06.2025",
-mostRecentEditNotes: "",
+        categories: ["Political Leader", "Writer"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.06.2025",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/phebe_mitchell.png"],
-photoTitles: [],
-photoHeights: [],
+        photoTitles: [],
+        photoHeights: [],
 
         carouselMember: false,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "First woman elected to the Cambridge School Committee, along with Sarah Jacobs",
-firstFactYear: "1879",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact:
+            "First woman elected to the Cambridge School Committee, along with Sarah Jacobs",
+        firstFactYear: "1879",
+        otherNotes: "",
+    },
     {
-lastName: "Kistiakowsky",
-firstName: "Vera",
-middleName: "",
-familyName: "",
-title: `Physicist`,
+        lastName: "Kistiakowsky",
+        firstName: "Vera",
+        middleName: "",
+        familyName: "",
+        title: `Physicist`,
 
         birthDate: "09.09.1928",
-birthLocation: "Princeton, New Jersey",
-deathDate: "12.11.2021",
-deathLocation: "Providence, Rhode Island",
+        birthLocation: "Princeton, New Jersey",
+        deathDate: "12.11.2021",
+        deathLocation: "Providence, Rhode Island",
 
         narrative: `
             The daughter of the renowned physicist George
@@ -143,40 +144,40 @@ deathLocation: "Providence, Rhode Island",
                 <br>
                 Image from <a href="https://en.wikipedia.org/wiki/Vera_Kistiakowsky" >https://en.wikipedia.org/wiki/Vera_Kistiakowsky</a>
         `,
-categories: ["Scientist"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "04.05.2025",
-mostRecentEditNotes: "",
+        categories: ["Scientist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.05.2025",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/Vera_K.jpg"],
-photoTitles: [],
-photoHeights: [],
+        photoTitles: [],
+        photoHeights: [],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Kennedy",
-firstName: "Boomer",
-middleName: "Patricia",
-familyName: "",
-title: `Entrepreneur, car repair shop owner`,
+        lastName: "Kennedy",
+        firstName: "Boomer",
+        middleName: "Patricia",
+        familyName: "",
+        title: `Entrepreneur, car repair shop owner`,
 
         birthDate: "12.01.1956",
-birthLocation: "Westport, Connecticut",
-deathDate: "06.10.2024",
-deathLocation: "Troy, New Hampshire",
+        birthLocation: "Westport, Connecticut",
+        deathDate: "06.10.2024",
+        deathLocation: "Troy, New Hampshire",
 
         narrative: `
             
@@ -260,50 +261,60 @@ deathLocation: "Troy, New Hampshire",
 
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
             `,
-categories: ["Businesswoman", "Auto mechanic"],
-authors: "Anthony Beckwith",
-dateCreated: "02.28.2026",
-editors: "Anthony Beckwith",
-dateEdited: "12.09.2026",
-mostRecentEditNotes: "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
+        categories: ["Businesswoman", "Auto mechanic"],
+        authors: "Anthony Beckwith",
+        dateCreated: "02.28.2026",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.09.2026",
+        mostRecentEditNotes:
+            "Added two new images from the Schlesinger Library, Harvard Radcliffe Institute'",
 
-        photos: ["images_bios/boomer.jpg", "images_bios/boomer2.png", "images_bios/boomer3.png"],
-photoTitles: ['Source: Schlesinger Library, Harvard Radcliffe Institute', 'Source: Schlesinger Library, Harvard Radcliffe Institute','Source: Schlesinger Library, Harvard Radcliffe Institute'],
-photoHeights: [],
+        photos: [
+            "images_bios/boomer.jpg",
+            "images_bios/boomer2.png",
+            "images_bios/boomer3.png",
+        ],
+        photoTitles: [
+            "Source: Schlesinger Library, Harvard Radcliffe Institute",
+            "Source: Schlesinger Library, Harvard Radcliffe Institute",
+            "Source: Schlesinger Library, Harvard Radcliffe Institute",
+        ],
+        photoHeights: [],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: `
         Kennedy worked as a waitress, chamber maid, store detective, farm worker, social worker, and watchband maker 
         before <b>founding a groundbreaking women-owned auto mechanics shop</b> in Cambridge in the mid-1980s.
     `,
-funFactImage: "images_bios/boomer.jpg",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
-     {
-lastName: "Klein",
-firstName: "Leslee",
-middleName: "",
-familyName: "",
-title: `Legal services advocate`,
+        funFactImage: "images_bios/boomer.jpg",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
+    {
+        lastName: "Klein",
+        firstName: "Leslee",
+        middleName: "",
+        familyName: "",
+        title: `Legal services advocate`,
 
         birthDate: "07.03.1948",
-birthLocation: "New York, New York",
-deathDate: "11.01.2026",
-deathLocation: "Boston, Massachusetts",
+        birthLocation: "New York, New York",
+        deathDate: "11.01.2026",
+        deathLocation: "Boston, Massachusetts",
 
         narrative: `
             
             
-        In 1970, Leslee Klein moved from New York City to Cambridge, where she became in invovled in helping those in need access
+        After growing up in New York City and attending the High School of Music and Art (the top Arts school in the city) and then SUNY-Albany, 
+        Leslee Klein moved to Cambridge in 1970, where she became in invovled in helping those in need access
          legal services. She served as the executive director of the Association of Neighborhood Law Clinics, deputy directory of
-          Mass. Correctional Legal Services Corporation, and executive director of the Cambridgeport Problem Center. Through these
+          Massachusetts Correctional Legal Services Corporation, and executive director of the Cambridgeport Problem Center. Through these
            organizations, Klein helped provide support for tenants' rights, legal services for incarcerated people, and immigration
             and pyshcological services. She was  also a board member of the Boston Bar Association and the Massachusetts Bar 
             Association.<Br><Br>
@@ -313,10 +324,7 @@ deathLocation: "Boston, Massachusetts",
         people who pay private attorneys.” 
         </blockquote>
 
-        <i>This profile is a work in progress. To learn more about Klein, you can read her obituary, <a href="https://www.bellodeafuneralhome.com/obituaries/leslee-klein?ttm_pid=212719378&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy">here</a>.<br>
-        If 
-        you are intested in helping to tell the stories of Cambridge women like Leslee Klein, consider <a href="nominations.html">joining us as a volunteer</a>.
-        </i>`,
+      `,
 
         references: `
         Bell-O'Dea obituary:<Br>
@@ -326,27 +334,30 @@ deathLocation: "Boston, Massachusetts",
 
         <i>The Cambridge Chronicle</i>, 13 December 1979, 9 July 2003.
             `,
-categories: ["Legal services advocate"],
-authors: "Anthony Beckwith",
-dateCreated: "11.15.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Legal services advocate"],
+        authors: "Anthony Beckwith",
+        dateCreated: "11.15.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/Klein2.png", "images_bios/Klein.png"],
-photoTitles: ["Source: Bell-O'Dea 2026 obituary", "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003"],
-photoHeights: [],
+        photoTitles: [
+            "Source: Bell-O'Dea 2026 obituary",
+            "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003",
+        ],
+        photoHeights: [],
 
         carouselMember: true,
-addressFound: false,
-workInProgress: true,
-organization: false,
-poc: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: ``,
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
 ];

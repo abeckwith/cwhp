@@ -1532,7 +1532,7 @@ b_bios = [
             Beginning in the 1970s in Cambridge, oral histories became a community organizing
             tool.
             
-            The Black Women&rsquo;s Oral History Project, like the Oral History Center, highlighted the importance of
+            The Black Women&rsquo;s Oral History Project, like the <a href="https://cwhp.cambridgema.gov/bios.html?last=OralHistoryCenter&middle=&first=">Oral History Center</a>, highlighted the importance of
             communicating across identities and documenting everyday people. The Black Women&rsquo;s Oral History
             Project included interviews with 72 African American women from Cambridge.
             
@@ -1549,9 +1549,14 @@ b_bios = [
 
             `,
         
-        references: `<a
-                href="https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project" >https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project</a>
-        `,
+        references: `
+        Schlesinger Library Collection:
+        <Br>
+        <a class="indent" href="https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project">https://www.radcliffe.harvard.edu/schlesinger-library/collections/black-women-oral-history-project</a>
+       <Br>
+        Wikipedia page for BWOHP:
+        <Br><a class="indent" href="https://en.wikipedia.org/wiki/Black_Women_Oral_History_Project">https://en.wikipedia.org/wiki/Black_Women_Oral_History_Project</a>
+                `,
         categories: ["Historian/History Project"],
         authors: "CWHP volunteers",
         dateCreated: "prior to 2009",

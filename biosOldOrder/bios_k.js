@@ -316,7 +316,7 @@ k_bios = [
             
         In 1970, Leslee Klein moved from New York City to Cambridge, where she became in invovled in helping those in need access
          legal services. She served as the executive director of the Association of Neighborhood Law Clinics, deputy directory of
-          Mass. Correctional Legal Services Corporation, and executive director of the Cambridgeport Problem Center. Through these
+          Massachusetts Correctional Legal Services Corporation, and executive director of the Cambridgeport Problem Center. Through these
            organizations, Klein helped provide support for tenants' rights, legal services for incarcerated people, and immigration
             and pyshcological services. She was  also a board member of the Boston Bar Association and the Massachusetts Bar 
             Association.<Br><Br>

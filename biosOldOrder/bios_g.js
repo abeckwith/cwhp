@@ -949,7 +949,7 @@ g_bios = [
 
             Gypsy Wagon, a craft collective that operated on consignment, was led by Diane
             Walbridge, Diane Bellamy, and Karen Copeland. They periodically held craft sales at the Joy of 
-            Movement Center, at 536 Mass. Ave.<br><br>
+            Movement Center, at 536 Massachusetts Ave.<br><br>
             
             Aside from selling crafts, Gypsy Wagon offered classes
             including macram&eacute;, knitting, crochet, loom weaving, basket weaving, lampshade workshops, as well as

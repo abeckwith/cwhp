@@ -1,15 +1,15 @@
 u_bios = [
-       {
-lastName: "Ulich",
-firstName: "Elsa",
-middleName: "",
-familyName: "Br&auml;ndstr&ouml;m",
-title: `Teacher, refugee activist, nurse`,
+    {
+        lastName: "Ulich",
+        firstName: "Elsa",
+        middleName: "",
+        familyName: "Br&auml;ndstr&ouml;m",
+        title: `Teacher, refugee activist, nurse`,
 
         birthDate: "03.26.1888",
-birthLocation: "Saint Petersburg, Russia",
-deathDate: "03.04.1948",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Saint Petersburg, Russia",
+        deathDate: "03.04.1948",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
         
@@ -20,14 +20,12 @@ deathLocation: "Cambridge, Massachusetts",
           a spy. She and her husband moved 
          to Cambridge in 1934 and in 1939, she opened <A href="bios.html?last=WindowShop&middle=&first=">The Window Shop</a>, a restaurant that employed refugees from war. Ulich also
          spoke at workshops with her husband, Robert Ulich, about the plight of refugees.<Br><Br>
-           <i>This profile is a work in progress. You can learn much more about Ulich through the <a href="https://skbl.se/en/article/ElsaBrandstrom">Biographical Dictionary of Swedish Women (SKBL)</a><br> 
-           <Br>If you are intested in helping to tell the stories of Cambridge women like Elsa Ulich, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
-            a volunteer</a> </i>
+          
             `,
 
         references: `
-        <i>Cambridge City Directory</i>, 1941<Br>
-        <i>The Cambridge Chronicle</i>, 5 Jan 1939, 28 Apr 1939<Br><Br>
+        <i>Cambridge City Directory</i>, 1941.<Br>
+        <i>The Cambridge Chronicle</i>, 5 Jan 1939, 28 Apr 1939.<Br><Br>
         Biographical Dictionary of Swedish Women (SKBL):<Br>
         <a class="indent" href="https://skbl.se/en/article/ElsaBrandstrom">https://skbl.se/en/article/ElsaBrandstrom</a>
         <Br><Br>
@@ -37,27 +35,27 @@ deathLocation: "Cambridge, Massachusetts",
         Wikipedia:<Br>
         <a class="indent" href="https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m">https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m</a>
         `,
-categories: ["Teacher", "Nurse", "Activist"],
-authors: "Anthony Beckwith",
-dateCreated: "10.16.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes:"",
+        categories: ["Teacher", "Nurse", "Activist"],
+        authors: "Anthony Beckwith",
+        dateCreated: "10.16.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/ulich_elsa.jpg"],
-photoTitles: ["Source: wikipedia"],
-photoHeights: [],
+        photoTitles: ["Source: wikipedia"],
+        photoHeights: [],
 
-        carouselMember: false,
-addressFound: false,
-workInProgress: true,
-organization: false,
-poc: false,
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
-]
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
+];

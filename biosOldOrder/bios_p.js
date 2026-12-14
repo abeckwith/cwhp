@@ -713,7 +713,7 @@ p_bios = [
       Estelle Williams was born to Henry and Estella Williams in 1924. She married Leonard Archibald Paris, who was born Nova Scotia, 
       Canada, and became a WWII Army veteran.
         Paris went to Boston City Hospital's School of Nursing and decades later earned her Bachelor of Science degree from Emmanuel
-         College. She got her Nurse Practitioner certificate from Harvard Medical School and Mass. General Hospital and belonged to 
+         College. She got her Nurse Practitioner certificate from Harvard Medical School and Massachusetts General Hospital and belonged to 
          the American Nurses Association and the Nurse Practitioner Associates for Continuing Education. Paris was heavily involved 
          in the life of the City of Cambridge for all of her adult life.
         <br><Br>
@@ -1016,7 +1016,7 @@ p_bios = [
         True People Search:<br>
         <a class="indent" href="https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90">https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90</a>
         <Br>
-        Mass. Fire Departments Facebook post, March 8, 2025:<Br>
+        Massachusetts Fire Departments Facebook post, March 8, 2025:<Br>
         <a class="indent" href="https://www.facebook.com/MassDFS/posts/on-internationalwomensday-we-take-a-moment-to-recognize-ann-pastreich-who-in-198/1065144088985509/">https://www.facebook.com/MassDFS/posts/on-internationalwomensday-we-take-a-moment-to-recognize-ann-pastreich-who-in-198/1065144088985509/</a>
         <Br>
         <i>Lexington Times Magazine</i> article:<br>

@@ -1533,7 +1533,7 @@ w_bios = [
 
         <b>Ruby W. Wong</b> married Youn T. Chung and they had four children together and moved to Belmont. She later worked as a
         receptionist and 
-        volunteered at the Cambridge Senior Center on Mass. Ave. in North Cambridge. She died in 2006 at 
+        volunteered at the Cambridge Senior Center on Massachusetts Ave. in North Cambridge. She died in 2006 at 
         Mt. Auburn Hospital and at her service, the family held a Buddhist ceremony.<br><br>
 
       
@@ -1548,7 +1548,7 @@ w_bios = [
         in the 18th century...Mrs. Wing's book offers a new approach, a how-to-do-it book that involves decorating anything
          from lamps to coal scuttles."
          </blockquote>
-         Frances died in 1981 in Newton, Mass., with her funeral
+         Frances died in 1981 in Newton, Massachusetts, with her funeral
         held at St. Peter's church in Cambridge.
         <br><hr>
         Shee Wong died on April 26, 1994 at Mt. Auburn Hospital at age 89. All her children were still alive at the time,

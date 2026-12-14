@@ -447,7 +447,7 @@ c_bios = [
             Wikipedia entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Cornelia_James_Cannon" >https://en.wikipedia.org/wiki/Cornelia_James_Cannon</a>
             <br><i>Cambridge City Directory</i>, 1968.
-            <br><i>Cornelia James Cannon and the Future American Race Paperback</i>,  Maria I. Diedrich, University of Mass. Press, January, 2011.
+            <br><i>Cornelia James Cannon and the Future American Race Paperback</i>,  Maria I. Diedrich, University of Massachusetts Press, January, 2011.
         <br><i>The Cambridge Chronicle</i>, 2 December 1922, 22 December 1938.
 
 

@@ -1,15 +1,15 @@
 p_bios = [
     {
-lastName: "Parsons",
-firstName: "Emily",
-middleName: "Elizabeth",
-familyName: "",
-title: `Civil war nurse, hospital founder`,
+        lastName: "Parsons",
+        firstName: "Emily",
+        middleName: "Elizabeth",
+        familyName: "",
+        title: `Civil war nurse, hospital founder`,
 
         birthDate: "03.08.1824",
-birthLocation: "Taunton, Massachusetts",
-deathDate: "05.19.1880",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Taunton, Massachusetts",
+        deathDate: "05.19.1880",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
             Emily Parsons, the daughter of Catherine Amory
@@ -58,40 +58,40 @@ deathLocation: "Cambridge, Massachusetts",
                  <a class='indent' href="https://archive.org/details/memoiremilyeliz00parsgoog/page/n54/mode/2up">https://archive.org/details/memoiremilyeliz00parsgoog/page/n54/mode/2up</a><br>
             Image from wikipedia public domain entry for Emily Parsons.
         `,
-categories: ["Community Leader", "Nurse"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "04.22.2026",
-mostRecentEditNotes: "added quote from Parsons",
+        categories: ["Community Leader", "Nurse"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.22.2026",
+        mostRecentEditNotes: "added quote from Parsons",
 
         photos: ["images_bios/emily_Parsons.jpg"],
-photoTitles: [],
-photoHeights: [],
+        photoTitles: [],
+        photoHeights: [],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Pappenheim",
-firstName: "Yvonne",
-middleName: "",
-familyName: "Blumenthal",
-title: `Social activist`,
+        lastName: "Pappenheim",
+        firstName: "Yvonne",
+        middleName: "",
+        familyName: "Blumenthal",
+        title: `Social activist`,
 
         birthDate: "ca.1913",
-birthLocation: "New York, New York",
-deathDate: "09.08.2005",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "New York, New York",
+        deathDate: "09.08.2005",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
             Yvonne Blumenthal was raised in a wealthy Manhattan
@@ -142,40 +142,40 @@ deathLocation: "Cambridge, Massachusetts",
             <br><a class='indent' href="https://ahecinfo.org/survivors/pappenheim-fritz/">
             https://ahecinfo.org/survivors/pappenheim-fritz/</a>
         `,
-categories: ["Activist"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Activist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/Pappenheim.jpg"],
-photoTitles: ["Yvonne and Fritz Pappenheim"],
-photoHeights: [],
+        photoTitles: ["Yvonne and Fritz Pappenheim"],
+        photoHeights: [],
 
         carouselMember: false,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Payne-Gaposchkin",
-firstName: "Cecilia",
-middleName: "Helena",
-familyName: "",
-title: `Astronomer`,
+        lastName: "Payne-Gaposchkin",
+        firstName: "Cecilia",
+        middleName: "Helena",
+        familyName: "",
+        title: `Astronomer`,
 
         birthDate: "05.10.1900",
-birthLocation: "Windover, Buckinghamshire, England",
-deathDate: "12.07.1979",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Windover, Buckinghamshire, England",
+        deathDate: "12.07.1979",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
             Cecelia Helena Payne was born in England at the
@@ -222,42 +222,43 @@ deathLocation: "Cambridge, Massachusetts",
                 Image from wikipedia.com:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin" >https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin</a>
         `,
-categories: ["Scientist"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "04.07.2025",
-mostRecentEditNotes: "",
+        categories: ["Scientist"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.07.2025",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/Cecilia_Gaposchkin.jpg"],
-photoTitles: [],
-photoHeights: [],
+        photoTitles: [],
+        photoHeights: [],
 
         carouselMember: false,
-addressFound: false,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact:
             "In 1925, Payne Gaposchkin earned a Ph.D. in astronomy at Radcliffe College, the <b>first person to obtain a Ph.D. in this subject</b> from either Harvard or Radcliffe." +
             " In 1956 she was appointed Phillips Professor of Astronomy, becoming the <b>first woman to receive a tenured professorship at Harvard University.</b>",
-funFactImage: "images_bios/Cecilia_Gaposchkin_sm.jpg",
-firstFact: "First person to earn a Ph.D. in astronomy at Radcliffe College and first person to obtain a Ph.D. in astronomy from either Harvard or Radcliffe",
-firstFactYear: "1925",
-otherNotes: ""
-},
+        funFactImage: "images_bios/Cecilia_Gaposchkin_sm.jpg",
+        firstFact:
+            "First person to earn a Ph.D. in astronomy at Radcliffe College and first person to obtain a Ph.D. in astronomy from either Harvard or Radcliffe",
+        firstFactYear: "1925",
+        otherNotes: "",
+    },
     {
-lastName: "Peirce",
-firstName: "Harriet",
-middleName: "Melusina",
-familyName: "Fay",
-title: `Social scientist, writer, feminist`,
+        lastName: "Peirce",
+        firstName: "Harriet",
+        middleName: "Melusina",
+        familyName: "Fay",
+        title: `Social scientist, writer, feminist`,
 
         birthDate: "02.24.1836",
-birthLocation: "Burlington, Vermont",
-deathDate: "04.28.1923",
-deathLocation: "Watertown, Massachusetts",
+        birthLocation: "Burlington, Vermont",
+        deathDate: "04.28.1923",
+        deathLocation: "Watertown, Massachusetts",
 
         narrative: `
             Harriet Melusina Fay (she went by her first name or her nickname "Zina")
@@ -333,40 +334,40 @@ deathLocation: "Watertown, Massachusetts",
             Book image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Melusina_Fay_Peirce" >https://en.wikipedia.org/wiki/Melusina_Fay_Peirce</a>
         `,
-categories: ["Reformer", "Author"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "01.31.2026",
-mostRecentEditNotes: "added image and quote from 1981 Chronicle",
+        categories: ["Reformer", "Author"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "01.31.2026",
+        mostRecentEditNotes: "added image and quote from 1981 Chronicle",
 
         photos: ["images_bios/peirce_melusina.jpeg", "images_bios/peirce.png"],
-photoTitles: [],
-photoHeights: [],
+        photoTitles: [],
+        photoHeights: [],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Piltch",
-firstName: "Sylvia",
-middleName: "Rosslyn",
-familyName: "",
-title: `Physical therapist, community advocate, and volunteer`,
+        lastName: "Piltch",
+        firstName: "Sylvia",
+        middleName: "Rosslyn",
+        familyName: "",
+        title: `Physical therapist, community advocate, and volunteer`,
 
         birthDate: "03.08.1925",
-birthLocation: "Cambridge, Massachusetts",
-deathDate: "11.15.2015",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Cambridge, Massachusetts",
+        deathDate: "11.15.2015",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
  
@@ -442,43 +443,43 @@ deathLocation: "Cambridge, Massachusetts",
             <i>Boston Herald American's Cambridge Rambler</i>, 24 September 1977.
 
         `,
-categories: ["Physical Therapist ", "Volunteer"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "01.30.2026",
-mostRecentEditNotes: "added 1977 Chronicle quote",
+        categories: ["Physical Therapist ", "Volunteer"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "01.30.2026",
+        mostRecentEditNotes: "added 1977 Chronicle quote",
 
         photos: ["images_bios/piltch.jpeg"],
-photoTitles: [""],
-photoHeights: ["200"],
+        photoTitles: [""],
+        photoHeights: ["200"],
 
         carouselMember: false,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact:
             "During World War II, Piltch became and <b>air raid warden</b> and while attending " +
             "Boston University's Sargent College for Physical Therapy, she joined the USO, <b>entertaining the " +
             "troops</b> stationed at Camp Devens and serving as a member of the <b>Jewish War Veterans Auxiliary.</b>",
-funFactImage: "images_bios/piltch.jpeg",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "images_bios/piltch.jpeg",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Peters",
-firstName: "Kaethe",
-middleName: "",
-familyName: "Jacob",
-title: `Social worker, educator, volunteer`,
+        lastName: "Peters",
+        firstName: "Kaethe",
+        middleName: "",
+        familyName: "Jacob",
+        title: `Social worker, educator, volunteer`,
 
         birthDate: "10.03.1914",
-birthLocation: "Erfurt, Germany",
-deathDate: "10.21.2012",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Erfurt, Germany",
+        deathDate: "10.21.2012",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
         The following is excerpted, with permission, from a 2012 obituary for Kaethe Peters written by Matthew Peters:<br><br>
@@ -551,40 +552,40 @@ deathLocation: "Cambridge, Massachusetts",
         <a class='indent' href="https://www.bostonglobe.com/metro/obituaries/2012/11/22/kaethe-peters-cambridge-longtime-social-worker-educator/y50M8As1eXlni67qqiTd3I/story.html">
         https://www.bostonglobe.com/metro/obituaries/2012/11/22/kaethe-peters-cambridge-longtime-social-worker-educator/y50M8As1eXlni67qqiTd3I/story.html</a>
         `,
-categories: ["Social worker", "Volunteer", "Teacher/Educator"],
-authors: "Anthony Beckwith, Matthew Peters",
-dateCreated: "01.13.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Social worker", "Volunteer", "Teacher/Educator"],
+        authors: "Anthony Beckwith, Matthew Peters",
+        dateCreated: "01.13.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/peters.png"],
-photoTitles: [""],
-photoHeights: [""],
+        photoTitles: [""],
+        photoHeights: [""],
 
         carouselMember: false,
-addressFound: false,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Pian",
-firstName: "Rulan",
-middleName: "",
-familyName: "Chao",
-title: `Musician and ethnomusicologist`,
+        lastName: "Pian",
+        firstName: "Rulan",
+        middleName: "",
+        familyName: "Chao",
+        title: `Musician and ethnomusicologist`,
 
         birthDate: "04.20.1922",
-birthLocation: "Cambridge, Massachusetts",
-deathDate: "11.30.2013",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Cambridge, Massachusetts",
+        deathDate: "11.30.2013",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
         Rulan Chao Pian's mother was physician and food writer Buwei Yang Chao. Her father was linguist and composer 
@@ -645,54 +646,54 @@ deathLocation: "Cambridge, Massachusetts",
         Cambridge Historical Commission Instagram post:<br>
         <a class='indent' href="https://www.instagram.com/p/CqLWHcAMVuI/">https://www.instagram.com/p/CqLWHcAMVuI/</a>
         `,
-categories: ["Musician", "Ethnomusicologist"],
-authors: "Eric Hill",
-dateCreated: "03.06.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Musician", "Ethnomusicologist"],
+        authors: "Eric Hill",
+        dateCreated: "03.06.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: [
             "images_bios/pian2.png",
             "images_bios/pian1.png",
             "images_bios/pian3.png",
         ],
-photoTitles: [""],
-photoHeights: [""],
+        photoTitles: [""],
+        photoHeights: [""],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: `Pian was an ethnomusicologist who got her Ph.D. in East Asian Languages and Music in 1960. 
         She also edited and translated her mother's 1945 book “How to Cook and Eat in Chinese.” 
         That publication was responsible for
          <b>introducing the terms "stir fry" and "pot sticker" into the American lexicon.</b>
     `,
-funFactImage: "images_bios/pian2.png",
-firstFact: "First female non-white housemaster at Harvard",
-firstFactYear: "c.1950",
-otherNotes: ""
-},
+        funFactImage: "images_bios/pian2.png",
+        firstFact: "First female non-white housemaster at Harvard",
+        firstFactYear: "c.1950",
+        otherNotes: "",
+    },
     {
-lastName: "Paris",
-firstName: "Estelle",
-middleName: "",
-familyName: "Williams",
-title: `Nurse, health advocate, hospital administrator, volunteer`,
+        lastName: "Paris",
+        firstName: "Estelle",
+        middleName: "",
+        familyName: "Williams",
+        title: `Nurse, health advocate, hospital administrator, volunteer`,
 
         birthDate: "06.28.1924",
-birthLocation: "Buffalo, New York",
-deathDate: "05.30.2017",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Buffalo, New York",
+        deathDate: "05.30.2017",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
       Estelle Williams was born to Henry and Estella Williams in 1924. She married Leonard Archibald Paris, who was born Nova Scotia, 
       Canada, and became a WWII Army veteran.
         Paris went to Boston City Hospital's School of Nursing and decades later earned her Bachelor of Science degree from Emmanuel
-         College. She got her Nurse Practitioner certificate from Harvard Medical School and Mass. General Hospital and belonged to 
+         College. She got her Nurse Practitioner certificate from Harvard Medical School and Massachusetts General Hospital and belonged to 
          the American Nurses Association and the Nurse Practitioner Associates for Continuing Education. Paris was heavily involved 
          in the life of the City of Cambridge for all of her adult life.
         <br><Br>
@@ -773,103 +774,110 @@ deathLocation: "Cambridge, Massachusetts",
         <a class='indent' href="https://www.linkedin.com/pulse/trustee-excellence-leadership-award-awarded-estelle-paris-burrows">https://www.linkedin.com/pulse/trustee-excellence-leadership-award-awarded-estelle-paris-burrows</a>
         <br>Correspondence with Estelle's Paris' daughter Paula Paris, including 7/12/2020 text written for Barbara Ackermann's memorial service.
 `,
-categories: ["Nurse", "Community Activist"],
-authors: "Anthony Beckwith",
-dateCreated: "06.11.2026",
-editors: "Meta Partenheimer",
-dateEdited: "06.23.2026",
-mostRecentEditNotes: "minor edits",
+        categories: ["Nurse", "Community Activist"],
+        authors: "Anthony Beckwith",
+        dateCreated: "06.11.2026",
+        editors: "Meta Partenheimer",
+        dateEdited: "06.23.2026",
+        mostRecentEditNotes: "minor edits",
 
         photos: [
             "images_bios/paris_nurse.jpg",
             "images_bios/paris_clinton.jpg",
         ],
-photoTitles: [
+        photoTitles: [
             "Paris' nursing school graduation photo",
             "Receiving the Foster McGraw Award with Ken Reeves and Hilary Clinton",
         ],
-photoHeights: [""],
+        photoHeights: [""],
 
         carouselMember: true,
-addressFound: false,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "First Black certified nurse practitioner in Cambridge",
-firstFactYear: "1973",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "First Black certified nurse practitioner in Cambridge",
+        firstFactYear: "1973",
+        otherNotes: "",
+    },
     {
-lastName: "Paddock",
-firstName: "Eva",
-middleName: "",
-familyName: "Fleishmann",
-title: `Teacher, principal, group therapist`,
+        lastName: "Paddock",
+        firstName: "Eva",
+        middleName: "",
+        familyName: "Fleischmannová",
+        title: `Educator, group therapist`,
 
-        birthDate: "00.00.1939",
-birthLocation: "Czechoslovakia",
-deathDate: "",
-deathLocation: "",
+        birthDate: "00.00.1934",
+        birthLocation: "Czechoslovakia",
+        deathDate: "",
+        deathLocation: "",
 
         narrative: `
           
-        In 1935, at the age of four, Eva Paddock and her sister escaped Czechoslovakia to London, just as the Nazis
-         were making incursions into that country. <Br><Br>As an adult, Paddock worked for decades in the Cambridge 
-         Public Schools as a teacher and later a principal. After retiring, she retrained to become a group 
+        In 1939, at the age of four, just as the Nazis
+         were making incursions into Czechoslovakia, Eva Paddock and her sister escaped 
+         to London. Paddock married in London and in 1965 they moved to Cambridge, Massachusetts.  <Br><Br>As an adult, Paddock worked for decades in the Cambridge 
+         Public Schools as a teacher (including at the John M. Tobin School) and later a principal. She went on to teach at UMass/Boston for five years.
+         After retiring, she retrained to become a group 
          therapist, working in Central Square. All three of her children attended K-12 Cambridge Public Schools.
-            <br> <br> 
+    
 
-        <i>  This profile is a work in progress.<br><Br>
-        If you are intested in helping to tell the stories of Cambridge women like Eva Paddock, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
-     a volunteer</a> </i>
+       
             `,
 
         references: `
         <i>The Cambridge Chronicle</i>, 6 February 1992 & 29 August 2013.<br><Br>
+        Northeastern article:<br>
+        <a class="indent" href="https://news.northeastern.edu/2024/03/28/kindertransport-survivor-story/">https://news.northeastern.edu/2024/03/28/kindertransport-survivor-story/</a>
+        <Br>
         JewishBoston.com:<Br>
             <a class="indent" href="https://www.jewishboston.com/events/philip-n-backstrom-jr-survivor-lecture-with-eva-paddock/">https://www.jewishboston.com/events/philip-n-backstrom-jr-survivor-lecture-with-eva-paddock/</a><Br><Br>
             Cambridge Peace Commission:<br>
             <a class="indent" href="https://www.cambridgema.gov/departments/peacecommission/calendar/2022/05/18/cityofcambridgeannualcommemorationoftheholocaust">https://www.cambridgema.gov/departments/peacecommission/calendar/2022/05/18/cityofcambridgeannualcommemorationoftheholocaust</a>
-
+        <br><Br>Memory of Nations videos of Paddock (and source of photo):<Br>
+        <a class="indent" href="https://www.memoryofnations.eu/en/paddock-eva-1935">https://www.memoryofnations.eu/en/paddock-eva-1935</a>
 
             `,
-categories: ["Teacher/Educator", "School Principal", "Group Therapist"],
-authors: "Anthony Beckwith",
-dateCreated: "10.13.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Teacher/Educator", "School Principal", "Group Therapist"],
+        authors: "Anthony Beckwith",
+        dateCreated: "10.13.2026",
+        editors: "Anthony Beckwith",
+        dateEdited: "12.14.2026",
+        mostRecentEditNotes: "Added some detail, references, and new photo",
 
-        photos: ["images_bios/EvaPaddock.png"],
-photoTitles: ["Source: Cambridge Chronicle"],
-photoHeights: [],
+        photos: ["images_bios/evapaddock2.png","images_bios/EvaPaddock.png"],
+        photoTitles: [
+            "Source: <a href='https://www.memoryofnations.eu/en/paddock-eva-1935'>https://www.memoryofnations.eu/en/paddock-eva-1935</a>",
+            "Source: Cambridge Chronicle, 1992"
+        ],
+        photoHeights: [],
 
-        carouselMember: false,
-addressFound: false,
-workInProgress: true,
-organization: false,
-poc: false,
+        carouselMember: true,
+        addressFound: false,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
     {
-lastName: "Pierce",
-firstName: "Olive",
-middleName: "",
-familyName: "",
-title: `Photographer, teacher, author`,
+        lastName: "Pierce",
+        firstName: "Olive",
+        middleName: "",
+        familyName: "",
+        title: `Photographer, teacher, author`,
 
         birthDate: "09.16.1925",
-birthLocation: "Chicago, Illinois",
-deathDate: "05.23.2016",
-deathLocation: "Rockland, Maine",
+        birthLocation: "Chicago, Illinois",
+        deathDate: "05.23.2016",
+        deathLocation: "Rockland, Maine",
 
         narrative: `
            After college, Olive Pierce was part of a medical team on a relief mission to Poland sponsored by the Unitarian Service Committee and the United NationsOlive.
@@ -891,40 +899,40 @@ deathLocation: "Rockland, Maine",
         <a class='indent' href="https://registerforum.org/25216/arts-entertainment/olive-pierces-photos-document-a-younger-crls/">https://registerforum.org/25216/arts-entertainment/olive-pierces-photos-document-a-younger-crls/</a><br>
         Birthdate from Voter Registration Lists, found on Ancestry.com
             `,
-categories: ["Photographer", "Teacher/Educator", "Author"],
-authors: "Anthony Beckwith",
-dateCreated: "10.15.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Photographer", "Teacher/Educator", "Author"],
+        authors: "Anthony Beckwith",
+        dateCreated: "10.15.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/OlivePierce.png"],
-photoTitles: ["Source: Register Forum article"],
-photoHeights: [],
+        photoTitles: ["Source: Register Forum article"],
+        photoHeights: [],
 
         carouselMember: false,
-addressFound: false,
-workInProgress: true,
-organization: false,
-poc: false,
+        addressFound: false,
+        workInProgress: true,
+        organization: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "",
-firstFactYear: "",
-otherNotes: ""
-},
-     {
-lastName: "Pastreich",
-firstName: "Ann",
-middleName: "",
-familyName: "Hikes",
-title: `First female firefighter in Massachusetts`,
+        funFactImage: "",
+        firstFact: "",
+        firstFactYear: "",
+        otherNotes: "",
+    },
+    {
+        lastName: "Pastreich",
+        firstName: "Ann",
+        middleName: "",
+        familyName: "Hikes",
+        title: `First female firefighter in Massachusetts`,
 
         birthDate: "00.00.1942",
-birthLocation: "",
-deathDate: "",
-deathLocation: "",
+        birthLocation: "",
+        deathDate: "",
+        deathLocation: "",
 
         narrative: `
           Ann Pastreich grew up in Pine Grove, Pennsylvania. She earned her degree from Penn State and then completed graduate school 
@@ -988,7 +996,7 @@ deathLocation: "",
         True People Search:<br>
         <a class="indent" href="https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90">https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90</a>
         <Br>
-        Mass. Fire Departments Facebook post, March 8, 2025:<Br>
+        Massachusetts Fire Departments Facebook post, March 8, 2025:<Br>
         <a class="indent" href="https://www.facebook.com/MassDFS/posts/on-internationalwomensday-we-take-a-moment-to-recognize-ann-pastreich-who-in-198/1065144088985509/">https://www.facebook.com/MassDFS/posts/on-internationalwomensday-we-take-a-moment-to-recognize-ann-pastreich-who-in-198/1065144088985509/</a>
         <Br>
         <i>Lexington Times Magazine</i> article:<br>
@@ -1001,28 +1009,33 @@ deathLocation: "",
         <a class="indent" href="https://www.gettyimages.com/detail/news-photo/massachusettss-first-full-time-female-firefighter-ann-news-photo/1312367785">https://www.gettyimages.com/detail/news-photo/massachusettss-first-full-time-female-firefighter-ann-news-photo/1312367785</a>
 
             `,
-categories: ["Firefighter"],
-authors: "Anthony Beckwith",
-dateCreated: "11.22.2026",
-editors: "",
-dateEdited: "",
-mostRecentEditNotes: "",
+        categories: ["Firefighter"],
+        authors: "Anthony Beckwith",
+        dateCreated: "11.22.2026",
+        editors: "",
+        dateEdited: "",
+        mostRecentEditNotes: "",
 
-        photos: ["images_bios/pastreich3.png","images_bios/pastreich2.jpg"],
-photoTitles: ["Source: Ann Pastreich", "Source: Massachusetts Department of Fire Services Facebook Post"],
-photoHeights: ["400", "450"],
+        photos: ["images_bios/pastreich3.png", "images_bios/pastreich2.jpg"],
+        photoTitles: [
+            "Source: Ann Pastreich",
+            "Source: Massachusetts Department of Fire Services Facebook Post",
+        ],
+        photoHeights: ["400", "450"],
 
         carouselMember: true,
-addressFound: true,
-workInProgress: false,
-organization: false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        poc: false,
 
-        funFact: "Pastreich became the <b>first woman hired as a professional firefighter in Massachusetts</b>, but only after filing and winning"+
-        " a sex discrimintation lawsuit that took two years to settle.",
-funFactImage: "images_bios/pastreich3.png",
-firstFact: "First female professional firefighter hired in Massachusetts",
-firstFactYear: "1980",
-otherNotes: ""
-},
+        funFact:
+            "Pastreich became the <b>first woman hired as a professional firefighter in Massachusetts</b>, but only after filing and winning" +
+            " a sex discrimintation lawsuit that took two years to settle.",
+        funFactImage: "images_bios/pastreich3.png",
+        firstFact:
+            "First female professional firefighter hired in Massachusetts",
+        firstFactYear: "1980",
+        otherNotes: "",
+    },
 ];

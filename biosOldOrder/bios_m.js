@@ -792,7 +792,7 @@ m_bios = [
                 <br><br> By 1947 she was named Curator of Drawings, the first woman to be named
                 curator at the Fogg, retaining this title until her retirement in 1975. She
                 was also an important administrator of the museum. Between 1951 and 1968 (when she was living at
-                1558 Mass. Ave.), she
+                1558 Massachusetts Ave.), she
                 rose from Assistant Director of the Fogg, to Associate Director, then Acting
                 Director. From 1969 to 1971 she served as Director of the Fogg Museum, retiring
                 in 1971, but retaining her position as Curator of Drawings for a further four
