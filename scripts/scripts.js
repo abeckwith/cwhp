@@ -512,13 +512,21 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
     //add birth/death info:
 
     if (person.birthDate != "" || person.birthLocation != "")
+    {
+        if(person.birthDate == "")
+            prefix = "born ";
+        else prefix = "b. "
         html +=
             "<div>" +
-            formatDate("b. ", person.birthDate) +
+            formatDate(prefix, person.birthDate) +
             formatLocation(person.birthLocation) +
             "</div>";
+    }
 
     if (person.deathDate != "" || person.deathLocation != "") {
+         if(person.deathDate == "")
+            prefix = "died ";
+        else prefix = "d. "
         dth = formatDate("d. ", person.deathDate);
         if (dth == "d. ") dth = "";
         html += "<div>" + dth + formatLocation(person.deathLocation) + "</div>";
