@@ -330,7 +330,7 @@ deathLocation: "Wells, Maine",
         <i>Cambridge City Directory</i> 1954, 1961.<br>
         U.S. Dept. of Veteran Affairs <i>BIRLS Death File</i>.<br>
         <br>
-        Image from Cambridge Police Department Facebook page post: 7 Mar 2019:<br>
+        Image from Cambridge Police Department Facebook page post, 7 Mar 2019:<br>
         <a class='indent' href="https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl">https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl</a>
         `,
 categories: ["Law Enforcement", "Military"],
@@ -1069,7 +1069,7 @@ deathLocation: "",
 
         references: `
             Charles Hagen, &#8220;Review/Art.<br>
-            When the Outside World Is Danger <i>New York Times</i> 27 Dec 1991.<br>
+            "When the Outside World Is Danger." <i>The New York Times</i>, 27 Dec 1991.<br>
             Cambridge Arts Council website.<br>
             Ellen Driscoll's website:<br>
             <a class='indent' href="http://www.ellendriscoll.net">http://www.ellendriscoll.net</a>

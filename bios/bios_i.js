@@ -65,9 +65,9 @@ deathLocation: "Cambridge, Massachusetts",
             1903 pp; 204-208; Files of the Historical Commission, Cambridge MA.
             <br>150th commemoration
             of Framingham State College website.<br>
-            <i>Cambridge City Directory</i> 1848, 1904.<br>
+            <i>Cambridge City Directory</i>, 1848, 1904.<br>
             <i>Boston Evening Transcript</i>
-                Wed, Jun 15, 1892, Page 1.
+         15 June 1892, Page 1.
         `,
 categories: ["Teacher/Educator"],
 authors: "CWHP volunteers",

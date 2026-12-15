@@ -307,13 +307,13 @@ deathLocation: "Cambridge, Massachusetts",
         Obituary from <i>The Boston Globe</i>, June 1943.<br>
         Photo Source NIH US National Library of Medicine, Public Domain.<br><br>
 
-        "Deaths and Funerals: Dr. Ruth Easterling." <i>The Boston Globe</i>, June 17, 1943, Boston, Massachusetts, page 11. 
+        "Deaths and Funerals: Dr. Ruth Easterling." <i>The Boston Globe</i>, 17 Jun 1943, Boston, Massachusetts, page 11. 
         <br>Retrieved from Newspapers.com on June 5, 2020: <a href="https://www.newspapers.com/clip/52830380/obituary-for-ruth-m-easterling/" >https://www.newspapers.com/clip/52830380/obituary-for-ruth-m-easterling/</a><br><br>
 
         NIH National Library of Medicine Biography.<br>Retrieved June 2, 2020:
        <a href=" https://cfmedicine.nlm.nih.gov/physicians/biography_94.html" >https://cfmedicine.nlm.nih.gov/physicians/biography_94.html</a><br><br>
 
-        "Deaths and Funerals: Dr. Ruth Easterling." <i>The Boston Globe</i>, June 17, 1943, Boston, Massachusetts, page 11.<br>
+        "Deaths and Funerals: Dr. Ruth Easterling." <i>The Boston Globe</i>, 17 Jun 1943, Boston, Massachusetts, page 11.<br>
         Retrieved from Newspapers.com on June 5, 2020: <a href="https://www.newspapers.com/clip/52830380/obituary-for-ruth-m-easterling/" >
         https://www.newspapers.com/clip/52830380/obituary-for-ruth-m-easterling/</a><br><br>
 

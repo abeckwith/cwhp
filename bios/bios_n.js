@@ -306,7 +306,7 @@ n_bios = [
             `,
 
         references: `
-        <i>Boston Evening Globe</i>, Wed, May 05, 1926<br><br>
+        <i>Boston Evening Globe</i>, 5 May 1926<br><br>
         Harvard Univeristy Library:<br>
         <a class="indent" href="https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830">https://web.archive.org/web/20180703141602/http://oasis.lib.harvard.edu/oasis/deliver/~sch00830</a>
         <br><br>

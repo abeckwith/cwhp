@@ -445,7 +445,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         Image from Google Books:
         <br>
         <a class='indent' href="https://books.google.com/books?id=5R28DDgTAd4C&pg=PA38#v=onepage&q&f=false">https://books.google.com/books?id=5R28DDgTAd4C&pg=PA38#v=onepage&q&f=false</a>
-        <i>Cambridge Chronicle</i>, 22 Jan 2009.<br>
+        <Br><i>Cambridge Chronicle</i>, 22 Jan 2009.<br>
  `,
         categories: ["Historian", "Writer", "Editor"],
         authors: "CWHP volunteers",
@@ -654,11 +654,11 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         references: `
         <br>
         Judith Rosen, "Alice James Books at 30", <i>Publishers Weekly</i>,
-        May 19, 2003.<br>
+        19 May 2003.<br>
         <i>Bookwomen: 70 who have made a difference</i>, Women's National
         Book Association. <br>
         Ali Kazam, "Beacon Voices: Jo Pitkin", Beacon Dispatch, Issue 28,
-        Dec 2006, January 2007:<br>
+        Dec 2006, Jan 2007:<br>
         <a class='indent' href="http://www.alicejamesbooks.org">www.alicejamesbooks.org</a><br>
         <i>Down East: The Magazine of Maine</i>, June, 2006. "The People's Poet: Maine's New Poet Laureate, 
         Betsy Sholl, Finds Poetry in the Most Unlikely Places" by Michaela Cavallaro:<br>
@@ -748,7 +748,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         references: `<i>The Boston Globe</i>, 9 Sept 2009.
         <br>Image from <i>The Boston Globe</i>, 9 Sept 2009.<br>
             <i>Massachusetts, Death Index</i>, 1970-2003.<br>
-            <i>The Cambridge Chronicle</i>,  24 Jul 1986, 2 Oct1986, 27 Sep 1990.
+            <i>The Cambridge Chronicle</i>,  24 Jul 1986, 2 Oct 1986, 27 Sep 1990.
 
         `,
         categories: ["Nurse"],

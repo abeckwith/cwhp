@@ -319,7 +319,7 @@ deathLocation: "Cambridge, Massachusetts",
         references: `<i>Notable American Women</i> vol I (1950); Ogilvie,
             Marilyn and Joy Harvey. <i>Biographical Dictionary of Women Scientists</i>,
             (2000).<br>
-             <i>San Bernardino County Sun</i>, May 13, 1932.<br>
+             <i>San Bernardino County Sun</i>, 13 May 1932.<br>
 
               Annie Jump Cannon, head-and-shoulders portrait, 1922. 
             New York World Telegram and the Sun Newspaper Photograph Collection, Library.

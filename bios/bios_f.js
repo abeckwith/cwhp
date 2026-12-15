@@ -290,7 +290,7 @@ deathLocation: "Brookline, Massachusetts",
     Image from picyrl.com:<br>
      <a class='indent' href="https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d">https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d</a>
     <br><i>The Boston Globe</i>, 17 Jun 1921, page 11.
-        <br><i>The Houston Post</i>  7 Dec 1913, page 56.
+        <br><i>The Houston Post</i>,  7 Dec 1913, page 56.
     `,
 categories: ["Artist"],
 authors: "Robin Hein",
