@@ -262,7 +262,7 @@ deathLocation: "Cambridge, Massachusetts",
         
             <i>Cambridge City Directory</i>, 1896.
             <br>Image credit: History Cambridge.<br>
-            <i>The Cambridge Tribune</i>,  6 November 1915.
+            <i>The Cambridge Tribune</i>,  6 Nov 1915.
 
         `,
 categories: [
@@ -343,7 +343,7 @@ deathLocation: "Mount Kisco, New York",
 
         references: `
             Palache family papers, Schlesinger Library, finding guide.<br>
-            &#8220;A P. Jones&#8221; <i>New York Times</i> obituary June 13, 1989.<br>
+            &#8220;A P. Jones&#8221; <i>New York Times</i> obituary 13 Jun 1989.<br>
             Photograph of Alice Palache and Katharine Hepburn at Bryn Mawr in the 1920s,
             Schlesinger Library collections.
             <br>Image from <a href="https://en.wikipedia.org/wiki/Alice_Palache_Jones" >https://en.wikipedia.org/wiki/Alice_Palache_Jones</a>
@@ -402,7 +402,7 @@ deathLocation: "",
             `,
 
         references: `
-        <i>The Cambridge Chronicle</i>, Volume 167, Number 44, 29 August 2013<br><Br>
+        <i>The Cambridge Chronicle</i>, Volume 167, Number 44, 29 Aug 2013<br><Br>
         Wikipedia page:
         <Br><a class="indent" href="https://en.wikipedia.org/wiki/Gish_Jen">https://en.wikipedia.org/wiki/Gish_Jen</a>
         <Br>

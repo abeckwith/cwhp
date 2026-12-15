@@ -74,7 +74,7 @@ deathLocation: "Cambridge, Massachusetts",
             <br>Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Martha_May_Eliot">https://en.wikipedia.org/wiki/Martha_May_Eliot</a>
              <br>
-             <i>The Cambridge Chronicle</i>, 8 October 1959, 24 June 1965. <br>
+             <i>The Cambridge Chronicle</i>, 8 Oct 1959, 24 Jun 1965. <br>
              <i>Cambridge City Directory</i>, 1972.<br>
              Second Image from the National Library of Medicine:<br>
              <a class='indent' href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1448446/">https://pmc.ncbi.nlm.nih.gov/articles/PMC1448446/<.a> `,
@@ -140,9 +140,9 @@ deathLocation: "Cambridge, Massachusetts",
             and her late husband, Frank Louis Evelyn, on June 13, 2009. They had lived at 300 Walden Street
             for many years.`,
 
-        references: ` <i>Cambridge Chronicle, </i>January 20, 2005.<br>
+        references: ` <i>Cambridge Chronicle, </i>20 Jan 2005.<br>
             Cambridge Public Library <i>Annual Report</i> FY99.
-            <br>Image from <i>The Boston Globe</i>, Aug. 17, 2011.<br>
+            <br>Image from <i>The Boston Globe</i>, 17 Aug 2011.<br>
             <I>Cambridge City Directory</i>, 1972.<br>
             <i>U.S., Social Security Death Index</i>, 1935-2014.
         `,
@@ -383,10 +383,10 @@ deathLocation: "Lynn, Massachusetts",
            `,
 
         references: `
-        <i>The Boston Globe</i>, Dec. 13, 1963.<Br>
+        <i>The Boston Globe</i>, 13 Dec 1963.<Br>
         <i>Cambridge City Directory</i>, 1944.<Br>
-        Naturalization records Sept. 26, 1931.<Br>
-        <i>The Cambridge Chronicle</i>, 24 July 1941, 22 October 1942, 22 March 1951, 21 May 1964.<br>
+        Naturalization records 26 Sep 1931.<Br>
+        <i>The Cambridge Chronicle</i>, 24 Jul 1941, 22 Oct 1942, 22 Mar 1951, 21 May 1964.<br>
         Cambridge Day article about S&S:<Br>
         <a class="indent" href="https://www.cambridgeday.com/2026/05/21/ss-restaurant-turnover/">https://www.cambridgeday.com/2026/05/21/ss-restaurant-turnover/</a>
                <br><Br>

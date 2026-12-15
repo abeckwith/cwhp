@@ -5,12 +5,12 @@ a_bios = [
         middleName: "",
         familyName: "Hulley",
         title: `First female mayor of Cambridge`,
-        
+
         birthDate: "03.01.1925",
         birthLocation: "Stockholm, Sweden",
         deathDate: "07.04.2020",
         deathLocation: "Lenox, Massachusetts",
-        
+
         narrative: `
         In 1973, Barbara Ackermann became the first woman to serve as mayor of Cambridge.
         Born in Stockholm on March 1, 1925, she grew up in France and graduated from Smith
@@ -53,14 +53,14 @@ a_bios = [
         Service, and Joan Carrington. In 1946, she married Paul Ackermann, a Boston
         University professor of German, who died in 2011.
             `,
-        
+
         references: `The Political Graveyard: Index to Politicians:<br>
         <a class='indent' href="https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN"
         >https://politicalgraveyard.com/bio/acampora-adamowski.html#ACKERMANN</a>
         <br>
             "You the Mayor?: The Education of a City Politician", by Barbara Ackerman, Praeger Press, 1989.
             <br>
-            <i>Cambridge Chronicle</i>, Nov. 3, 1977.
+            <i>Cambridge Chronicle</i>, 3 Nov 1977.
         `,
         categories: ["Political Leader"],
         authors: "CWHP volunteers",
@@ -68,17 +68,17 @@ a_bios = [
         editors: "Joan Sindall, Barbara Beckwith",
         dateEdited: "12.23.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/Barbara%20Ackermann%20small.jpeg"],
         photoTitles: [""],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact:
             "Ackermann was the <b>first woman</b> to serve as the <b>mayor of the City of Cambridge</b>. As a city councilor, she helped put a stop to " +
             "plans to tear down homes and develop the Inner Belt highway through Cambridge",
@@ -93,12 +93,12 @@ a_bios = [
         middleName: "Hallowell",
         familyName: "",
         title: `Author`,
-        
+
         birthDate: "09.22.1872",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "06.04.1958",
         deathLocation: "Portsmouth, New Hampshire",
-        
+
         narrative: ` 
             Eleanor Hallowell Abbott was raised in a literary and religious family, first on Channing Street and later on Dana
              Street in Cambridge. She
@@ -144,13 +144,13 @@ a_bios = [
             Episcopal Church and edited a journal <i>Literary World</i>. Her grandfather, Jacob Abbott,
             was a friend of Longfellow and a writer of children's stories.  
         `,
-        
+
         references: ` University of New Hampshire special collections
             biographical note<br>
-            Review of Abbott's autobiography in <i>Time Magazine</i>, Oct 05, 1936.<br>
+            Review of Abbott's autobiography in <i>Time Magazine</i>, 5 Oct 1936.<br>
             Image from wikipedia.com:<br><a class='indent' href="https://en.wikipedia.org/wiki/Eleanor_Hallowell_Abbott#/media/File:Portrait_of_Eleanor_Hallowell_Abbott.jpg">https://en.wikipedia.org/wiki/Eleanor_Hallowell_Abbott#/media/File:Portrait_of_Eleanor_Hallowell_Abbott.jpg</a><br>
-            <i>Cambridge Tribune</i>, March 11, 1893, December 25, 1892, October 21, 1905.<br>
-            <i>The New York Times</i>, January 3, 1937.<br>
+            <i>Cambridge Tribune</i>, 11 Mar 1893, 25 Dec 1892, 21 Oct 1905.<br>
+            <i>The New York Times</i>, 3 Jan 1937.<br>
             "Being Little in Cambridge When Everyone Else Was Big", by Eleanor Hallowell Abbott, 
             New York ; D. Appleton-Century company, inc., 1936:<br>
             <a class='indent' href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015059385941&seq=1">https://babel.hathitrust.org/cgi/pt?id=mdp.39015059385941&seq=1</a><br>
@@ -163,20 +163,20 @@ a_bios = [
         editors: "Joan Sindall & Anthony Beckwith",
         dateEdited: "12.17.2025",
         mostRecentEditNotes: "",
-        
+
         photos: [
             "images_bios/Portrait_of_Eleanor_Hallowell_Abbott.jpg",
             "images_bios/abbott_cover.png",
         ],
         photoTitles: ["", "Abbott's memoir <i>Being Little in Cambridge</i>"],
         photoHeights: ["400", "500"],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -190,12 +190,12 @@ a_bios = [
         middleName: "Howe",
         familyName: "Manning",
         title: `Novelist, playwright`,
-        
+
         birthDate: "06.30.1905",
         birthLocation: "Dublin, Ireland",
         deathDate: "06.25.1999",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
 
             Born in Ireland, Mary Manning went to London to
@@ -256,13 +256,13 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             of California, San Diego.
 
             `,
-        
-        references: ` <i>The Boston Globe</i>, Jun. 27, 1999.
-        <br><i>New York Times</i> June 27, 1999.<br>
+
+        references: ` <i>The Boston Globe</i>, 27 Jun 1999.
+        <br><i>New York Times</i> 27 Jun 1999.<br>
             Samuel Beckett Collection, University of Texas, Austin.
             <br>Susan
             Howe collection, Geisel Library, University of California, San Diego.
-            <br><i>Irish Times</i> July 8, 1999:<br>
+            <br><i>Irish Times</i> 8 Jul 1999:<br>
             <a class='indent' href="https://www.irishtimes.com/opinion/mary-manning-howe-adams-1.204225">https://www.irishtimes.com/opinion/mary-manning-howe-adams-1.204225)</a>
             
             <br>Image from wikipedia.com:
@@ -274,17 +274,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.25",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/Mary_Manning_(writer).jpg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -298,12 +298,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Cabot",
         familyName: "Cary",
         title: `First president of Radcliffe College`,
-        
+
         birthDate: "12.05.1822",
         birthLocation: "Boston, Massachusetts",
         deathDate: "06.27.1907",
         deathLocation: "Arlington, Massachusetts",
-        
+
         narrative: `
             In 1850, Elizabeth Cabot Cary married Louis
             Agassiz, founder of the Museum of Comparative
@@ -351,7 +351,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             died in 1907 at the age of seventy-five."
 
             `,
-        
+
         references: ` <i>Notable American Women</i> (1609-1950) Vol
             I. <br>
             <i>Dictionary of American Biography</i>, 1928.
@@ -366,17 +366,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "07.15.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/eliabeth cabot aggasiz.jpeg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "First president of Radcliffe College",
@@ -389,12 +389,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "",
         familyName: "Bonomo",
         title: `American historian, editor`,
-        
+
         birthDate: "00.00.1938",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
-        
+
         narrative: `
         Cambridge-based Carol Bonomo Albright is an editor and historian.  She was brought up in Greenwich Village
          in New York City, the daughter of 
@@ -433,7 +433,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             Albright taught Italian-American studies courses
             at Harvard University Extension School for several years. She is married to attorney Birge Albright
             and lives in Cambridge.`,
-        
+
         references: `Wikipedia entry for Carol Bonomo Albright:<br>
         <a class='indent' href="https://en.wikipedia.org/wiki/Carol_Bonomo_Albright">https://en.wikipedia.org/wiki/Carol_Bonomo_Albright</a>
 
@@ -445,7 +445,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         Image from Google Books:
         <br>
         <a class='indent' href="https://books.google.com/books?id=5R28DDgTAd4C&pg=PA38#v=onepage&q&f=false">https://books.google.com/books?id=5R28DDgTAd4C&pg=PA38#v=onepage&q&f=false</a>
-        <i>Cambridge Chronicle</i>, January 22, 2009.<br>
+        <i>Cambridge Chronicle</i>, 22 Jan 2009.<br>
  `,
         categories: ["Historian", "Writer", "Editor"],
         authors: "CWHP volunteers",
@@ -453,17 +453,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.25",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/carol albright.jpeg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -476,12 +476,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Cannon",
         familyName: "",
         title: `Community leader`,
-        
+
         birthDate: "10.31.1919",
         birthLocation: "",
         deathDate: "03.05.2001",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
 
             Elizabeth Cannon Aldrich received a bachelor's
@@ -507,10 +507,10 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
              983 Memorial Drive. 
 
             `,
-        
-        references: ` <i>The Boston Globe</i>, Mar. 11, 2001.
+
+        references: ` <i>The Boston Globe</i>, 11 Mar 2001.
         <br><i>New York Times</i>,
-            (paid notice) Mar. 7, 2001.<br>
+            (paid notice) 7 Mar 2001.<br>
             <i>U.S. Social Security Index</i>.<br>
             <i>Cambridge City Directory</i>: 1948, 1989.
         `,
@@ -520,17 +520,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: [""],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -543,12 +543,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "",
         familyName: "Perkins",
         title: `Writer, editor`,
-        
+
         birthDate: "ca.1907",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "02.15.2000",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
          
             Elizabeth Perkins attended Buckingham School and
@@ -570,12 +570,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             of Cambridge.
 
             `,
-        
-        references: ` <i>Cambridge Chronicle</i>, Feb. 18, 2000.
+
+        references: ` <i>Cambridge Chronicle</i>, 18 Feb 2000.
         <br>Paid death
-            notice of Judge Bailey Aldrich, September 29, 2002.
+            notice of Judge Bailey Aldrich, 29 Sep 2002.
             <br><i>New York Times</i>
-            Obituary of Bailey Aldrich, September 30, 2002.
+            Obituary of Bailey Aldrich, 30 Sep 2002.
         `,
         categories: ["Author"],
         authors: "CWHP volunteers",
@@ -583,17 +583,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: [""],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -606,12 +606,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "",
         familyName: "",
         title: `Non-profit cooperative poetry press<br>(founded 1973)`,
-        
+
         birthDate: "",
         birthLocation: "",
         deathDate: "",
         deathLocation: "",
-        
+
         narrative: `
         This poetry press was founded by a cooperative group of poets, including five women and 
         two men. It was named for Alice James, the sister of William and Henry James, whose gifts 
@@ -650,7 +650,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         feminist women poets in the 1980s.
 
         `,
-        
+
         references: `
         <br>
         Judith Rosen, "Alice James Books at 30", <i>Publishers Weekly</i>,
@@ -658,7 +658,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         <i>Bookwomen: 70 who have made a difference</i>, Women's National
         Book Association. <br>
         Ali Kazam, "Beacon Voices: Jo Pitkin", Beacon Dispatch, Issue 28,
-        December 2006, January 2007:<br>
+        Dec 2006, January 2007:<br>
         <a class='indent' href="http://www.alicejamesbooks.org">www.alicejamesbooks.org</a><br>
         <i>Down East: The Magazine of Maine</i>, June, 2006. "The People's Poet: Maine's New Poet Laureate, 
         Betsy Sholl, Finds Poetry in the Most Unlikely Places" by Michaela Cavallaro:<br>
@@ -671,17 +671,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.25",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/alice james books.jpg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -695,12 +695,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Helen",
         familyName: "Woodson",
         title: `Registered nurse, oral historian`,
-        
+
         birthDate: "07.21.1907",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "09.04.2000",
         deathLocation: "Dorchester, Massachusetts",
-        
+
         narrative: `
 
             Born in Cambridge, Corinne Woodson Alleyne was
@@ -744,11 +744,11 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             died.
 
             `,
-        
-        references: `<i>The Boston Globe</i>, Sept. 9, 2009.
-        <br>Image from <i>The Boston Globe</i>, Sept. 9, 2009.<br>
+
+        references: `<i>The Boston Globe</i>, 9 Sept 2009.
+        <br>Image from <i>The Boston Globe</i>, 9 Sept 2009.<br>
             <i>Massachusetts, Death Index</i>, 1970-2003.<br>
-            <i>The Cambridge Chronicle</i>,  24 July 1986, 2 October 1986, 27 September 1990.
+            <i>The Cambridge Chronicle</i>,  24 Jul 1986, 2 Oct1986, 27 Sep 1990.
 
         `,
         categories: ["Nurse"],
@@ -757,7 +757,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.30.2025",
         mostRecentEditNotes: "",
-        
+
         photos: [
             "images_bios/corinne2.png",
             "images_bios/corinne woodson alleyne.png",
@@ -767,13 +767,13 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             "",
         ],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -786,12 +786,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "M.",
         familyName: "Maguire",
         title: `Activist, teacher`,
-        
+
         birthDate: "07.25.1941",
         birthLocation: "",
         deathDate: "07.14.2002",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
 
 
@@ -828,9 +828,9 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         Her second husband was Bill Cunningham, who was also (and continues to be) a fierce housing advocate
         and the two of them worked together on housing issues in Cambridge. 
 `,
-        
+
         references: `
-            <i>Cambridge Chronicle</i>, April 15, 1993,  Sept 10, 1998.
+            <i>Cambridge Chronicle</i>, 15 Apr 1993,  10 Sep 1998.
 
         `,
         categories: ["Activist", "Teacher/Educator"],
@@ -839,17 +839,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.25",
         mostRecentEditNotes: "",
-        
+
         photos: [""],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -862,12 +862,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "",
         familyName: "",
         title: `Activist, social worker, Cambridge project coordinator`,
-        
+
         birthDate: "00.00.1943",
         birthLocation: "Boston, Massachusetts",
         deathDate: "",
         deathLocation: "",
-        
+
         narrative: `
 
 
@@ -902,11 +902,11 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         measurement that talks about preservation and replenishment of the environment as an indicator."</blockquote>
 
             `,
-        
+
         references: `Cambridge Energy Alliance bio:<br>
         <a class='indent' href="https://masspeaceaction.org/mapaef-board/">https://masspeaceaction.org/mapaef-board/</a>
             <br>
-            <i>The Cambridge Chronicle</i>, 22 April 1993.<br>
+            <i>The Cambridge Chronicle</i>, 22 Apr 1993.<br>
                 Photo courtesy of Rosalie Anders.
         `,
         categories: ["Activist"],
@@ -915,17 +915,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/rosalie anders.jpg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -938,12 +938,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: '"Minnie"',
         familyName: "Lopes",
         title: `Stitcher`,
-        
+
         birthDate: "07.10.1904",
         birthLocation: "New Bedford, Massachusetts",
         deathDate: "11.05.1999",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
         Dominga "Minnie" Andrade was a longtime resident of Cambridge, where she worked as a stitcher for a
         clothing manufacturer.
@@ -967,8 +967,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         
         Dominga died at home in Cambridge after a brief illness at the age of 95.
             `,
-        
-        references: ` <i>Cambridge Chronicle</i>, Nov. 17, 1999.<br>
+
+        references: ` <i>Cambridge Chronicle</i>, 17 Nov 1999.<br>
         <i>Ancestry.com</i> Naturalization records.<br>
         <i>U.S. Census</i> records.<br>
         <i>Cambridge City Directory</i> 1941, 1944 ,1972.
@@ -979,19 +979,19 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "07.24.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/andrade.png"],
         photoTitles: [
             "1940 U.S. Census for Cambridge showing Dominga as Presser at 41 Market St.",
         ],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact:
             "In 1919, at the age of 15, Andrade was working in New Bedford as a <b>cotton mill doffer</b>, replacing bobbins or spindles from a spinning frame as they ran out.<br>" +
             "She moved to Cambridge in the 1930s and <b>lived on Market Street for over 60 years.</b> ",
@@ -1007,12 +1007,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Eileen",
         familyName: "",
         title: `Cambridge resident`,
-        
+
         birthDate: "05.05.1951",
         birthLocation: "",
         deathDate: "04.27.1999",
         deathLocation: "Boston, Massachusetts",
-        
+
         narrative: `
 
         <blockquote>
@@ -1046,7 +1046,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         makes sense no matter what the circumstances for those with the right attitude.&#8221; 
 
             `,
-        
+
         references: ` &#8220;Palliative Care&#8221;, <i>Religion and Ethics Newsweekly</i>,
         PBS Episode 245, July 9, 1999.<br>
         <a class='indent'
@@ -1064,17 +1064,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/linda archer.png"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1088,12 +1088,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         familyName: "",
         title: `Biologist, bookstore co-founder
                             `,
-        
+
         birthDate: "09.09.1934",
         birthLocation: "Buenos Argentina",
         deathDate: "12.25.2009",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
              Born in Argentina, Rita Arditti was one of the three
             daughters of a Sephardic Jewish family that had emigrated from Turkey. Under
@@ -1166,7 +1166,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             and University where she taught for 30 years. 
 
             `,
-        
+
         references: ` Based on a personal interview by Sandra Pullman,
             2003.<br>Further information from Jewish Women's Archive &#8220;Women who
             Dared&#8221; exhibit online.<br>
@@ -1181,17 +1181,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.23.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/arditti.jpg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1204,12 +1204,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "W.",
         familyName: "",
         title: `Founder Ethiopian Adbar Women's Alliance`,
-        
+
         birthDate: "ca.1975",
         birthLocation: "Ethiopia",
         deathDate: "",
         deathLocation: "",
-        
+
         narrative: `
 
             A pre-school teacher for ten years, Argaw developed
@@ -1239,7 +1239,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             work, the volunteers have received a variety of awards for public service.
 
             `,
-        
+
         references: `Summary based on personal interview by Sandra Pullman,
             2003.<br>
         `,
@@ -1249,17 +1249,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: [""],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1272,12 +1272,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: '"Josie" Camile',
         familyName: "Santagate",
         title: `Social activist, housing advocate`,
-        
+
         birthDate: "09.17.1937",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "12.08.2004",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
 
             Josie Avakian grew up on Norfolk Street in Somerville. By the 1960s, she had moved to the
@@ -1352,7 +1352,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             on Putnam Avenue, before moving to Jefferson Park.
 
             `,
-        
+
         references: `Jefferson Park Tenant Task Force/Information
             from Mary Russell.<br>
             Cambridge City Council meeting notes:<br>
@@ -1360,8 +1360,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             href="http://www.rwinters.com/council/103105.htm">http://www.rwinters.com/council/103105.htm</a><br>
                 <i>U.S. Census</i> 1930 and 1950.<br>
             <i>Cambridge Chronicle:</i><br>
-            31 July 1958<br>
-            20 August 1959<br>
+            31 Jul 1958<br>
+            20 Aug 1959<br>
             2 Sep 1976<br>
             1 Aug 1974<br>
             20 Oct 1977<br>
@@ -1381,17 +1381,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.13.2025",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/avakian.jpeg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1404,12 +1404,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Anne",
         familyName: "",
         title: `Nursing home volunteer`,
-        
+
         birthDate: "03.01.1959",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "09.19.2000",
         deathLocation: "",
-        
+
         narrative: `
 
             Life-long resident of North Cambridge (she lived at 1 Rice Circle), Louise
@@ -1433,8 +1433,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             Louise's father George Azevedo was a Korean War veteran and house painter.
 
             `,
-        
-        references: `<i>Cambridge Chronicle</i>, June 7, 1973 & October 2, 2000 & May 4, 2006.<br>
+
+        references: `<i>Cambridge Chronicle</i>, 7 Jun 1973, 2 Oct 2000, 4 May 2006.<br>
         <i>Cambridge City Directory</i>, 1972.
         <i>U.S. Census</i>, 1950
         `,
@@ -1444,17 +1444,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "Anthony Beckwith",
         dateEdited: "12.15.2025",
         mostRecentEditNotes: "",
-        
+
         photos: [""],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: false,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1467,12 +1467,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "",
         familyName: "Ward",
         title: `Artitst, fashion designer, choreographer`,
-        
+
         birthDate: "00.00.1940",
         birthLocation: "Cambridge, Massachusetts",
         deathDate: "09.08.2013",
         deathLocation: "Boston, Massachusetts",
-        
+
         narrative: `
         
         After attending Cambridge High & Latin School and then Emerson College in Boston, Barbara Ward Armstrong 
@@ -1514,10 +1514,10 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
     
         `,
-        
+
         references: `
-        <i>The Boston Globe</i>, obituary, September 8, 2013, page B9.<br>
-        <i>The Cambridge Chronicle</i>, 26 June 2002.
+        <i>The Boston Globe</i>, obituary, 8 Sep 2013, page B9.<br>
+        <i>The Cambridge Chronicle</i>, 26 Jun 2002.
         `,
         categories: ["Dancer", "Choreographer", "Artist", "Fashion Designer"],
         authors: "Anthony Beckwith",
@@ -1525,17 +1525,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/armstrong_barbara.png"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1548,12 +1548,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Suzann",
         familyName: "",
         title: `Feminist activist, funder of social movements, tech VP`,
-        
+
         birthDate: "11.01.1951",
         birthLocation: "New York, New York",
         deathDate: "12.26.2021",
         deathLocation: "Cambridge, Massachusetts",
-        
+
         narrative: `
     
 
@@ -1648,14 +1648,14 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
        
     
         `,
-        
+
         references: `
-        Kendall Square weekly <i>Fax</i>, 10 November 1987, 11 April 1989.<br>
+        Kendall Square weekly <i>Fax</i>, 10 Nov 1987, 11 Apr 1989.<br>
         <i>Barnard College Yearbook</i>, 1973<br>
         <i>The Cambridge Chronicle</i>, 13 May 1999.<br>
         <i>Barnard Magazine</i>, Spring 2002:
         <br><a class='indent' href="https://digitalcollections.barnard.edu/do/c67d184c-5edd-485a-b5f0-6c434ed509a6">https://digitalcollections.barnard.edu/do/c67d184c-5edd-485a-b5f0-6c434ed509a6/a> <br>
-        <i>The Boston Globe</i>, May 24, 2017</i>:<br>
+        <i>The Boston Globe</i>, 24 May 2017</i>:<br>
         <a class='indent' href="https://www.boston.com/culture/music/2017/05/24/long-before-boston-calling-amandla-festival-brought-bob-marley-and-social-justice-to-harvard/">https://www.boston.com/culture/music/2017/05/24/long-before-boston-calling-amandla-festival-brought-bob-marley-and-social-justice-to-harvard/</a><br>
 
 
@@ -1670,17 +1670,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/janet_2.jpg", "images_bios/janet_flower.jpg"],
         photoTitles: [],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1693,12 +1693,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "Vivian",
         familyName: "",
         title: `Photographer, businesswoman`,
-        
+
         birthDate: "10.05.1934",
         birthLocation: "Hartford, Connecticut",
         deathDate: "12.12.2025",
         deathLocation: "Walthm, Massachusetts",
-        
+
         narrative: `
         The photographer Frances V. Antupit was born and raised in Hartford, Connecticut. Her mother, Sylvia
         (Feinberg) Antupit, had studied concert piano and attended the Emil Hartman School of Design in New York.
@@ -1797,12 +1797,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
     
         `,
-        
+
         references: `
         <i>The Hartford Courant</i>, 19 Oct 1934<Br>
-        <i>The Cambridge Chronicle</i>, 15 May 1986, 25 February 1999, 25 March 1999, 29 July 2004.<br>
+        <i>The Cambridge Chronicle</i>, 15 May 1986, 25 Feb 1999, 25 Mar 1999, 29 Jul 2004.<br>
 
-        Interview with Frances Antupit by Emily Gonzalez and Meta Partenheimer, February 2018.<br>
+        Interview with Frances Antupit by Emily Gonzalez and Meta Partenheimer, Feb 2018.<br>
         Painting of Koby Studios from Cambridge Historical Commission archives.<br>
 
         Legacy.com obituary:<Br>
@@ -1815,7 +1815,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: [
             "images_bios/Antupit_Frances002.jpg",
             "images_bios/Antupit_Frances003.jpg",
@@ -1823,13 +1823,13 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         ],
         photoTitles: ["", "Photo by Sam Antupit"],
         photoHeights: ["", "450", "400"],
-        
+
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
         organization: false,
         poc: true,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",
@@ -1842,12 +1842,12 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         middleName: "E.",
         familyName: "",
         title: `Public housing advocate`,
-        
+
         birthDate: "",
         birthLocation: "Puerto Rico",
         deathDate: "",
         deathLocation: "",
-        
+
         narrative: `
         
           Sonia has lived in Cambridge public housing since 1992. As a teenager, she met Boston politician and community organizer
@@ -1858,7 +1858,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             If you are intested in helping to tell the stories of Cambridge women like Sonia Andujar, <a href="https://cwhp.cambridgema.gov/about.html">consider joining us as
             a volunteer</a> </i>
             `,
-        
+
         references: `
        Mel King Institute:<Br>
        <a class="indent" href="https://www.melkinginstitute.org/sonia-andujar-spotlight">https://www.melkinginstitute.org/sonia-andujar-spotlight</a>
@@ -1881,17 +1881,17 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         editors: "",
         dateEdited: "",
         mostRecentEditNotes: "",
-        
+
         photos: ["images_bios/andujar_sonia.png"],
         photoTitles: ["Source: MassUnion website"],
         photoHeights: [],
-        
+
         carouselMember: true,
         addressFound: false,
         workInProgress: false,
         organization: false,
         poc: false,
-        
+
         funFact: "",
         funFactImage: "",
         firstFact: "",

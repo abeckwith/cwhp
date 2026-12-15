@@ -36,7 +36,7 @@ deathLocation: "",
         references: ` Oral interview by Sarah Boyer.<br>
         <i>City of Cambridge
             vital statistics</i>, Cambridge City Clerk's office.<br>
-            <i>Cambridge Chronicle</i>, February 6, 2002.
+            <i>Cambridge Chronicle</i>, 6 Feb 2002.
         `,
 categories: ["Musician"],
 authors: "CWHP volunteers",
@@ -320,7 +320,7 @@ deathLocation: "Cambridge, Massachusetts",
         <a class='indent' href="https://web.archive.org/web/20100702164440/http://www.english.illinois.edu/maps/poets/g_l/gluck/about.htm">https://web.archive.org/web/20100702164440/http://www.english.illinois.edu/maps/poets/g_l/gluck/about.htm</a>
             <br>
         
-            <i>The Cambridge Chronicle</i>, 3 September 2003.
+            <i>The Cambridge Chronicle</i>, 3 Sep 2003.
             <br>
             Image from <a href="https://en.wikipedia.org/wiki/Louise_Gl%C3%BCck" >ttps://en.wikipedia.org/wiki/Louise_Gl%C3%BCck</a>
         `,
@@ -433,15 +433,15 @@ deathLocation: "Cambridge, Massachusetts",
             `,
 
         references: `
-            Obituary, <i>The Boston Globe</i>, , May 14, 2008. <br>
+            Obituary, <i>The Boston Globe</i>, 14 May 2008. <br>
             Bryan Marquard. &#8220;Miriam Goodman, 69; poet also nurtured others' art&#8221;
-            <i>The Boston Globe</i>, May 16, 2008.
+            <i>The Boston Globe</i>, 16 May 2008.
            <br>
             Leslie Lawrence &#8220;Miriam Goodman, Poet, 1938-2008&#8221; We Remember, Jewish
             Women's Archive website.<br>
             Miriam Goodman online web site.<br>
-            Press release, Griffin Museum of Photography, April 2, 2009.<br>
-            <i>The Cambridge Chronicle</i>,  9 April 1981.
+            Press release, Griffin Museum of Photography, 2 Apr 2009.<br>
+            <i>The Cambridge Chronicle</i>,  9 Apr 1981.
             <br><i>Poetry Foundation</i> Aug. 1993:<br>
             <a class='indent' href="https://www.poetryfoundation.org/poetrymagazine/browse?volume=162&issue=5&page=27">
             https://www.poetryfoundation.org/poetrymagazine/browse?volume=162&issue=5&page=27</a>
@@ -531,7 +531,7 @@ deathLocation: "Simancas, Spain",
 
         references: ` Kathleen E. LeMieux; Massachusetts Historical Society,
             Alice Bache Gould'papers Guidie to the Collection.<br>
-            &#8220;Alice in Seville&#8221; Time magazine July 7, 1952.<br>
+            &#8220;Alice in Seville&#8221; Time magazine 7 Jul 1952.<br>
             Image from wikipedia.com:<br>
              <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Bache_Gould">https://en.wikipedia.org/wiki/Alice_Bache_Gould</a>
         `,
@@ -660,7 +660,7 @@ deathLocation: "Cambridge, Massachusetts",
             Graham and Parks Alternative School web site<br>
             <i>Metropolis Magazine</i>, Harvard inc., 2001.<br>
             <i>Cambridge City Directory</i>, 1972.<br>
-            <i>The Cambridge Chronicle</i>,  17 April 1980.<br>
+            <i>The Cambridge Chronicle</i>,  17 Apr 1980.<br>
             Photo from legacy.com:<br>
             <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590">https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590/a>
 
@@ -767,7 +767,7 @@ deathLocation: "Cambridge, Massachusetts",
                 post, 4/21/2017,</span> <span>
                 <a href="https://www.facebook.com/pg/YWCACambMA/photos/?tab=album&amp;album_id=10155047494801125" >https://www.facebook.com/pg/YWCACambMA/photos/?tab=album&amp;album_id=10155047494801125</a></span><br>
             <br>
-          <i>The Cambridge Chronicle</i>,  25 June 2003
+          <i>The Cambridge Chronicle</i>,  25 Jun 2003
 
         `,
 categories: ["Activist", "Teacher/Educator"],
@@ -876,7 +876,7 @@ deathLocation: "Cambridge, Massachusetts",
             99. `,
 
         references: `
-            Cambridge <i>Tab</i> Feb. 25, 1999.<br>
+            Cambridge <i>Tab</i> 25 Feb 1999.<br>
             <i>4word</i> article, November 2003, &quot;A Conversation with Suzanne Revaleon
             Green&quot;.<br>
             Cambridge Historical Commission files<i>.<br>
@@ -1145,14 +1145,14 @@ deathLocation: "",
 `,
 
         references: ` 
-          Oral interview by Anthony Beckwith, December 8, 2025.<br>
+          Oral interview by Anthony Beckwith, 8 Dec 2025.<br>
         MIT Black History article: <br>
         <a class='indent' href="https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965">https://www.blackhistory.mit.edu/archive/yvonne-harris-and-sherry-glanville-ca-1965</a><br>
-        Upworthy.com, March 29, 2020<:<br>
+        Upworthy.com, 29 Mar 2020<:<br>
          <a class='indent' href="https://www.upworthy.com/cambridge-community-center" >"How this beloved, 90-year-old community center continues to be a haven for so many to this day"</a><br>
 
         CCC Facebook post:<br> 
-        <a class='indent' href="https://www.facebook.com/CambCommCenter/posts/meet-yvonne-gittens-recipient-of-the-2019-janet-ms-k-kendrick-sisters-of-the-cen/10162414874505357/" >"Meet Yvonne Gittens"</a>,  Oct. 7, 2019<br>
+        <a class='indent' href="https://www.facebook.com/CambCommCenter/posts/meet-yvonne-gittens-recipient-of-the-2019-janet-ms-k-kendrick-sisters-of-the-cen/10162414874505357/" >"Meet Yvonne Gittens"</a>,  7 Oct 2019<br>
         <a href="https://www.bhacambridge.org/" >Black History In Action website</a> <br>
         
              `,
@@ -1259,12 +1259,12 @@ deathLocation: "Weymouth, Massachusetts",
         Find-a-Grave:<br>
         <a class="indent" href="https://www.findagrave.com/memorial/111543240/mary_louise-goodhue">https://www.findagrave.com/memorial/111543240/mary_louise-goodhue</a><Br>
         "Only Woman Maker of Stained Glass: Mrs. Harry Goodhue Wins Pilgrim Hall Contest." <i>Boston Daily Globe</i>, 
-        04 July 1920, p. 56. <Br>
-        "Harry W. Goodhue Dead in Providence." <i>Daily Boston Globe</i>, 14 Aug. 1931, p. 19. <br>
+        4 Jul 1920, p. 56. <Br>
+        "Harry W. Goodhue Dead in Providence." <i>Daily Boston Globe</i>, 14 Aug 1931, p. 19. <br>
         <i>The Washington Post</i>,  1927-07-03:<Br>
         <a class='indent' href="https://archive.org/details/per_washington-post_1927-07-03_18644/mode/2up?q=%22mary+louise+goodhue%22"> https://archive.org/details/per_washington-post_1927-07-03_18644/mode/2up?q=%22mary+louise+goodhue%22</a><br>
             Pilgrim Hall photo by Julie Sloan<br>
-        <i>Musical Courier</i>, Dec. 7, 1935:<Br>
+        <i>Musical Courier</i>, 7 Dec 1935:<Br>
         <a class='indent' href="https://archive.org/details/sim_music-magazine-and-musical-courier_1935-12-07_111_14/page/16/">https://archive.org/details/sim_music-magazine-and-musical-courier_1935-12-07_111_14/page/16/</a>
         <Br>
         <i>Cambridge City Directories</i>, 1908, 1918.<br>
@@ -1336,10 +1336,10 @@ deathLocation: "Cambridge, Massachusetts",
 `,
 
         references: ` 
-        <i>The Cambridge Tab</i>, 1 December 1982.<br>
-        <i>The Cambridge Chronicle</i>, 1 December 1983.<br>
+        <i>The Cambridge Tab</i>, 1 Dec 1982.<br>
+        <i>The Cambridge Chronicle</i>, 1 Dec 1983.<br>
 
-        <i>The Boston Globe</i>, Jun 28, 1986.<Br>
+        <i>The Boston Globe</i>, 28 Jun 1986.<Br>
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/gladys-gifford-obituary?id=57914880">https://www.legacy.com/us/obituaries/bostonglobe/name/gladys-gifford-obituary?id=57914880</a>
         <Br><br>

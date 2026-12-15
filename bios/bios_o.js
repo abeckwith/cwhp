@@ -63,7 +63,7 @@ deathLocation: "",
             The Oral History Center archive is housed at Northeastern University<br> 
             <a
             class='indent' href="https://repository.library.northeastern.edu/collections/neu:cj82kw07t" >https://repository.library.northeastern.edu/collections/neu:cj82kw07t</a>.
-        <br><i>The Cambridge Chronicle</i>,  20 April 1989.<br>
+        <br><i>The Cambridge Chronicle</i>,  20 Apr 1989.<br>
         Photo from Northeastern University:<br> 
         <a class='indent' href="https://repository.library.northeastern.edu/files/neu:m0427d80x">
         https://repository.library.northeastern.edu/files/neu:m0427d80x</a>
@@ -156,7 +156,7 @@ deathLocation: "",
 
         references: ` &quot;Friend of Longfellow: Playmate of Lowell,&quot;
             obituary of Caroline F. Orne. <br>
-            <i>Cambridge Chronicle</i>, February 11, 1905.<br>
+            <i>Cambridge Chronicle</i>, 11 Feb 1905.<br>
             Orne family biographies and landmark
                 report for Orne's home at 107 Auburn Street, Cambridge Historical Commission.
             <i>Who's Who in America</i> (1905).<br>

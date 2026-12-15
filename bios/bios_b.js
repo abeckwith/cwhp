@@ -67,7 +67,7 @@ b_bios = [
         Iris Fanger,
             &#8220;Women's Work Informs Back Porch Project&#8221<br> <i>Dance Magazine</i>,
             May 2000.<br>
-            <i>Cambridge Chornicle</i> 29 January 1991, 21 October 1993, 17 April 1997.
+            <i>Cambridge Chornicle</i> 29 Jan 1991, 21 Oct 1993, 17 Apr 1997.
 
 
         `,
@@ -196,7 +196,7 @@ b_bios = [
             Laureate</i>, 1946, (Twayne Publishers, 1964).<br>
             Image from wikipedia.com: <br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Emily_Greene_Balch">https://en.wikipedia.org/wiki/Emily_Greene_Balch</a><br>
-            <i>The Cambridge Chronicle</i>, Feb. 10, 1900, May 10 1913, Jan. 3 1957.
+            <i>The Cambridge Chronicle</i>, 10 Feb 1900, 10 May 1913, 3 Jan 1957.
 
         `,
         categories: ["Activist", "Economist", "Editor"],
@@ -297,7 +297,7 @@ b_bios = [
         <a class='indent' href="https://baldwin.cpsd.us/">https://baldwin.cpsd.us/</a>
             <br>Image from wikipedia<br>
             <i>Cambridge City Directory</i>, 1899.<br>
-            <i>The Cambridge Chronicle</i>, 14 October 1893.
+            <i>The Cambridge Chronicle</i>, 14 Oct 1893.
             <br><i>The Crisis</i>, August 1915:
             <br><a class='indent' href="https://www.marxists.org/history/usa/workers/civil-rights/crisis/0800-crisis-v10n04-w058.pdf">https://www.marxists.org/history/usa/workers/civil-rights/crisis/0800-crisis-v10n04-w058.pdf</a>
 
@@ -377,9 +377,9 @@ b_bios = [
 
             `,
         
-        references: ` <i>The Boston Globe</i>, November 9, 1901.<br>
+        references: ` <i>The Boston Globe</i>, 9 Nov 1901.<br>
         <i>
-        The Cambridge Chronicle</i>, November 9, 1901.
+        The Cambridge Chronicle</i>, 9 Nov 1901.
         `,
         categories: ["Abolitionist", "Refugee"],
         authors: "CWHP volunteers",
@@ -444,10 +444,10 @@ b_bios = [
 
             `,
         
-        references: ` <i>The Boston Globe</i>, June 25, 1999.<br>
-        <i>The Cambridge Chronicle</i>,  17 June 1999.
+        references: ` <i>The Boston Globe</i>, 25 Jun 1999.<br>
+        <i>The Cambridge Chronicle</i>,  17 Jun 1999.
         <br><i>Cambridge City Directory</i>, 1965.<br>
-        <i>The Boston Globe</i>, Sep 12, 1945.
+        <i>The Boston Globe</i>, 12 Sep 1945.
 
         `,
         categories: ["Community Leader", "Pilot"],
@@ -622,10 +622,10 @@ b_bios = [
             `,
         
         references: `<i>Cambridge Chronicle:</i><br>
-        Jun. 16, 1966<br>Jan. 12, 1967<br>
-        June 8, 1995<br>June 12, 1997<br>
-        April 25, 2001<br>
-        Images from <i>The Boston Globe</i>,  Apr 24, 2001, March 3, 2014.
+        16 Jun 1966<br>12 Jan 1967<br>
+        8 Jun 1995<br>12 Jun 1997<br>
+        25 Apr 2001<br>
+        Images from <i>The Boston Globe</i>,  24 Apr 2001, 3 Mar 2014.
         `,
         categories: ["Businesswoman", "Volunteer"],
         authors: "CWHP volunteers",
@@ -1097,11 +1097,11 @@ b_bios = [
                 History
                 Project</i>of Schlesinger Library.
                 <br>
-                <i>The Cambridge Chronicle</i>, 23 July 1921, 3 October 1930, 6 August 1921, 28 November 1930, 
-                14 October 1937, 18 June 1953, 20 May 1954, 4 
-            August 1955, 3 December 1942,  15 June 1967.<Br>
+                <i>The Cambridge Chronicle</i>, 23 Jul 1921, 3 Oct 1930, 6 Aug 1921, 28 Nov 1930, 
+                14 Oct 1937, 18 Jun 1953, 20 May 1954, 4 
+            Aug 1955, 3 Dec 1942,  15 Jun 1967.<Br>
 
-            <i>The Cambridge Tribune</i>,  13 December 1930.<br>
+            <i>The Cambridge Tribune</i>,  13 Dec 1930.<br>
                 <i>U.S., Social Security Death Index</i>, 1935-2014.
 
 
@@ -1208,7 +1208,7 @@ b_bios = [
         references: `
 
             Tony Chamberlain. &#8220;Berman, a women's movement unto herself with 3 unofficial
-            wins&#8221; <i>The Boston Globe</i>, April 16, 2006.<br>
+            wins&#8221; <i>The Boston Globe</i>, 16 Apr 2006.<br>
             Hal Higdon, <i>Boston: A Century of Running</i> (1995).<br>
             Sara Mae Berman, personal communication.<br>
             Photograph by Jaye R. Phillips, from the personal collection of Sara Mae Berman.<br>
@@ -1313,7 +1313,7 @@ b_bios = [
         
         references: ` David Walton, &#8220;Gotham when they were Young&#8221;
 
-            <i>New York Times</i> June 9, 2002.<br>
+            <i>New York Times</i> Jun 9, 2002.<br>
             Christopher Lehmann-Haupt. &#8220;Whats
             in a Name: Ima Hogg Knew&#8221;
             <i> NY Times</i>, January 1997.<br>
@@ -1479,7 +1479,7 @@ b_bios = [
             `,
         
         references: ` &quot;Elizabeth Bishop&quot;. The Academy of American
-            Poets &#8211; Elizabeth Bishop. Date accessed 30 November 2005<br>
+            Poets &#8211; Elizabeth Bishop. Date accessed 30 Nov 2005<br>
             <a class='indent'
                 href="http://www.poets.org/poet.php/prmPID/7" >http://www.poets.org/poet.php/prmPID/7</a><br>
             Lensing, George S. and Colwell, Anne Agnes. &quot;About Elizabeth Bishop&quot;.<br>
@@ -1650,7 +1650,7 @@ b_bios = [
             <br>
             George Grantham Bain Collection, Library of Congress.
             <br><i>Cambridge City Directory</i>, 1944.<br>
-            <i>The Cambridge Chronicle</i>, 6 June 1935.
+            <i>The Cambridge Chronicle</i>, 6 Jun 1935.
 
 
         `,
@@ -1755,10 +1755,10 @@ b_bios = [
 
             `,
         
-        references: ` <i>The Boston Globe </i>September 3, 2007, obituary.<br>
-            <i>Cambridge Chronicle</i>, obituary, August 23, 2007.<br>
-            <i>The Cambridge Chronicle</i>, 20 April 1995.<br>
-               <i>The Boston Globe</i>, Oct 08, 1989, Page 443.
+        references: ` <i>The Boston Globe </i>3 Sept 2007, obituary.<br>
+            <i>Cambridge Chronicle</i>, obituary, 23 Aug 2007.<br>
+            <i>The Cambridge Chronicle</i>, 20 Apr 1995.<br>
+               <i>The Boston Globe</i>, 8 Oct 1989, Page 443.
 
         `,
         categories: ["Activist"],
@@ -2084,7 +2084,7 @@ b_bios = [
 
             `,
         
-        references: `<i>The Boston Globe </i>July 17, 2005.
+        references: `<i>The Boston Globe </i>17 Jul 2005.
         <br><i>Cambridge City Directory</i>, 1971.<br>
         Legacy.com obituary:<br>
         <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/hermine-brand-obituary?id=26471657">
@@ -2371,7 +2371,7 @@ b_bios = [
         </i>Boston, MA: Three Bean Press, 2011.<br>  The Brass Sisters' s website: only available in archive form:
             <br><a class="indent" href="https://web.archive.org/web/20250923152002/http://www.thebrasssisters.com/">https://web.archive.org/web/20250923152002/http://www.thebrasssisters.com/</a>
 <br>
-        <i>The Boston Globe</i>, Sept. 12, 2022</p>
+        <i>The Boston Globe</i>, 12 Sep 2022</p>
      
 
         `,
@@ -2759,7 +2759,7 @@ b_bios = [
 
             `,
         
-        references: ` <i>Cambridge Chronicle</i>, Oct. 20, 1999, 4 December 1975
+        references: ` <i>Cambridge Chronicle</i>, 20 Oct 1999, 4 Dece 1975
         <br><I>Cambridge City Directory</i>, 1954<br>
         <i>Cambridge High and Latin yearbook</i>, 1917<br>
         <i>Massachusetts Birth Records</i>, 1840-1915
@@ -2986,9 +2986,9 @@ b_bios = [
 
             `,
         
-        references: `<i>Cambridge Chronicle</i>, May 7, 1959, January 29, 1991, September 30, 1999.
+        references: `<i>Cambridge Chronicle</i>, 7 May 1959, 29 Jan 1991, 30 Sep 1999.
         <br><i>The Boston Globe</i>
-        Thu, Sep 30, 1999, page 77.
+        30 Sep 1999, page 77.
         `,
         categories: ["Teacher/Educator"],
         authors: "CWHP volunteers",
@@ -3044,7 +3044,7 @@ b_bios = [
             
             `,
         
-        references: ` <i>Cambridge Chronicle</i>,  16 April 1953, 12 August 1999.
+        references: ` <i>Cambridge Chronicle</i>,  16 Apr 1953, 12 Aug 1999.
 
         `,
         categories: ["Community Leader"],
@@ -3134,7 +3134,7 @@ b_bios = [
             `,
         
         references: `
-        <i>Cambridge Chronicle</i> 8 January 1970,  April 3, 2002, 14 July 1983, 22 September 1983, 8 March 1984, 14 February 1985, July 22, 1999.<br>
+        <i>Cambridge Chronicle</i> 8 Jan 1970,  Apr 3, 2002, 14 Jul 1983, 22 Sep 1983, 8 Mar1984, 14 Feb 1985, Jul 22, 1999.<br>
         <i>Massachusetts, U.S., Death Index</i>, 1970-2003.<br>
         <i>U.S. Census</i>, 1930.
         `,
@@ -3195,9 +3195,9 @@ b_bios = [
 
             `,
         
-        references: `<i>Cambridge Chronicle</i>, 2 February, 2000.
+        references: `<i>Cambridge Chronicle</i>, 2 Feb 2000.
         <br><i>Cambridge City Directory</i>, 1972.<br>
-        <i>The Cambridge Tribune</i>, 23 November 1918.<br>
+        <i>The Cambridge Tribune</i>, 23 Nov 1918.<br>
         <i>U.S. Census</i> 1910, 1920, 1930.<br>
         Birthdate from ancestry.com<br> <a class='indent' href="https://www.ancestry.com/family-tree/person/tree/119672567/person/230193076280/facts">https://www.ancestry.com/family-tree/person/tree/119672567/person/230193076280/facts</a>
 
@@ -3262,7 +3262,7 @@ b_bios = [
 
             `,
         
-        references: ` <i>Cambridge Chronicle</i>, Sept. 16, 1999.<br>
+        references: ` <i>Cambridge Chronicle</i>, 16 Sep 1999.<br>
         <i>US Census</i> 1910, 1941.<br>
         King Institute at Stanford University:
         <br>
@@ -3760,8 +3760,8 @@ b_bios = [
             `,
         
         references: `
-            <i>Cambridge Chronicle</i>:<br>30 July 1910<br>9 May 1925<br>24 September 1927<br>22 August 1930
-            <br>9 February 1950<br>24 May 1962<br>14 June 1979<br>5 October 1989<br>
+            <i>Cambridge Chronicle</i>:<br>30 Jul 1910<br>9 May 1925<br>24 Sep1927<br>22 Aug 1930
+            <br>9 Feb 1950<br>24 May 1962<br>14 Jun 1979<br>5 Oct 1989<br>
             <i>Cambridge City Directory</i> 1954, 1961.
         `,
         categories: ["Telephone company worker", "Library Trustee"],
@@ -3894,7 +3894,7 @@ b_bios = [
          University of Arizona's Sanctuary Movement Papers:<br>     
         <a class='indent' href="https://lib.arizona.edu/special-collections/collections/sanctuary-movement-trial-papers">https://lib.arizona.edu/special-collections/collections/sanctuary-movement-trial-papers</a>
         <br>
-        <i>The Cambridge Chronicle</i>, 10 October 1996, 15 January 1998<br>
+        <i>The Cambridge Chronicle</i>, 10 Oct 1996, 15 Jan 1998<br>
         <i>Claremont Courier</i> Obituary:<br>
         <a class='indent' href="https://claremont-courier.com/obituaries/t22635-nicgorski-33107/">https://claremont-courier.com/obituaries/t22635-nicgorski-33107/</a>
         <Br>
@@ -3948,7 +3948,7 @@ b_bios = [
             `,
         
         references: `
-        <i>The Cambridge Chronicle</i>, 8 February 1919.<br><Br>
+        <i>The Cambridge Chronicle</i>, 8 Feb 1919.<br><Br>
 
         Psi Omega:<br>
 
@@ -3970,7 +3970,7 @@ b_bios = [
         photos: ["images_bios/ednabrown.jpg", "images_bios/ednabrown2.png"],
         photoTitles: [
             "Source: Alpha Kappa Alpha Sorority webpage",
-            "Cambridge Chronicle, Feb. 8, 1919",
+            "Cambridge Chronicle, 8 Feb 1919",
         ],
         photoHeights: ["", "120"],
         

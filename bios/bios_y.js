@@ -225,7 +225,7 @@ deathLocation: "Newton, Massachusetts",
         Papers, Immigration History Research Center, College of Liberal Arts, University
         of Minnesota <br> Obituary, Gloria Negri &#8220;Anna Yona at 98; hosted Italian-Hour
         radio show&#8221;.
-        <br> <i>The Boston Globe</i>, October 15, 2006
+        <br> <i>The Boston Globe</i>, 15 Oct 2006
         <br><i>Cambridge City Directory</i>, 1972,<br>
         Image and quote from <i>Printed Matter</i>, Centro Primo Levi Online Monthly:
 

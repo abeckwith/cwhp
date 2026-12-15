@@ -81,8 +81,8 @@ deathLocation: "Cambridge, Massachusetts",
             Papers.`,
 
         references: `
-            Dinitia Smith, &#8220;How Curious George Escaped the Nazis&#8221; NY Times September
-            13, 2005.<br>
+            Dinitia Smith, &#8220;How Curious George Escaped the Nazis&#8221; NY Times 13 Sep
+            2005.<br>
             Louise Borden, <i>The Journey That Saved Curious George: The True Wartime Escape
                 of Margret and H. A. Rey</i> (Houghton Mifflin. 2005).<br>
             Finding Aid to the H.A. and Margret Rey Papers, De Grummond Children's
@@ -90,7 +90,7 @@ deathLocation: "Cambridge, Massachusetts",
             Margret Rey biography, Greenville Public Library web site, Greenville, R.I.
             <br>
             Amy Miller, &quot;Curious George moves into Harvard Square,&quot; <i>Cambridge
-                Chronicle</i>, July 25, 1996.<br>
+                Chronicle</i>, 25 Jul 1996.<br>
             <br><i>Cambridge City Directory</i>, 1965.
         <br><i>Christian Science Monitor</i> interview, May 23, 1996:<br>
         <a class='indent' href="https://www.csmonitor.com/1996/0523/052396.feat.books.3.html">https://www.csmonitor.com/1996/0523/052396.feat.books.3.html</a>
@@ -158,7 +158,7 @@ deathLocation: "Tucson, Arizona",
             Roe died in Tucson Arizona in 1991.`,
 
         references: `<i>
-                New York Times</i> Anne Roe obit June 4, 1991.<br>
+                New York Times</i> Anne Roe obit 4 Jun 1991.<br>
             Super, Donald E., &#8220;Anne Roe 1904-1991&#8221;, <i>The Counseling Psychologist</i>,
             Vol. 20, No. 4, 734-736 (1992).<br>
             Wrenn, Robert L., &quot;The Evolution of Anne Roe,&quot; <i>J Counseling &amp;
@@ -257,8 +257,8 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: `<i>
             </i>Nomination and family information provided by George Roorbach.<br>
-            Obituary, <i>The Boston Herald</i>, March 2, 1964.<br>
-            Obituary, <i>Boston Traveler</i>, March 2, 1964.<br>
+            Obituary, <i>The Boston Herald</i>, 2 Mar 1964.<br>
+            Obituary, <i>Boston Traveler</i>, 2 Mar 1964.<br>
             Roorbach, Anne. &#8220;Harvard's Glass Flowers.&#8221; <i>American German
                 Review</i>, June 1937, 14-17.
                 <br><i>Cambridge City Directory</i>, 1921.
@@ -337,11 +337,11 @@ deathLocation: "Tucson, Arizona",
             months before Orlov's own death. `,
 
         references: ` &#8220;Ann Orlov Rubinow,&#8221; obituary news
-            article by Bryan Marquard, <i>Boston Globe</i>, January 25, 2007.<br>
+            article by Bryan Marquard, <i>Boston Globe</i>, 25 Jan 2007.<br>
             Obituary, <i>Cambridge Chronicle</i>
-            (under Betty A. Rubinow) January 22, 2007.<br>
+            (under Betty A. Rubinow) 22 Jan 2007.<br>
             <i>Cambridge City Directory</i>, 1961.<br>
-            <i>The Boston Globe</i>, Jan 25, 2007.<br>
+            <i>The Boston Globe</i>, 25 Jan 2007.<br>
             <br>Image from <i>Vermont Community Newspaper Group</i>:<br>
             <A class='indent' href="https://www.vtcng.com/stowereporter/archives/betty-ann-orlov-rubinow/article_5b7f7b21-06cb-5708-ae30-d74b45d2059f.html" >
             https://www.vtcng.com/stowereporter/archives/betty-ann-orlov-rubinow/article_5b7f7b21-06cb-5708-ae30-d74b45d2059f.html</a>
@@ -403,7 +403,7 @@ deathLocation: "Waltham, Massachusetts",
         <a class="indent" href="https://www.digitalcommonwealth.org/collections/commonwealth:m326pn01h">https://www.digitalcommonwealth.org/collections/commonwealth:m326pn01h</a>
         <br><br>
 
-        <i>The Cambridge Chronicle</i>, 20 December 1973        `,
+        <i>The Cambridge Chronicle</i>, 20 Dece 1973        `,
 categories: ["Librarian"],
 authors: "Anthony Beckwith",
 dateCreated: "10.27.2026",
@@ -472,9 +472,9 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: ` 
        Ancestry.com results for <i>U.S. Phone and Address Directories</i>, 1995-1997, 1998-2002<Br>
-        <i>The Boston Globe</i>, October 21, 1993<Br>
+        <i>The Boston Globe</i>, 21 Oct 1993<Br>
         <i>The Buffalo News</i>, Jan 30, 2016<Br>
-        <i>The Cambridge Chronicle</i>, 2 December 1993, 13 January 1994, 3 March 1994, 28 January 2016<Br>
+        <i>The Cambridge Chronicle</i>, 2 Dec 1993, 13 Jan 1994, 3 Mar 1994, 28 Jan 2016<Br>
         Burchfield Penny Art Center:<br>
         <a class="indent" href="https://burchfieldpenney.org/art-and-artists/people/profile:jennifer-regan/">https://burchfieldpenney.org/art-and-artists/people/profile:jennifer-regan/</a>
         <br><br>

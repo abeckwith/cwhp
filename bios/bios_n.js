@@ -183,7 +183,7 @@ n_bios = [
          University of Arizona's Sanctuary Movement Papers:<br>     
         <a class='indent' href="https://lib.arizona.edu/special-collections/collections/sanctuary-movement-trial-papers">https://lib.arizona.edu/special-collections/collections/sanctuary-movement-trial-papers</a>
         <br>
-        <i>The Cambridge Chronicle</i>, 10 October 1996, 15 January 1998<br>
+        <i>The Cambridge Chronicle</i>, 10 Oct 1996, 15 Jan 1998<br>
         <i>Claremont Courier</i> Obituary:<br>
         <a class='indent' href="https://claremont-courier.com/obituaries/t22635-nicgorski-33107/">https://claremont-courier.com/obituaries/t22635-nicgorski-33107/</a>
         <Br>
@@ -245,7 +245,7 @@ n_bios = [
             `,
 
         references: `
-        <i>The Cambridge Chronicle</i>, 1 April 1976.<br>
+        <i>The Cambridge Chronicle</i>, 1 Apr 1976.<br>
        Cambridge Community Foundation:<br>
        <A class="indent" href="https://cambridgecf.org/cultural-visionary-barbara-norfleet/">https://cambridgecf.org/cultural-visionary-barbara-norfleet/</a>
        <br><Br>

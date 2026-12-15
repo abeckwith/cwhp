@@ -46,8 +46,8 @@ deathLocation: "",
         references: `<i>George Wright Collection</i> at the Cambridge Historical
             Society<br>37th
             Annual Report of Cambridge Social Union.
-            <br><i>4word</i>, October 2001.<br>
-            <i>Cambridge Chronicle</i>, 28 January 1971.
+            <br><i>4word</i>, Oct 2001.<br>
+            <i>Cambridge Chronicle</i>, 28 Jan 1971.
         `,
 categories: ["Social/Philanthropic Organization"],
 authors: "CWHP volunteers",
@@ -136,7 +136,7 @@ deathLocation: "",
 
         references: ` Schlesinger Library Archive finding aids for the
             Cambridge Political Equality Association and for Grace A Johnson.<br>
-               <i>The Cambridge Tribune</i>,  30 January 1909.<br>
+               <i>The Cambridge Tribune</i>,  30 Jan 1909.<br>
            <i>The Cambridge Sentinel</i>,  26 May 1917.<br>
             Image from Ida M. Tarbell Collection, 1890-1944, Merrick Archives and Special Collections, Pelletier Library, Allegheny College.
         `,
@@ -431,7 +431,7 @@ deathLocation: "Franklin, New Hampshire",
                 <a class='indent' href="https://en.wikipedia.org/wiki/Cornelia_James_Cannon" >https://en.wikipedia.org/wiki/Cornelia_James_Cannon</a>
             <br><i>Cambridge City Directory</i>, 1968.
             <br><i>Cornelia James Cannon and the Future American Race Paperback</i>,  Maria I. Diedrich, University of Massachusetts Press, January, 2011.
-        <br><i>The Cambridge Chronicle</i>, 2 December 1922, 22 December 1938.
+        <br><i>The Cambridge Chronicle</i>, 2 Dec 1922, 22 Dec 1938.
 
 
         `,
@@ -495,7 +495,7 @@ deathLocation: "",
             Hospital.`,
 
         references: `
-            <i>27th Annual report of Cambridge Social Union</i> October 31, 1889, p 12,
+            <i>27th Annual report of Cambridge Social Union</i> 31 Oct 1889, p 12,
             (see George Wright Collection at The Cambridge Historical Society).
             <br>
             <i>Cambridge Tribune</i>, October 1892 <br>
@@ -508,7 +508,7 @@ deathLocation: "",
             Christian Association, 1896).<br>
             Jennie Cunningham Croly, &#8220;The Cantabrigia Club&#8221; in <i>The History
                 of the Woman's Club Movement in America</i>, New York, 1898.
-                <br>Photo from <i>The Cambridge Tribune</i>,  29 October 1892.
+                <br>Photo from <i>The Cambridge Tribune</i>,  29 Oct 1892.
 
         `,
 categories: ["Social/Philanthropic Organization", "Women's Club"],
@@ -651,10 +651,10 @@ deathLocation: "Cambridge, Massachusetts",
             Her final book, <i>The Academic Achievement Challenge: What Really Works in
                 Classrooms</i>, was published after her death in 2000.`,
 
-        references: `<i>Cambridge Chronicle</i>, December 2, 1999.<br>
+        references: `<i>Cambridge Chronicle</i>, 2 Dec 1999.<br>
             <a
                 href="http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html" >http://education.stateuniversity.com/pages/1819/Chall-Jeanne-1921-1999.html</a><br>
-            <i>Harvard Gazette</i> obituary December 2 1999.<br><Br>
+            <i>Harvard Gazette</i> obituary 2 Dec 1999.<br><Br>
             Wikipedia page:<br>
             <a class="indent" href="https://en.wikipedia.org/wiki/Jeanne_Chall">https://en.wikipedia.org/wiki/Jeanne_Chall</a>
         `,
@@ -855,9 +855,9 @@ deathLocation: "Montecito, California",
              <a class='indent' href="https://historycambridge.org/articles/julia-childs-kitchen/" >https://historycambridge.org/articles/julia-childs-kitchen/</a><br>
             <i>America's Master Chef Looks at the Highlights, Culinary and Otherwise, of the City and its Neighbor, Cambridge</i> by Barbara
             Beckwith, USAir Magazine, March, 1996.<br>
-            <i>The Cambridge Chronicle</i>, 11 March 1976.<br>
+            <i>The Cambridge Chronicle</i>, 11 Mar 1976.<br>
             Goodbye, Julia Child"
-            Nov.9, 2001, <i>All Things Considered</i>, NRP:<br>
+            9 Nov 2001, <i>All Things Considered</i>, NRP:<br>
             <a class='indent' href="https://www.npr.org/2001/11/09/1133015/goodbye-julia-child">https://www.npr.org/2001/11/09/1133015/goodbye-julia-child</a>
 
         `,
@@ -922,8 +922,8 @@ deathLocation: "",
             <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >
                 https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf
             </a><br>
-            Photo: <i>Cambridge Chronicle</i>, 18 November 1971.<br>
-            <i>Cambridge Chronicle</i>, 18 November 1971.<br>
+            Photo: <i>Cambridge Chronicle</i>, 18 Nov 1971.<br>
+            <i>Cambridge Chronicle</i>, 18 Nov 1971.<br>
             The Child Care Resource Center archive is housed at Schlesinger
             Library, Radcliffe Institute.
 
@@ -1071,7 +1071,7 @@ deathLocation: "",
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i>
             guidebook, 2019: <a
                 href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf">https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a>
-<br>Photo: <i>Cambridge Chronicle</i>, 24 October 1989.
+<br>Photo: <i>Cambridge Chronicle</i>, 24 Oct 1989.
         `,
 categories: ["Business or Service Provider (Women-Owned, Feminist)"],
 authors: "Kimm Topping",
@@ -1351,7 +1351,7 @@ deathLocation: "",
             Newkirk, McDonald, &quot;Sleeping Lucy.&quot; Published by the Author, 30 W.
             Chicago Avenue, Chicago, Illinois, 1973.<br>
             Image from Vermont Historical Society.
-            <br><i>The Cambridge Tribune</i>, 1 June 1895, 19 October 1895, 23 November 1895.<br>
+            <br><i>The Cambridge Tribune</i>, 1 Jun 1895, 19 Oct 1895, 23 Nov 1895.<br>
             <i>The Cambridge Chronicle</i>, 24 May 1973.
         `,
 categories: ["Clairvoyant"],
@@ -1437,7 +1437,7 @@ deathLocation: "",
             <br>Centro Presente's 25th Anniversary and Holiday Fiesta
            
             <br>
-            <i>Cambridge Chronicle</i>, December 21, 2006.
+            <i>Cambridge Chronicle</i>, 21 Dec 2006.
             <br>Photo courtesy of Rose Marie Cummins.
         `,
 categories: [""],
@@ -1628,7 +1628,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         WGBH website:<br>
         <a class="indent" href="https://www.wgbh.org/people/callie-crossley">https://www.wgbh.org/people/callie-crossley</a><Br>
 
-       <I>The Cambridge Chronicle</i>, 17 September 2003, 25 August 2016, 21 September 2017
+       <I>The Cambridge Chronicle</i>, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
 
      
             `,

@@ -65,7 +65,7 @@ deathLocation: "Kennet Square, Pennsylvania",
             <i>Cambridge City Directory </i>, 1900.
        <br> Image from wikipedia.com:<br>
        <a class='indent' href="https://en.wikipedia.org/wiki/Helen_B._Taussig" >https://en.wikipedia.org/wiki/Helen_B._Taussig </a>   
-       <br><i>American Heart Assocation</i> article, March 28, 2024:<br>
+       <br><i>American Heart Assocation</i> article, 28 Mar 2024:<br>
        <a class='indent' href="https://www.heart.org/en/news/2024/03/28/dr-helen-taussigs-work-saved-blue-babies">
        https://www.heart.org/en/news/2024/03/28/dr-helen-taussigs-work-saved-blue-babies</a>    `,
 categories: ["Doctor", "Author"],
@@ -141,7 +141,7 @@ deathLocation: "Cambridge, Massachusetts",
             `,
 
         references: `
-            &#8220;Learning without drudgery&#8221; <i>Time</i> magazine February 10, 1947.<br>
+            &#8220;Learning without drudgery&#8221; <i>Time</i> magazine 10 Feb 1947.<br>
             Edward Yeomans. <i>Shady Hill School: The First Fifty Years</i> Cambridge,
             Massachusetts: Windflower Press, 1979.<br>
             May Sarton,<i> Recovering: A Journal, 1978-1979</i>,. New York: W.W. Norton
@@ -227,7 +227,7 @@ deathLocation: "Cambridge, Massachusetts",
                 Observers ( JAAVSO)</i> 28: 40-46, 2000;. <br>
             Hoffleit, Dorritt &#8220;Eloge: Helen Meriwether Lewis Thomas, 21 August 1905-6
             August 1997 [Obituary]&#8221; <i>Isis</i> 89: 316, 1998.<br>
-            <i>The Cambridge Chronicle</i>, 10 June 1993.
+            <i>The Cambridge Chronicle</i>, 10 Jun 1993.
             <br><i>Cambridge City Directory</i>, 1963.<br>
             Image from <i>University of Chicago Press Journals</i>:<br>
             <a class='indent' href="https://www.journals.uchicago.edu/doi/abs/10.1086/384004?journalCode=isis">
@@ -327,11 +327,11 @@ deathLocation: "Cape Cod, Massachusetts",
             <a class='indent' href="https://www.flickr.com/photos/schlesinger_library/13270319163/">https://www.flickr.com/photos/schlesinger_library/13270319163/</a> <br>
             <i>Black Women in America, A Historical Encyclopedia</i> ed. Darlene Clark,
             Carlson Publishing, Inc.,1993.<br>
-            <i>Cambridge Chronicle</i>, 22 August 1925, 19 October 1950, 21 November 1985.<br>
+            <i>Cambridge Chronicle</i>, 22 Aug 1925, 19 Oct 1950, 21 Nov 1985.<br>
             Image from wikipedia.com:<br>
              <a class='indent' href="https://commons.wikimedia.org/wiki/File:Mary_Crutchfield_Thompson_%2813270319163%29.jpg" >https://commons.wikimedia.org/wiki/File:Mary_Crutchfield_Thompson_%2813270319163%29.jpg</a>
            
-       <Br> <i>New York State, Passenger and Crew Lists</i>, June 24, 1960.
+       <Br> <i>New York State, Passenger and Crew Lists</i>, 24 Jun 1960.
         `,
 categories: ["Dentist"],
 authors: "CWHP volunteers",
@@ -460,7 +460,7 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: ` 
 
-        <i>The Cambridge Chronicle</i>, 27 November 2002, 23 March 2006.<Br>
+        <i>The Cambridge Chronicle</i>, 27 Nov 2002, 23 Mar 2006.<Br>
         Legacy.com obit:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/jacqueline-tynes-obituary?id=19967098">https://www.legacy.com/us/obituaries/bostonglobe/name/jacqueline-tynes-obituary?id=19967098</a>
         <Br> 
@@ -587,10 +587,10 @@ deathLocation: "Nova Scotia, Canada",
         <a class="indent" href="https://thecambridgeroom.wordpress.com/2012/06/21/report-of-j-edith-taylor-police-woman-1927/">https://thecambridgeroom.wordpress.com/2012/06/21/report-of-j-edith-taylor-police-woman-1927/</a>
         <Br><br>
 
-        <i>The Cambridge Chronicle</i>, 1 April 1916, 20 June 1920, 26 February 1921, 11 April 1930, 28 November 1930, 3 April 1941, 29 March 1979.<Br>
-        <i>The Cambridge Tribune</i>, 14 April 1923, 5 April 1935, 7 January 1938.<br>
-       <i>The Boston Evening Globe</i>, Dec. 15, 1928.<br>
-        <i>The Boston Globe</i>, June 4, 1950.<br>
+        <i>The Cambridge Chronicle</i>, 1 Apr 1916, 20 Jun 1920, 26 Feb 1921, 11 Apr 1930, 28 Nov 1930, 3 Apr 1941, 29 Mar 1979.<Br>
+        <i>The Cambridge Tribune</i>, 14 Apr 1923, 5 Apr 1935, 7 Jan 1938.<br>
+       <i>The Boston Evening Globe</i>, 15 Dec 1928.<br>
+        <i>The Boston Globe</i>, 4 Jun 1950.<br>
         Wikipedia entry for Michael Gold:<Br>
         <a class="indent" href="https://en.wikipedia.org/wiki/Mike_Gold">https://en.wikipedia.org/wiki/Mike_Gold</a><Br><Br>
         Wikipedia for first U.S. policewoman:<Br>
@@ -678,7 +678,7 @@ deathLocation: "Peterborough, New Hampshire",
     <a class="indent" href="https://www.abebooks.com/9781780601106/Warrior-Herdsmen-Thomas-Elizabeth-Marshall-1780601107/plp">https://www.abebooks.com/9781780601106/Warrior-Herdsmen-Thomas-Elizabeth-Marshall-1780601107/plp</a>
    <Br><br> <i>Cambridge City Directory</i>, 1944.<br>     
       <i>Daily Hampshire Gazette</i>,
-  May 20, 1995, May 11, 1996, Sep 14, 1996  
+  20 May 1995, 11 May 1996, 14 Sep 1996  
         `,
 categories: ["Author","Anthropologist"],
 authors: "Anthony Beckwith",

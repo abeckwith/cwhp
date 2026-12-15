@@ -23,9 +23,9 @@ deathLocation: "Cambridge, Massachusetts",
             in recognition of her life and achievements on April 2, 2001.<br>
             `,
 
-        references: ` <i>City Council resolution</i>, April 2, 2001.<br>
-        <i>Cambridge Chronicle</i>, November 1, 1924.<br>
-        <I>The Boston Globe</i>, May 30, 1946.<br>
+        references: ` <i>City Council resolution</i>, 2 Apr 2001.<br>
+        <i>Cambridge Chronicle</i>, 1 Nov  1924.<br>
+        <I>The Boston Globe</i>, 30 May 1946.<br>
         <I>Cambridge City Directory</i>, 1965.<br>
         Image from Regis College 1945 yearbook.
         `,
@@ -110,9 +110,9 @@ deathLocation: "Cambridge, Massachusetts",
             `,
 
         references: `
-            Obituary <i>The Boston Globe</i>, January 5, 2010.<br>
+            Obituary <i>The Boston Globe</i>, 5 Jan 2010.<br>
             Family information.<br>
-            <i>The Cambridge Chronicle</i>, 18 June 1987.<br>
+            <i>The Cambridge Chronicle</i>, 18 Jun 1987.<br>
 
             <i>Cambridge City Directory</i>, 1972.
         `,
@@ -369,7 +369,7 @@ deathLocation: "Cambridge, Massachusetts",
        `,
 
         references: `
-    Image frp, the Cambridge Tribune, March 31, 1923.<br>
+    Image frp, the Cambridge Tribune, 31 Mar 1923.<br>
             St. Lawrence University website, 
             pages from the Sesquicentennial celebration. <br>
             &quot;Ghost Stories&quot
@@ -377,10 +377,10 @@ deathLocation: "Cambridge, Massachusetts",
             &quot;Hail to the Chiefs: A Brief Look at Many of SLU's Leaders&quot
             <br>
             Burks, Sarah L. Cambridge Historical Commission memo re: 23 Everett Street,
-            23 June 2005.<br>
+            23 Jun 2005.<br>
             &quot;League of Women Voters Meet In Third Conference,&quot; Cambridge <i>Tribune</i>,
-            March 31, 1923.<br>
-            <i>The Cambridge Tribune</i>,  10 November 1923.
+            31 Mar 1923.<br>
+            <i>The Cambridge Tribune</i>,  10 Nov 1923.
 
         `,
 categories: ["Political Leader"],
@@ -857,7 +857,7 @@ deathLocation: "Cambridge, Massachusetts",
             Library. <br>Ozeline (Pearson) Wise interview, <i>Black Women Oral History Project</i> of
             Schlesinger Library.<br>
             <i>Cambridge City Directory</i>, 1965.<br>
-            <i>The Cambridge Chronicle</i>, 24 February 1983.
+            <i>The Cambridge Chronicle</i>, 24 Feb 1983.
             <br>
             Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Ozeline_Wise" >https://en.wikipedia.org/wiki/Ozeline_Wise</a>
@@ -932,7 +932,7 @@ deathLocation: "Cambridge, Massachusetts",
             retirement from the City Council, she worked at the Cambridge Housing Authority
             for many years. Her papers are held at Schlesinger Library, Radcliffe Institute.`,
 
-        references: ` <i>Cambridge Chronicle</i>, August 12,1999.
+        references: ` <i>Cambridge Chronicle</i>, 12 Aug 1999.
         <br>Schlesinger
             Library biography and guide to Pearl Katz Wise papers.<br>
             <i>Cambridge City Directory</i>, 1930 & 1965.<br>
@@ -1013,7 +1013,7 @@ deathLocation: "Cambridge, Massachusetts",
             
             <br><br>Alice Wolf lived at 48 Huron Avenue for more than 40 years. `,
 
-        references: ` <I>Harvard Gazette</i> June 2, 2005.<br>
+        references: ` <I>Harvard Gazette</i> 2 Jun 2005.<br>
                 Wikipedia.com entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Wolf" >https://en.wikipedia.org/wiki/Alice_Wolf</a><br><br>
             <i>The Cambridge Chronicle</i>,  9 May 1991.
@@ -1086,7 +1086,7 @@ deathLocation: "",
         references: `Finding
             Aid, Northeastern University Library Archives; Annie Popkin Papers, Schlesinger
             Library; Central Square Women's Walking Tour.
-            <br>Logo image from Aug. 15, 2025 Facebook post:<br>
+            <br>Logo image from 15 Aug 2025 Facebook post:<br>
              <a class='indent' href="https://www.facebook.com/photo/?fbid=1182736037215446&set=pb.100064371836450.-2207520000/">https://www.facebook.com/photo/?fbid=1182736037215446&set=pb.100064371836450.-2207520000/</a>`,
 categories: ["Educational Institution/School", "Feminist Organization"],
 authors: "CWHP volunteers",
@@ -1268,7 +1268,7 @@ deathLocation: "",
 
         references: `
             NOTE: The Women&rsquo;s Community Health Center archive is housed at Schlesinger Library, Radcliffe Institute.<br>
-            <i>The Cambridge Chronicle</i>, 12 April 1979, 7 September 1981.
+            <i>The Cambridge Chronicle</i>, 12 Apr 1979, 7 Sep 1981.
 <br>
 
 
@@ -1345,7 +1345,7 @@ deathLocation: "",
             https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
 
             <a href="https://www.nlgmass.org/nlg-mass-history" >www.nlgmass.org/nlg-mass-history</a><br>
-            <i>The Cambridge Chronicle</i>, 21 February 1974.
+            <i>The Cambridge Chronicle</i>, 21 Feb 1974.
 
         `,
 categories: ["Business or Service Provider (Women-Owned, Feminist)"],
@@ -1407,7 +1407,7 @@ deathLocation: "",
             Online guide.<br>
             The Women's History Tour of Cambridge.<br>
             <i>The Cambridge Chronicle</i>, 29 May 1986.
-            <br><i>The Cambridge Chronicle</i>, 22 February 1979.
+            <br><i>The Cambridge Chronicle</i>, 22 Feb 1979.
 
         `,
 categories: ["Educational Institution/School", "Feminist Organization"],
@@ -1523,16 +1523,16 @@ deathLocation: "Cambridge, Massachusetts",
         
         <i>Cambridge City Directory</i>, 1954.<br>
 
-        <i>The Cambridge Chronicle</i>, 20 June 1946, 15 April 1948, 12 December 1957, 7 November 1963, 29 June 1967, 22 May 1975, 
-        5 May 1994, 30 March 2006.<br>
+        <i>The Cambridge Chronicle</i>, 20 Jun 1946, 15 Apr 1948, 12 Dec 1957, 7 Nov 1963, 29 Jun 1967, 22 May 1975, 
+        5 May 1994, 30 Mar 2006.<br>
         <i>Massachusetts, U.S., Birth Index</i>, 1860-1970.<Br>
 
 
         <i>U.S. census</i>, 1940, 1950.<br>
-        <i>The Boston Globe</i>,  Nov 14, 1956, Sep 03, 1961, Mar 04, 1966 , Apr 27, 1969, Jun 26, 1981, Apr 26, 1994.<br>
+        <i>The Boston Globe</i>,  14 Nov 1956, 3 Sep 1961, 4 Mar 1966, 27 Apr 1969, 26 Jun 1981, 26 Apr 1994.<br>
         <i>CHLS yearbooks</i>: 1945, 1948, 1953:<Br>
         <a class='indent' href="https://archive.org/details/cambridgehighandlatinyearbooks?sort=-date">https://archive.org/details/cambridgehighandlatinyearbooks?sort=-date</a><Br>
-        <i>The Boston Globe</i>, Feb. 4, 2015:<Br>
+        <i>The Boston Globe</i>, 4 Feb 2015:<Br>
         <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/mary-ning-obituary?id=17863466">https://www.legacy.com/us/obituaries/bostonglobe/name/mary-ning-obituary?id=17863466</a><Br>
 
         <i>U.S., World War II Draft Cards Young Men</i>, 1940-1947 for Loy Lee Wong<Br>
@@ -1623,7 +1623,7 @@ deathLocation: "Cambridge, Massachusetts",
                 `,
 
         references: `
-       <i>The Cambridge Chronicle</i>, Volume 143, Number 50, 14 December 1989.<br><br>
+       <i>The Cambridge Chronicle</i>, Volume 143, Number 50, 14 Dece 1989.<br><br>
         <i>Cambridge City Directory</i>, 1965. <br><Br>
         Short preview of the book:<br>
         <a class="indent" href="https://archive.org/details/emmasworldintima0000mosk/page/n327/mode/2up">https://archive.org/details/emmasworldintima0000mosk/page/n327/mode/2up</a>
@@ -1717,10 +1717,10 @@ deathLocation: "Cambridge, Massachusetts",
         Rice University CaMP Anthropology article:<Br>
         <a class="indent" href="https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/">https://campanthropology.org/2018/09/06/history-of-u-s-employment-centers/</a>
         <Br>
-        <i>The Cambridge Tribune</i>, 24 May 1902, 18 June 1910, , 22 December 1928.<Br>
-        <i>The St Louis Republic</i>, Aug 30, 1894.<br>
-        <i>Boston Evening Transcript</i>, Jul 12, 1900.<Br>
-        <i>The Boston Globe</i>, Feb. 4, 1900.<Br>
+        <i>The Cambridge Tribune</i>, 24 May 1902, 18 Jun 1910, , 22 Dec 1928.<Br>
+        <i>The St Louis Republic</i>, 30 Aug  1894.<br>
+        <i>Boston Evening Transcript</i>, 12 Jul 1900.<Br>
+        <i>The Boston Globe</i>, 4 Feb 1900.<Br>
         <i>Cambridge City Directory</i>, 1930.<br>
         Mt. Auburn Cemetery article:<br>
         <a class="indent" href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">https://mountauburn.org/notable-residents/adina-e-white-1861-1930/</a>.
@@ -1737,7 +1737,7 @@ mostRecentEditNotes: "",
             "images_bios/white_adina.png",
         ],
 photoTitles: [
-            "A rendering of Adina White for an article in <br><i>The Boston Globe</i>, Feb. 4, 1900",
+            "A rendering of Adina White for an article in <br><i>The Boston Globe</i>, 4 Feb 1900",
         ],
 photoHeights: [""],
 

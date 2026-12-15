@@ -70,8 +70,8 @@ deathLocation: "Cambridge, Massachusetts",
         <br> <a class='indent' href="https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/">https://www.wgi.org/about-wgi/what-is-wgi/hall-of-fame/</a> (no longer available)
         <Br>See instead:
         <Br><a class="indent" href="https://www.wgi.org/about/hof/">https://www.wgi.org/about/hof/</a>)
-        <br><i>Cambridge Chronicle</i>, 17 November 1955, 16 December 1965, April 11, 1968.<br>
-        <i>The Boston Globe</i>, July 18, 2010.
+        <br><i>Cambridge Chronicle</i>, 17 Nov 1955, 16 Dec 1965, Apr 11, 1968.<br>
+        <i>The Boston Globe</i>, 18 Jul 2010.
 `,
 categories: ["Community Leader"],
 authors: "Sarah Boyle",

@@ -47,7 +47,7 @@ h_bios = [
         references: `
             Charles Hopkinson collection, Smithsonian Archives of American Art.<br>
             Papers, 1797-1991 of the Curtis family, Schlesinger Library<i>.<br>
-                Cambridge Chronicle</i>, October 21, 1993.<br>
+                Cambridge Chronicle</i>, 21 Oct 1993.<br>
             Corrections and additions by her children.<br>
             <i>Cambridge City Directory</i>, 1961.
         `,
@@ -117,7 +117,7 @@ h_bios = [
             national and local groups and to support liberal causes. She was awarded many
             honorary degrees in her retirement years.`,
 
-        references: ` <i>Cambridge Chronicle</i>, Sept. 20, 2000<br>
+        references: ` <i>Cambridge Chronicle</i>, 20 Sep 2000<br>
          Barbara
             Sicherman. <i>Alice Hamilton M.D.: A life in Letters</i>. Harvard University
             Press, 1984.<br>
@@ -265,7 +265,7 @@ h_bios = [
             `,
 
         references: ` Oral interview by Sarah Boyer.
-        <br><i>The Cambridge Chronicle</i>, 7 January 1999.
+        <br><i>The Cambridge Chronicle</i>, 7 Jan 1999.
 
         `,
         categories: ["Community Leader", "Factory Worker"],
@@ -435,9 +435,9 @@ h_bios = [
             Columbia University, Union Theological Seminary, Archive of Women in Theological
             Scholarship. `,
 
-        references: ` <i>The Witness</i> magazine Monday, July 15,
+        references: ` <i>The Witness</i> magazine, 15 Jul
             2002.<br>
-             <i>Cambridge Chronicle</i>, June 5 2002. 
+             <i>Cambridge Chronicle</i>, 5 Jun2002. 
              <br>Biographical note, Archive of
             Women in Theological Scholarship by Leslie Reyman: (October 2000). <br>
             &nbsp;&nbsp;&nbsp;&nbsp;<a
@@ -592,7 +592,7 @@ h_bios = [
 
         references: `Lucius R.Paige. <i>A History of Cambridge 1630
                 -1877 with a Genealogical Register</i> Boston, Cambridge 1877, 856-863.<br>
-                <i>The Cambridge Chronicle</i>, 7 October 1937.
+                <i>The Cambridge Chronicle</i>, 7 Oct 1937.
 
         `,
         categories: ["Acquitted of Witchcraft"],
@@ -781,7 +781,7 @@ h_bios = [
 
         references: ` Horsford family papers, Rensselaer Polytechnic
             Institute Library.<br>
-            <i>Cambridge Chronicle</i>, July 2, 1998.<br>
+            <i>Cambridge Chronicle</i>, 2 Jul 1998.<br>
             Image from wikipedia:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Cornelia_Horsford" >https://en.wikipedia.org/wiki/Cornelia_Horsford</a>
        <br><i>Cambridge City Directory</i>, 1861.
@@ -1058,9 +1058,9 @@ h_bios = [
         `,
 
         references: ` 
-        Interview with Audrey Huang, April 2, 2025.<br>
-        <i>Belmont Voice</i> article, Oct. 13, 2024.<br>
-        Alma Boudreau obit, <i>Cambridge Chronicle</i>, May 18, 1995.<br>
+        Interview with Audrey Huang, 2 Apr 2025.<br>
+        <i>Belmont Voice</i> article, 13 Oct 2024.<br>
+        Alma Boudreau obit, <i>Cambridge Chronicle</i>, 18 May 1995.<br>
         Photos courtesy of Audrey Huang.
         `,
         categories: ["Lawyer", "Teacher/Educator", "Businesswoman"],
@@ -1159,8 +1159,8 @@ h_bios = [
             with Frank Aqueno in 1993. <br>
                 Image from wikipedia:<br> <a class='indent' href="https://en.wikipedia.org/wiki/Ruth_Hubbard" >https://en.wikipedia.org/wiki/Ruth_Hubbard</a>
         <br><i>Cambridge City Directory</i>, 1963.<bR>
-        <i>The Boston Globe</i>,"Ruth Hubbard, 92, First woman tenured in biology at Harvard, 9/4/2016.<br>
-        <i>The New York Times</i>, "Scholars Face a Challenge by Feminists" by Edward B. Fiske, Nov. 23, 1981.
+        <i>The Boston Globe</i>,"Ruth Hubbard, 92, First woman tenured in biology at Harvard, 9 Apr 2016.<br>
+        <i>The New York Times</i>, "Scholars Face a Challenge by Feminists" by Edward B. Fiske, 23 Nov 1981.
         `,
         categories: ["Activist", "Refugee", "Scientist"],
         authors: "CWHP volunteers",
@@ -1605,10 +1605,10 @@ h_bios = [
             `,
 
         references: `
-        Harvard Crimson article, April 7, 1964:<Br>
+        <i>Harvard Crimson</i> article, 7 Apr 1964:<Br>
         <a class="indent" href="https://www.thecrimson.com/article/1964/4/8/experts-say-plus-la-change-plus/">https://www.thecrimson.com/article/1964/4/8/experts-say-plus-la-change-plus/</a>
         <Br>
-        Cambridge Day Aug. 25, 2026: <br>
+        <i>Cambridge Day</i>, 25 Aug 2026: <br>
         <a class="indent" href="https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/">https://www.cambridgeday.com/2026/08/25/holocaust-survivor-cantabrigian-kitty-haas/</a>
         <Br><Br>
         Town Talk interview<br>
@@ -1691,7 +1691,7 @@ h_bios = [
 
         references: `
         2026 <i>Correspondence from Sarah Burks</i>, Cambridge Historical Commission.<br>
-        <i>The Cambridge Chronicle</i>, 29 June 1944, 5 October 1944, 16 June 1955.<Br>
+        <i>The Cambridge Chronicle</i>, 29 Jun 1944, 5 Oct 1944, 16 Jun 1955.<Br>
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/name/joy-harvey-obituary?id=61489692">https://www.legacy.com/us/obituaries/name/joy-harvey-obituary?id=61489692</a>
         <br>The Biographical Dictionary of Women in Science:<br>

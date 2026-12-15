@@ -60,7 +60,7 @@ deathLocation: "Burley, England",
                 href="http://en.wikipedia.org/wiki/Constance_M._K._Applebee" >http://en.wikipedia.org/wiki/Constance_M._K._Applebee</a>;<br>
             <i>Encyclopedia Britannica </i>(2006)<br>
             <a href="https://www.britannica.com/biography/Constance-M-K-Applebee" >https://www.britannica.com/biography/Constance-M-K-Applebee</a><br>
-            January 5, 1959 Sports Illustrated<br>
+            5 Janu 1959 Sports Illustrated<br>
             Image from wikipedia
         `,
 categories: ["Sportswoman", "Teacher/Educator"],

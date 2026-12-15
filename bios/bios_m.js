@@ -108,7 +108,7 @@ deathLocation: "Cambridge, Massachusetts",
             <br>
             <a href="https://www.ahernfoundation.org/">https://www.ahernfoundation.org/</a>.<br>
             <i>Cambridge City Directory</i>, 1961.<br>
-            <i>The Cambridge Chronicle</i>,  18 November 2010.
+            <i>The Cambridge Chronicle</i>,  18 Nov 2010.
 
         `,
 categories: ["Nurse", "Military"],
@@ -336,7 +336,7 @@ deathLocation: "Peterborough, New Hampshire",
             <i>The Harmless People</i>, which was highly praised.  `,
 
         references: `
-            Boston Globe obituary July 24, 2002; Lorna Marshall
+            Boston Globe obituary 25 Jul 2002; Lorna Marshall
             notebooks 1943-1996, Peabody Museum, Harvard University.<br>
             Elizabeth Marshall
             Thomas, <i>The Old Way, a Story of the First People</i> (2006).<br>
@@ -528,7 +528,7 @@ deathLocation: "Newport, Rhode Island",
         references: `
             Desrosiers, Marian. Nomination to the Cambridge Women's Heritage Proect.<br>
             Farragher, Thomas. &#8220;Genevieve M. Mathison, 93; pioneering scientist helped
-            improve radar,&#8221; <i>The Boston Globe</i>, May 25, 2004.<Br>
+            improve radar,&#8221; <i>The Boston Globe</i>, 25 May 2004.<Br>
             Biography of Mathison by her daughter, Marion Mathison Desorisers:<Br>
             <a class="indent" href="https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/">https://smallstatebighistory.com/the-first-female-scientist-at-naval-underwater-ordnance-station-newport/</a
 `,
@@ -796,7 +796,7 @@ deathLocation: "Cambridge, Massachusetts",
                 1996.
                 <br>Image from wikipedia.com:<br> 
                 <a class='indent' href="https://en.wikipedia.org/wiki/Agnes_Mongan" >https://en.wikipedia.org/wiki/Agnes_Mongan</a>
-        <br><i>The Cambridge Chronicle</i>, 7 April 1960.
+        <br><i>The Cambridge Chronicle</i>, 7 Apr 1960.
                 `,
 categories: ["Historian/History Project"],
 authors: "CWHP volunteers",
@@ -873,8 +873,8 @@ deathLocation: "Needham, Massachusetts",
         references: `Schlesinger Library: Papers of Dorothea May Moore.<br>
             Obituary (as Dorothea Moore Burkhard) <i>AAP</i> (American Academy of Pediatrics) <i>News</i> Vol.
             12 No.
-            2 February 1996, p. 25.
-            <br><i>The Cambridge Tribune</i>, 30 October 1915.
+            2 Feb 1996, p. 25.
+            <br><i>The Cambridge Tribune</i>, 30 Oct 1915.
             <br>Photo from findagrave.com: <br><a  class='indent'  href="https://www.findagrave.com/memorial/148150327/dorothea_may_burkhard#view-photo=289204850">
             https://www.findagrave.com/memorial/148150327/dorothea_may_burkhard#view-photo=289204850</a><br>
             <i>Cambridge City Directory</i>, 1950.
@@ -1155,7 +1155,7 @@ deathLocation: "Cambridge, Massachusetts",
         
         REFERENCES USED:<BR>
             Dennis Overbye, &#8220;Philip Morrison, 89, Builder
-            of First Atom Bomb, Dies&#8221;, <I>New York Times</I>, April 26, 2005. <br>
+            of First Atom Bomb, Dies&#8221;, <I>New York Times</I>, 26 Apr 2005. <br>
            www.memoriesofmorrison.org/Aboutthissite.htm (no longer available)
                 <br><i>Cambridge City Directory</i>, 1968.<br>
                 Source for photo of couple: <br>
@@ -1295,7 +1295,7 @@ deathLocation: "Cambridge, Massachusetts",
           Wikipedia profile:<br><a class='indent' href="https://en.wikipedia.org/wiki/Rosario_Morales" >https://en.wikipedia.org/wiki/Rosario_Morales</a>.
           <br>
         <i>Cambridge Chronicle</i>, articles from 1982-1990.<br>
-        <i>The Boston Globe</i>, March 4, 1982.<br>
+        <i>The Boston Globe</i>, 4 Mar 1982.<br>
        Smith College interview:<br> <a class='indent'  href="https://www.smith.edu/libraries/libs/ssc/vof/transcripts/Morales.pdf" >https://www.smith.edu/libraries/libs/ssc/vof/transcripts/Morales.pdf</a>.<br>
        Images source: Aurora Morales. <br>
        1989 Cambridge Phone Book.
@@ -1459,9 +1459,9 @@ deathLocation: "",
             LinkedIn profile:<br>
             <a class='indent' href="https://www.linkedin.com/in/robin-mccree-51768623/">https://www.linkedin.com/in/robin-mccree-51768623/</a><br>
             Photos from BB&N yearbook 1975, Tufts yearbook 1979<br>
-            <I>Cambridge City Council Meeting minutes</i> December 4, 2023:<br>
+            <I>Cambridge City Council Meeting minutes</i> 4 Dec 2023:<br>
              <a class='indent' href="http://rwinters.com/council/120423.htm">http://rwinters.com/council/120423.htm</a><br>
-            Interview with Robin McCree, conducted by Anthony Beckwith, Jan. 9 and Jan. 13, 2026
+            Interview with Robin McCree, conducted by Anthony Beckwith, 9 Jan Jan and 13 Jan 2026
         
              `,
 categories: ["Clerk", "Law Enforcement"],
@@ -1666,8 +1666,8 @@ deathLocation: "Cambridge, Massachusetts",
  Food for Free website:<Br>
         <a class="indent" href="https://foodforfree.org/tag/cambridge/">hhttps://foodforfree.org/tag/cambridge/</a>
  <Br><br><br>
-        <i>The Cambridge Chronicle:</i><Br>&nbsp;&nbsp;&nbsp;30 April 1981<Br>&nbsp;&nbsp;&nbsp;10 November 1988<Br>&nbsp;&nbsp;&nbsp;17 November 1988
-        <Br>&nbsp;&nbsp;&nbsp;28 February 1991<Br>&nbsp;&nbsp;&nbsp;20 August 1998<Br>&nbsp;&nbsp;&nbsp;24 October 2013    
+        <i>The Cambridge Chronicle:</i><Br>&nbsp;&nbsp;&nbsp;30 Apr 1981<Br>&nbsp;&nbsp;&nbsp;10 Nov 1988<Br>&nbsp;&nbsp;&nbsp;17 Nov 1988
+        <Br>&nbsp;&nbsp;&nbsp;28 Feb 1991<Br>&nbsp;&nbsp;&nbsp;20 Aug 1998<Br>&nbsp;&nbsp;&nbsp;24 Oct 2013    
 
             `,
 categories: ["Social worker", "Activist"],
@@ -1728,7 +1728,7 @@ deathLocation: "Waltham, Massachusetts",
         Legacy.com obituary:<Br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/name/maureen-morris-obituary?id=54169247">https://www.legacy.com/us/obituaries/name/maureen-morris-obituary?id=54169247</a>
         <Br><br>
-        <i>The Boston Globe</i>, Sat, Jul 01, 2006.<Br>
+        <i>The Boston Globe</i>, 1 Jul 2006.<Br>
         Morris's facebook page:<br>
         <a class="indent" href="https://www.facebook.com/mo.w.morris">https://www.facebook.com/mo.w.morris</a><Br><br>
         Teamsters 25 description:<Br>
@@ -1810,14 +1810,14 @@ deathLocation: "Bennington, Vermont",
         references: `
      
        
-        <i>The Cambridge Chronicle</i>, 29 October 1970, 28 June 1973, 12 May 1983, 12 December 1985, 23 July 1987, 13 August 1987, 21 May 1992,
-         15 May 2008, 23 July 2009.
+        <i>The Cambridge Chronicle</i>, 29 Oct 1970, 28 Jun 1973, 12 May 1983, 12 Dec 1985, 23 Jul 1987, 13 Aug 1987, 21 May 1992,
+         15 May 2008, 23 Jul 2009.
         <br>
-        <i>The Cambridge Express</i>, 18 June 1983.
+        <i>The Cambridge Express</i>, 18 Jun 1983.
         <br>
-        <i>The Cambridge Tab</i>, 23 November 1983.
+        <i>The Cambridge Tab</i>, 23 Nov 1983.
 
-        <i>The Boston Globe</i>, May 1 2020, May 5, 2020.<Br>
+        <i>The Boston Globe</i>, 1 May 2020, 5 May 2020.<Br>
        Instagram post:<Br>
        <a class="indent" href="https://www.instagram.com/p/B_njsn1AKEw/">https://www.instagram.com/p/B_njsn1AKEw/?img_index=3</a>
             `,

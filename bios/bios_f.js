@@ -117,7 +117,7 @@ deathLocation: "",
 
         references: `Written by Kimm Topping, printed in <i>Mapping Feminist Cambridge</i> guidebook, 2019: 
         <a href="https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf" >https://www.cambridgema.gov/-/media/files/womenscommission/mappingfeministcambridge/mappingfeministcambridgeguideinmansquare1970s1990s.pdf</a><br>
-        <br>Ad listing:<i>The Cambridge Chronicle</i>, 21 March 1974.<br>
+        <br>Ad listing:<i>The Cambridge Chronicle</i>, 21 Mar 1974.<br>
         Photo of building: Cambridge Historical Commission archives.
 `,
 categories: ["Business or Service Provider (Women-Owned, Feminist)"],
@@ -289,8 +289,8 @@ deathLocation: "Brookline, Massachusetts",
     Nomination by Robin Hein<br>Source: Cambridge newspapers.<br>
     Image from picyrl.com:<br>
      <a class='indent' href="https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d">https://itoldya420.getarchive.net/amp/media/illustration-from-the-adventures-of-nils-by-mary-hamilton-frye-page-154-42ec0d</a>
-    <br><i>The Boston Globe</i>, Jun 17, 1921, page 11.
-        <br><i>The Houston Post</i>  Dec 07, 1913, page 56.
+    <br><i>The Boston Globe</i>, 17 Jun 1921, page 11.
+        <br><i>The Houston Post</i>  7 Dec 1913, page 56.
     `,
 categories: ["Artist"],
 authors: "Robin Hein",
@@ -466,8 +466,8 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: `
 
-        <i>The Cambridge Chronicle</i>, 5 March 1910.<br>
-        <i>The Boston Globe</i>, Sep 4 1906, Oct 16, 1908, Sep 24, 1909, Mar 22, 1916.<br>
+        <i>The Cambridge Chronicle</i>, 5 Mar 1910.<br>
+        <i>The Boston Globe</i>, 4 Sep 1906, 16 Oct 1908, 24 Sep 1909, 22 Mar 1916.<br>
         <i>Massachusetts, U.S., Marriage Records</i>, 1840-1915.<br>
         Schlesinger Library, Radcliffe Oral History Project:<br> 
         <a class='indent' href="https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15">https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15</a><br>
@@ -482,7 +482,7 @@ mostRecentEditNotes: "",
 
         photos: ["images_bios/franks_sep_4_1906.png", "images_bios/franks.png"],
 photoTitles: [
-            "Boton Globe, Sept. 4, 1906",
+            "Boton Globe, 4 Sep 1906",
             "Goldie Franks' daughter Elsie May Franks, CHLS Yearbook, 1932",
         ],
 photoHeights: ["160"],
@@ -544,9 +544,9 @@ deathLocation: "Cambridge, Massachusetts",
     `,
 
         references: `
-        <i>The Boston Phoenix</i>, June 19, 1973.<br>
-        <i>The Boston Globe</i>, Feb. 19, 1976, Oct 16, 1980,  April 27, 1991,  Sep 07, 1997.<br>
-        <i>The Cambridge Chronicle</i>, 11 January 1973, 19 February 1976.<Br>
+        <i>The Boston Phoenix</i>, 19 Jun 1973.<br>
+        <i>The Boston Globe</i>, 19 Feb 1976, 16 Oct 1980, 27 Apr 1991, 7 Sep 1997.<br>
+        <i>The Cambridge Chronicle</i>, 11 Jan 1973, 19 Feb 1976.<Br>
 
         <i>Medium</i> article about anti-poverty organizations:<Br>
         <a class="indent" href="https://medium.com/special-collections/grassroot-organisations-in-combatting-poverty-in-1980s-boston-a07fc2f57684">https://medium.com/special-collections/grassroot-organisations-in-combatting-poverty-in-1980s-boston-a07fc2f57684</a>

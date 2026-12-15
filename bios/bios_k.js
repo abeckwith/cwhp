@@ -55,7 +55,7 @@ k_bios = [
            See instead: <br>
            <a class="indent" href="https://curiosity.lib.harvard.edu/women-working-1800-1930/catalog/45-990015133890203941">https://curiosity.lib.harvard.edu/women-working-1800-1930/catalog/45-990015133890203941</a><br>
             Gray, Christoper. &quot;Streetscapes/McKin, Mead &amp; White: A Skeptic's View
-            of a Renowned Architectural Firm,&quot; <i>New York Times</i>, 2 June 2006,
+            of a Renowned Architectural Firm,&quot; <i>New York Times</i>, 2 Jun 2006,
             online archives.<br>
             Image from Cambridge Historical Commission archives.
         `,
@@ -246,14 +246,14 @@ k_bios = [
           <a class="indent" href="https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0">https://hollis.harvard.edu/discovery/search?query=any,contains,%22boomer%20kennedy%22&tab=HVD_IMAGES&search_scope=HVD_IMAGES&vid=01HVD_INST:HVD_IMAGES&offset=0</a>
         `,
 
-        references: `<i>The Cambridge Chronicle</i>, 15 February 1990, 3 January 1991, 23 June 1994, 24 September 1998, 
-        15 October 1998.<br>
+        references: `<i>The Cambridge Chronicle</i>, 15 Feb 1990, 3 Jan 1991, 23 Jun 1994, 24 Sep 1998, 
+        15 Oct 1998.<br>
 
             <i>Cambridge Civic Journal</i>, In Memoriam:<br>
             <a class='indent' href="http://www.rwinters.com/deaths/#CCJ-Boomer">http://www.rwinters.com/deaths/#CCJ-Boomer</a><Br>
             Boomer Kennedy, car mechanic, YouTube video:<br>
             <a class='indent' href="https://www.youtube.com/watch?v=m_GejADU_3Q">https://www.youtube.com/watch?v=m_GejADU_3Q</a><Br>
-            <i>The Keene Sentinel</i>, July 5, 2024:<br>
+            <i>The Keene Sentinel</i>, 5 Jul 2024:<br>
             <a class='indent' href="https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html">https://www.keenesentinel.com/news/obituaries/patricia-kennedy/article_6da5d293-85d7-5b48-b523-0443822b6de5.html</a><br>
             MHRS Class of 1978 Facebook post:<br>
             <a class='indent' href="https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/">https://www.facebook.com/groups/1120678769174418/posts/1154258002483161/</a>
@@ -332,7 +332,7 @@ k_bios = [
         <Br><Br>
 
 
-        <i>The Cambridge Chronicle</i>, 13 December 1979, 9 July 2003.
+        <i>The Cambridge Chronicle</i>, 13 Dec 1979, 9 Jul 2003.
             `,
         categories: ["Legal services advocate"],
         authors: "Anthony Beckwith",
@@ -344,7 +344,7 @@ k_bios = [
         photos: ["images_bios/Klein2.png", "images_bios/Klein.png"],
         photoTitles: [
             "Source: Bell-O'Dea 2026 obituary",
-            "Source:  <i>The Cambridge Chronicle</i>, 9 July 2003",
+            "Source:  <i>The Cambridge Chronicle</i>, 9 Jul 2003",
         ],
         photoHeights: [],
 

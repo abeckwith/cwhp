@@ -54,10 +54,10 @@ deathLocation: "",
 
         references: `
             Wilma Slaight, &#8220;Florence Ladd&#8221; <i>Wellesley 125th anniversary</i>,
-            August 28, 2000:<br>
+            Aug 28, 2000:<br>
             http://www.wellesley.edu/Anniversary/ladd.html (no longer available)<br>
             Florence Cawthorne Ladd, personal communication.<br>
-            <i>Cambridge Chronicle</i>, 11 September 1975.
+            <i>Cambridge Chronicle</i>, 11 Sep 1975.
         `,
 categories: ["Psychologist", "Teacher/Educator"],
 authors: "CWHP volunteers",
@@ -120,7 +120,7 @@ deathLocation: "",
         references: `
             Doug Holder &#8220;Farewell, to the editor of <i>Spare Change </i>Newspaper
             in Cambridge, MA.&#8221;.<br>
-             <i>Cambridge Chronicle</i>, January 29, 2002.<br>
+             <i>Cambridge Chronicle</i>, 29 Jan 2002.<br>
           
        <br> Image from Doug Holder blogspot:<br>
        <a class='indent' href="https://dougholder.blogspot.com/2012/01/linda-larson-poet-who-writes-what-she.html" >https://dougholder.blogspot.com/2012/01/linda-larson-poet-who-writes-what-she.html</a>`,
@@ -241,7 +241,7 @@ deathLocation: "Cambridge, Massachusetts",
         references: ` <i>
                 Notable American Women</i>, Vol 2.<br>
             Ogilvie and Harvey, <i>Biographical Dictionary of Women in Science</i> (2000).<br>
-            <i>The Boston Globe,</i> February 1, 2005.<br>
+            <i>The Boston Globe,</i> 1 Feb 2005.<br>
             Image from wikipedia.com:<br> <a class='indent' href="https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt" >https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt</a>
         `,
 categories: ["Scientist", "Astronomer"],
@@ -509,7 +509,7 @@ deathLocation: "Cambridge, Massachusetts",
             <i>Cambridge Vital Records</i>.<br>
             Information also provided by Florence Lewis, daughter of Emily Lewis.<br>
             <i>Cambridge City Directory</i>, 1920.
-            <i>The Cambridge Chronicle</i>, 2 August 1973
+            <i>The Cambridge Chronicle</i>, 2 Aug 1973
         `,
 categories: ["Nurse", "Volunteer", "Community Leader"],
 authors: "CWHP volunteers",
@@ -894,8 +894,8 @@ deathLocation: "Watertown, Massachusetts",
                 A Finding Aid</i>. Cambridge, Massachusetts, 2005.<br>
             Schlesginer Library.<i> Florence Luscomb Papers, 1856-1987: A Finding Aid</i>.
             Cambridge, Massachusetts, 1989.<br>
-            <i>The Cambridge Tribune</i>, 28 March 1914.
-<br><i>The Boston Globe</i>, May 03, 1914.<br>
+            <i>The Cambridge Tribune</i>, 28 Mar 1914.
+<br><i>The Boston Globe</i>, 3 May 1914.<br>
             <i>Cambridge City Directory</i>, 1946.
         `,
 categories: ["Activist", "Suffragists/Suffrage Group", "Architect"],
@@ -980,12 +980,12 @@ deathLocation: "Cambridge, Massachusetts",
         `,
 
         references: `
-        CCTV Instagram post, Sept. 7, 2025:<br>
+        CCTV Instagram post, 7 Sep 2025:<br>
         <a  class='indent'  href="https://www.instagram.com/p/DOTEMspDly9/" >https://www.instagram.com/p/DOTEMspDly9/</a>.<br>
         Image from legacy.com:<br><a class='indent'  href="https://www.legacy.com/us/obituaries/legacyremembers/mary-leno-obituary?id=59453208" >
         https://www.legacy.com/us/obituaries/legacyremembers/mary-leno-obituary?id=59453208</a><br>
 
-        <i>The Boston Globe</i>, Sept. 10, 2000, April 26, 2018, Nov. 16, 2008.<Br>
+        <i>The Boston Globe</i>, 10 Sep 2000, 26 Apr 2018, 16 Nov 2008.<Br>
         <i>The Cambridge Chronicle</i>, 8 May 1997.
         `,
 categories: ["Activist", "Photographer"],

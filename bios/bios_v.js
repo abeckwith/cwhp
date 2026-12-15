@@ -39,7 +39,7 @@ deathLocation: "Cambridge, Massachusetts",
             `,
 
         references: `Nomination materials from Sylvia S. Keber.<br>
-        <i>Cambridge Chronicle</i>, January 31 1985.
+        <i>Cambridge Chronicle</i>, 31 Jan 1985.
         `,
 categories: ["Activist"],
 authors: "CWHP volunteers",
@@ -133,7 +133,7 @@ deathLocation: "",
         references: `
         2004 learner.og profile.<br>
         2004 Kennedy Center artist detail. 
-        <br> <i>The Boston Globe</i>, Apr 01, 2001, p.238.<br>
+        <br> <i>The Boston Globe</i>, 1 Apr 2001, p.238.<br>
         Birthdate from <i>U.S., Public Records Index</i>, 1950-1993, Volume 1.`,
 categories: ["Actress", "Teacher/Educator", "Musician"],
 authors: "CWHP volunteers",

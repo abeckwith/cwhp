@@ -233,8 +233,8 @@ deathLocation: "Cambridge, Massachusetts",
         Tribute to Women Award in 1993. 
             `,
 
-        references: ` <i>Cambridge Chronicle</i>, May 4, 1961, 4 February 1965, 10 January 1974, Jan 17, 2001.
-        <br>Image from <i>The Boston Globe</i>Sept. 13, 1993.
+        references: ` <i>Cambridge Chronicle</i>, 4 May 1961, 4 Feb 1965, 10 Jan 1974, 17 Jan 2001.
+        <br>Image from <i>The Boston Globe</i>13 Sept 1993.
         <br><i>U.S., Social Security Applications and Claims Index</i>, 1936-2007.
         <br>FindAGrave.com:<br>
         <a class='indent' href="https://www.findagrave.com/memorial/210753844/sybil-noble-darbeloff">
@@ -282,7 +282,7 @@ deathLocation: "Wells, Maine",
         Her father worked as an inspector in an auto plant.
 
         Louise grew up first at 131B Thorndike Street (1920), then in East Cambridge on 75 Otis Street (1928).  At the age of 34, 
-        in the midst of World War II (August 5, 1943), she enlisted in the
+        in the midst of World War II (Aug 5, 1943), she enlisted in the
         Women's Army Corps (WACS) and served in New Guinea and Manila. 
         She was on active duty until the end of the war.  <br><br>
 
@@ -322,15 +322,15 @@ deathLocation: "Wells, Maine",
 
         references: ` 
 
-        <i>Cambridge Chronicle</i>,  17 December 1953, 30 March 1967, 3 May 1977, 18 October 1979.<br>
-        <i>The Boston Globe</i>, July 17 1995. <br>
+        <i>Cambridge Chronicle</i>,  17 Dec 1953, 30 Mar 1967, 3 May 1977, 18 Oct 1979.<br>
+        <i>The Boston Globe</i>, 17 Jul 1995. <br>
         Cambridge Police Department History:<br>
         <a class='indent' href="https://www.cambridgema.gov/Departments/cambridgepolice/aboutthedepartment/departmenthistory">https://www.cambridgema.gov/Departments/cambridgepolice/aboutthedepartment/departmenthistory</a><br>
         <i>U.S. Census</i> 1930<br>
         <i>Cambridge City Directory</i> 1954, 1961.<br>
         U.S. Dept. of Veteran Affairs <i>BIRLS Death File</i>.<br>
         <br>
-        Image from Cambridge Police Department Facebook page post: Mar. 7, 2019:<br>
+        Image from Cambridge Police Department Facebook page post: 7 Mar 2019:<br>
         <a class='indent' href="https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl">https://www.facebook.com/CambridgePolice/posts/pfbid027e1x9n6tt7ptBYiYNwW71f3QFrYmrhohWCt2yB24pryzyq2rU6rLn8yqZe2mrxsJl</a>
         `,
 categories: ["Law Enforcement", "Military"],
@@ -411,10 +411,10 @@ deathLocation: "",
         references: `Gallo, Marcia M. <i>Different Daughters: A history
                 of the Daughters of
                 Bilitis and the Birth of the Lesbian Rights Movement</i>, Carroll &amp; Graf, 2006.<br>
-                <i>Cambridge Day</i>, October 31, 2024. <br>
+                <i>Cambridge Day</i>, 31 Oct 2024. <br>
                 Interview with Sarah Boyer:<br>
                 <a class='indent' href="https://www.cambridgeday.com/2024/03/31/sarah-boyers-coming-out-becoming-ourselves-takes-daughters-from-secret-society-to-acceptance/">https://www.cambridgeday.com/2024/03/31/sarah-boyers-coming-out-becoming-ourselves-takes-daughters-from-secret-society-to-acceptance/</a><br>
-                <i>Cambridge Chronicle</i>, October 30, 1981, 5 April 1984, 11 November 1993.
+                <i>Cambridge Chronicle</i>, 30 Oct 1981, 5 Apr 1984, 11 Nov 1993.
 
 
         `,
@@ -530,7 +530,7 @@ deathLocation: "",
             <a class='indent' href="https://infinitehistory.mit.edu/video/henrietta-davis">https://infinitehistory.mit.edu/video/henrietta-davis</a> <br>
             Board Member Bio, ICLEI website.<br>
                         Photo credit: Richard Bock.<Br>
-            Interview from <i>Infinite History</i>, September 15, 2015:
+            Interview from <i>Infinite History</i>, 15 Sep 2015:
             <a class='indent' href="https://infinite.mit.edu/video/henrietta-davis/">https://infinite.mit.edu/video/henrietta-davis/</a>
 
         `,
@@ -630,7 +630,7 @@ deathLocation: "Cambridge, Massachusetts",
                     href="http://marcia-mellow-d.blogspot.com" >http://marcia-mellow-d.blogspot.com</a>.
                 <br>
                 Deihl, Marcia. Papers of Marcia Deihl, 1965-2011 (inclusive). Schlesinger Library on the History of
-                Women in America, Radcliffe Institute for Advanced Study, 2009-M153, 2016-M80. Web. 31 March 2019:
+                Women in America, Radcliffe Institute for Advanced Study, 2009-M153, 2016-M80. Web. 31 Mar 2019:
                <br><a class='indent' href="https://id.lib.harvard.edu/alma/990120776210203941/catalog">https://id.lib.harvard.edu/alma/990120776210203941/catalog</a>. <br>
                 Ely, Elissa. &ldquo;Marcia Deihl.&rdquo; The Remembrance Project. WBUR. Boston, Massachusetts,
                 2015. Radio: <br><a class='indent' href=
@@ -638,7 +638,7 @@ deathLocation: "Cambridge, Massachusetts",
                 <br>
                 Hale, Kendall. <i>Radical Passions</i>. Bloomington: iUniverse, 2008. E-book. <br>
                 New Harmony Sisterhood Band. &hellip;And Ain&rsquo;t I a Woman, Paredon Records, 1977. Smithsonian
-                Center for Folklife and Cultural Heritage. Web. 31 March. 2019:<br><a class='indent'
+                Center for Folklife and Cultural Heritage. Web. 31 Mar 2019:<br><a class='indent'
                     href="https://folkways.si.edu/new-harmony-sisterhood-band/and-aint-i-a-woman/african-american-music-folk-struggle-protest/album/smithsonian"
                     >https://folkways.si.edu/new-harmony-sisterhood-band/and-aint-i-a-woman/african-american-music-folk-struggle-protest/album/smithsonian</a>.
                 <br>Smithsonian Center for Folklife and Heritage, <i>Paredon Records collection (Archivo
@@ -650,7 +650,7 @@ deathLocation: "Cambridge, Massachusetts",
                  Photo
                 by Betsy Sowers<br>
                  Photo courtesy of Deborah Silverstein. <br>
-                 <i>Cambridge Chronicle</i>, 2 November 1995
+                 <i>Cambridge Chronicle</i>, 2 Nov 1995
         `,
 categories: ["Activist", "Musician", "Author"],
 authors: "CWHP volunteers",
@@ -729,7 +729,7 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: `<i>American Women Writers</i> (1979).<br>
             <i>Boston
-                Evening Transcript</i>, October 17, 1911.
+                Evening Transcript</i>, 17 Oct 1911.
         `,
 categories: [""],
 authors: "CWHP volunteers",
@@ -807,14 +807,14 @@ deathLocation: "Cambridge, Massachusetts",
         references: `
             Sally Cragin, &#8220;Worcester-born poet Diana Der-Hovanessian visits the old
             neighborhood,&#8221.<br>
-            <i>The Worcester Phoenix</i>, November 12 - 19, 1999.<br>
+            <i>The Worcester Phoenix</i>, Nov 12 - 19, 1999.<br>
             McIntire, D. <i>International Who's Who in Poetry and Poets' Encyclopedia</i>,
             Routledge, 2001, p. 139-40.<br>
             Červená Barva Press interview:<br>
             <a class='indent' href="http://www.cervenabarvapress.com/der-hovanessianinterview.htm">
             http://www.cervenabarvapress.com/der-hovanessianinterview.htm</a><br>
-            <i>The Cambridge Chronicle</i>, 9 June 1988.<br>
-            <i>The Boston Globe</i>, obit, March 4, 2018.
+            <i>The Cambridge Chronicle</i>, 9 Jun 1988.<br>
+            <i>The Boston Globe</i>, obit, 4 Mar 2018.
         `,
 categories: ["Poet"],
 authors: "CWHP volunteers",
@@ -999,7 +999,7 @@ deathLocation: "Trenton, New Jersey",
             Photo of Dorothea Lynde Dix from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Dorothea_Dix#/media/File:Dorothea_Dix_1802%E2%80%931887.jpg">https://en.wikipedia.org/wiki/Dorothea_Dix#/media/File:Dorothea_Dix_1802%E2%80%931887.jpg</a>
         
-        <br><i>The Cambridge Chronicle</i>, 4 February 1860.
+        <br><i>The Cambridge Chronicle</i>, 4 Feb 1860.
 
       
         `,
@@ -1069,7 +1069,7 @@ deathLocation: "",
 
         references: `
             Charles Hagen, &#8220;Review/Art.<br>
-            When the Outside World Is Danger <i>New York Times</i> December 27, 1991.<br>
+            When the Outside World Is Danger <i>New York Times</i> 27 Dec 1991.<br>
             Cambridge Arts Council website.<br>
             Ellen Driscoll's website:<br>
             <a class='indent' href="http://www.ellendriscoll.net">http://www.ellendriscoll.net</a>
@@ -1223,7 +1223,7 @@ deathLocation: "",
             &#8220;Hiroshima Flame at New York's Ground Zero&#8221; <i>PeaceWork</i>,
             September 2002.<br>
             Vanessa E. Jones &quot;The way of oneness&quot;.<br>
-            <i>The Boston Globe</i>, April 19, 2006.<br>
+            <i>The Boston Globe</i>, 19 Apr 2006.<br>
             Author Page from New Village Press:<br>
             <a class='indent' href="https://www.newvillagepress.org/nvp_authors/louise-dunlap/">https://www.newvillagepress.org/nvp_authors/louise-dunlap/</a>
         `,
@@ -1396,9 +1396,9 @@ deathLocation: "Cambridge, Massachusetts",
         </ul>`,
 
         references: `
-           <i>The Cambridge Sentinel</i>, 3 January 1920, 10 December 1938.<br>
-            <i>The Cambridge Chronicle</i>, 9 October 1947, 9 January 1969, 13 February 2002.<br>
-            <i>The Cambridge Tribune</i>, 2 August 1935.<br>
+           <i>The Cambridge Sentinel</i>, 3 Jan 1920, 10 Dec 1938.<br>
+            <i>The Cambridge Chronicle</i>, 9 Oct 1947, 9 Jan 1969, 13 Feb 2002.<br>
+            <i>The Cambridge Tribune</i>, 2 Aug 1935.<br>
             <i>U.S. Census</i>, 1920.<br>
             <i>Massachusetts, U.S., Marriage Records</i>, 1840-1915.<br>
             <i>U.S., World War I Draft Registration Cards</i>, 1917-1918.<br>
@@ -1480,12 +1480,12 @@ deathLocation: "Cambridge, Massachusetts",
         `,
 
         references: `
-                <i>The Cambridge Tribune</i>, 12 October 1929.<br>
-        <i>The Cambridge Chronicle</i>, 19 November 1936, 18 January 1940, 27 January 1944, 26 September 1946, 
-        4 April 1974,  15 September 1994,  9 November 1995,  28 November 1996.<br>
+                <i>The Cambridge Tribune</i>, 12 Oct 1929.<br>
+        <i>The Cambridge Chronicle</i>, 19 Nov 1936, 18 Jan 1940, 27 Jan 1944, 26 Sep 1946, 
+        4 Apr 1974,  15 Sep 1994,  9 Nov 1995,  28 Nov 1996.<br>
         <i>Cambridge City Directory</i>, 1944.<br>
-        <i>The Boston Globe</i>,  Aug 17, 1968.<br>
-        <i>The Cambridge Sentinel<i>, 16 January 1937.
+        <i>The Boston Globe</i>,  17 Aug 1968.<br>
+        <i>The Cambridge Sentinel<i>, 16 Jan 1937.
         <br>Photo of Musty's: Cambridge Historical Commission archives.
                     `,
 categories: ["Church member", "Cook", "Volunteer"],
@@ -1659,7 +1659,7 @@ deathLocation: "Grafton, New Hampshire",
 
         references: `
        <i>Cambridge High and Latin Yearbook</i>, 1968.<br>
-        <i>The Cambridge Chronicle</i>, 15 June 1989.<br>
+        <i>The Cambridge Chronicle</i>, 15 Jun 1989.<br>
         <i>Cambidge City Council resolutions</i>, 2023:<Br>
         <A class="indent" href="http://rwinters.com/council/022723.htm#Res1">http://rwinters.com/council/022723.htm#Res1</a>
         <br><Br>

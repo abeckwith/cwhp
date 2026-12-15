@@ -135,7 +135,7 @@ p_bios = [
             and a peace activist, in his role as book editor of the <i>Scientific American</i>.
             She died in Cambridge at the age of ninety-five.`,
 
-        references: `Avi Steinberg in <i>The Boston Globe</i>, July 19, 2005.<br>
+        references: `Avi Steinberg in <i>The Boston Globe</i>, 19 Jul 2005.<br>
             <i>Monthly Review</i>, December 1995.<br>
             <i>Cambridge City Directory</i>, 1968.<br>
             Photo credit: Alabama Holocaust Education Center, received from Steven Rasmussen, son of Lore May Rasmussen, a colleague of Fritz Pappenheim at Talladega College:
@@ -328,7 +328,7 @@ p_bios = [
             Ancestry.com genealogy records  (vital records, U.S. Census
             reports, and city directory entries).<br>
             Portrait image from FindaGrave.com:<Br>
-            <i>The Cambridge Express</i>, 21 November 1981.
+            <i>The Cambridge Express</i>, 21 Nov 1981.
 
             <a class='indent' href="https://www.findagrave.com/memorial/209682089/harriet_melusina-peirce">https://www.findagrave.com/memorial/209682089/harriet_melusina-peirce</a><Br>
             Book image from wikipedia.com:<br>
@@ -439,8 +439,8 @@ p_bios = [
             <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/sylvia-piltch-obituary?id=17084405">
             https://www.legacy.com/us/obituaries/bostonglobe/name/sylvia-piltch-obituary?id=17084405</a><br>
             <i>Cambridge City Directory</i>, 1931.
-            <i>Cambridge Chronicle</i>, 13 June 1946, 4 May 1950, 29 October 1970.
-            <i>Boston Herald American's Cambridge Rambler</i>, 24 September 1977.
+            <i>Cambridge Chronicle</i>, 13 Jun 1946, 4 May 1950, 29 Oct 1970.
+            <i>Boston Herald American's Cambridge Rambler</i>, 24 Sep 1977.
 
         `,
         categories: ["Physical Therapist ", "Volunteer"],
@@ -547,8 +547,8 @@ p_bios = [
          <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318">
         https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318</a> <br>
          <I>City Directory</i> 1965. <br>
-        <i>The Cambridge Chronicle</i>, 25 July 1985 &  8 December 1999.
-        <br><i>The Boston Globe</i>, November 22, 2012: <br>
+        <i>The Cambridge Chronicle</i>, 25 Jul 1985 &  8 Dec 1999.
+        <br><i>The Boston Globe</i>, 11 Nov 2012: <br>
         <a class='indent' href="https://www.bostonglobe.com/metro/obituaries/2012/11/22/kaethe-peters-cambridge-longtime-social-worker-educator/y50M8As1eXlni67qqiTd3I/story.html">
         https://www.bostonglobe.com/metro/obituaries/2012/11/22/kaethe-peters-cambridge-longtime-social-worker-educator/y50M8As1eXlni67qqiTd3I/story.html</a>
         `,
@@ -766,10 +766,10 @@ p_bios = [
         Photos courtesy of Paula Paris<br>
             <i>U.S. Census</i>, 1950.<br>
         <i>U.S., Public Records Index</i>, 1950-1993, Volume 1.<br>
-        <i>Boston Herald American's Cambridge Rambler</i>, 22 September 1977. <br>
-        <i>The Cambridge Chronicle</i>, 5 May 1955, 15 August 1957, 30 August 1979, 7 July 1988, 13 September 1990, 23 January 1992, 
-        12 August 1993, 18 April 1996, 3 October 1996, 6 June 2013
-        <i>The Boston Globe</i>, Jan. 6, 2016, Jun 11, 2017.<br>
+        <i>Boston Herald American's Cambridge Rambler</i>, 22 Sep 1977. <br>
+        <i>The Cambridge Chronicle</i>, 5 May 1955, 15 Aug 1957, 30 Aug 1979, 7 Jul 1988, 13 Sep 1990, 23 Jan 1992, 
+        12 Aug 1993, 18 Apr 1996, 3 Oct 1996, 6 Jun 2013
+        <i>The Boston Globe</i>, 6 Jan 2016, 11 Jun 2017.<br>
         <i>Trustee Excellence in Leadership Award (as awarded to Estelle Paris, RNC, in 2005)</i>:<br>
         <a class='indent' href="https://www.linkedin.com/pulse/trustee-excellence-leadership-award-awarded-estelle-paris-burrows">https://www.linkedin.com/pulse/trustee-excellence-leadership-award-awarded-estelle-paris-burrows</a>
         <br>Correspondence with Estelle's Paris' daughter Paula Paris, including 7/12/2020 text written for Barbara Ackermann's memorial service.
@@ -829,7 +829,7 @@ p_bios = [
             `,
 
         references: `
-        <i>The Cambridge Chronicle</i>, 6 February 1992 & 29 August 2013.<br><Br>
+        <i>The Cambridge Chronicle</i>, 6 Feb 1992 & 29 Aug 2013.<br><Br>
         Northeastern article:<br>
         <a class="indent" href="https://news.northeastern.edu/2024/03/28/kindertransport-survivor-story/">https://news.northeastern.edu/2024/03/28/kindertransport-survivor-story/</a>
         <Br>
@@ -985,14 +985,14 @@ p_bios = [
         Phone interview with Ann Pastreich by Anthony Beckwith, November, 2026.<br>
         <i>City of Cambridge phone directory</i>, 1993, 2000.<br>
 
-        <i>The West Schuylkill Press and Pine Grove Herald</i>, June 09, 1966.<br>
+        <i>The West Schuylkill Press and Pine Grove Herald</i>, 9 Jun 1966.<br>
 
-        <i>Lebanon Daily News and The Lebanon Daily Times</i>, February 11, 1969.<Br>
+        <i>Lebanon Daily News and The Lebanon Daily Times</i>, 11 Feb 1969.<Br>
 
-        <i>The Cambridge Chronicle</i> 20 August 1980, 28 August 1980.<br>
-        <i>The Boston Globe</i>, Nov. 8, 1980.<br>
+        <i>The Cambridge Chronicle</i> 20 Aug 1980, 28 Aug 1980.<br>
+        <i>The Boston Globe</i>, 8 Nov 1980.<br>
         <i>Pottsville Republican</i>,
-        Fri, Jun 05, 1964.<Br>
+       5 Jun 1964.<Br>
         True People Search:<br>
         <a class="indent" href="https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90">https://www.truepeoplesearch.com/find/person/p68un4292r4l44902u90</a>
         <Br>

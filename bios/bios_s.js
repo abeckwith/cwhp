@@ -400,9 +400,9 @@ deathLocation: "Cambridge, Massachusetts",
             on the Simplex Steering Committee, see <i>The Tech</i>, 1990.<br>
             Christopher
             Montgomery, &#8220;Boston project creates new niche,&#8221; <i>Cleveland Plain
-                Dealer</i>, November 28, 2005.<br>
+                Dealer</i>, Nov 28, 2005.<br>
                 <i>Cambridge City Directory</i>, 1954.<br>
-                <i>The Cambridge Chronicle</i>, 13 January 2005.
+                <i>The Cambridge Chronicle</i>, 13 Jan 2005.
 
         `,
 categories: ["Activist", "Child Care Provider"],
@@ -515,14 +515,14 @@ deathLocation: "",
         `,
 
         references: `
-            MIT Oral history interview with Joe McMaster, video and transcript, Feb. 25, 2016:<br>
+            MIT Oral history interview with Joe McMaster, video and transcript, 25 Feb 2016:<br>
             <a class='indent'
                 href="https://infinitehistory.mit.edu/video/denise-simmons">https://infinitehistory.mit.edu/video/denise-simmons</a> <br>
             Ratigan, Evelyn<i>. </i>&quot;Cambridge Officials Unveil Monument to Prince Hall,&quot; <i>Cambridge
                 Chronicle</i>, 5/18/2010.<br>
             Cambridge City Council Resolution to Name Prince Hall a Founding Father, 10/20/2008. 
             <br>
-            <i>The Boston Globe</i>, October 15, 2024.<br>
+            <i>The Boston Globe</i>, 15 Oct 2024.<br>
 
             Denise Simmons Election Website and Bio. <br>
             Monroe, Rev. Irene.&ldquo;Black Episcopal Congregation Celebrates Lesbian Marriage,&rdquo; <i>Huffington
@@ -732,7 +732,7 @@ deathLocation: "Cambridge, Massachusetts",
             Book cover from Common Crow Books:<br>
             <a class='indent' href="https://www.commoncrowbooks.com/pages/books/B59091/joan-forrester-sprague/more-than-housing-lifeboats-for-women-and-children-inscribed-by-sprague">https://www.commoncrowbooks.com/pages/books/B59091/joan-forrester-sprague/more-than-housing-lifeboats-for-women-and-children-inscribed-by-sprague</a>
          <br>
-                <i>The Boston Globe</i>Sep 08, 1986, page 15.
+                <i>The Boston Globe</i>8 Sep 1986, page 15.
             `,
 categories: ["Writer", "Architect"],
 authors: "CWHP volunteers",
@@ -937,14 +937,14 @@ deathLocation: "Cambridge, Massachusetts",
         `,
 
         references: ` 
-                <i>The Dighton Herald</i> (Dighton, Kansas), Aug. 18, 1898.<br>
-        <i>The Cambridge Tribune</i>,  2 July 1898.<br>
-        <i>Final Landmark Designation Report Alberta Scott House</i>, Sarah Burks, Cambridge Historical Commission, June 30, 2021:<br>
+                <i>The Dighton Herald</i> (Dighton, Kansas), 18 Aug 1898.<br>
+        <i>The Cambridge Tribune</i>,  2 Jul 1898.<br>
+        <i>Final Landmark Designation Report Alberta Scott House</i>, Sarah Burks, Cambridge Historical Commission, 30 Jun 2021:<br>
         <a class='indent' href="https://www.cambridgema.gov/-/media/Files/historicalcommission/pdf/Landmark_reports/L134_28unionst_finalreport.pdf">
         https://www.cambridgema.gov/-/media/Files/historicalcommission/pdf/Landmark_reports/L134_28unionst_finalreport.pdf</a><br>
 
         <i>1880 U.S. Census</i> for Virginia.<br>
-        <i>Boston Globe</i>, Nov 29, 1899.<br>
+        <i>Boston Globe</i>, 29 Nov 1899.<br>
         <i>Association of Black Harvard Women</i>:<Br>
         <a class='indent' href="https://abhwomen.org/avs-leadership-academy">https://abhwomen.org/avs-leadership-academy</a><br>
         <I>Wikipedia entry</i>:<br>
@@ -1045,11 +1045,11 @@ deathLocation: "Weymouth, Massachusetts",
         references: ` 
             Squier, Dorothy. <i>A Lighthearted Look at Growing Up: Treasured Memories of Cambridge.</i> Cambridge Public Library, 1993 (available at the <a href="https://www.cambridgema.gov/Departments/cambridgepubliclibrary/Locations/mainlibrary/cambridgeroom">Cambridge Room</a>, main branch, Cambridge Public Library).<br>
             Image source: <i>Treasured Memories of Cambridge</i>, 1993.<br>
-            <i>The Boston Globe</i>, Dec 16, 1971.<br>
+            <i>The Boston Globe</i>, 16 Dec 1971.<br>
             <i>Cambridge Chronicle</i> archives.<br>
             <i>U.S. Census</i>, 1900, 1920, 1930.<br>
             Massachusetts, U.S., Birth Records, 1840-1915.<br>
-            <i>The Cambridge Chronicle</i>, 26 January 1995.
+            <i>The Cambridge Chronicle</i>, 26 Jan 1995.
 
         `,
 categories: ["Author", "Copywriter"],
@@ -1143,8 +1143,8 @@ deathLocation: "Brookline, Massachusetts",
         1984 NBC Profile of Solano and the bookshop:<Br>
         <a class="indent" href="https://www.youtube.com/watch?v=v6K6zXTkLcY">https://www.youtube.com/watch?v=v6K6zXTkLcY</a>
         <br><br>
-        <i>The Boston Globe</i>, April 23, 2022, "A beacon for poets, Louisa Solano, 80, ran the historic Grolier Poetry Book Shop"<Br>
-        <i>The Cambridge Chronicle</i>, 17 September 1953, 27 March 1958, 10 August 2006<br>
+        <i>The Boston Globe</i>, 23 Apr 2022, "A beacon for poets, Louisa Solano, 80, ran the historic Grolier Poetry Book Shop"<Br>
+        <i>The Cambridge Chronicle</i>, 17 Sep 1953, 27 Mar 1958, 10 Aug 2006<br>
         Grolier image source: <a href="https://kevinjmkeane.com/wp-content/uploads/2012/07/Grolier-20121.jpg">https://kevinjmkeane.com/wp-content/uploads/2012/07/Grolier-20121.jpg</a>
         <Br>
         Solano image source: <a href="https://upload.wikimedia.org/wikipedia/commons/f/f8/Louisa-solano.jpg?_=20170218060814">https://upload.wikimedia.org/wikipedia/commons/f/f8/Louisa-solano.jpg?_=20170218060814</a>
@@ -1218,8 +1218,8 @@ deathLocation: "Cambridge, Massachusetts",
 
         references: ` 
 
-        <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 June 1936<br>
-        <i>The Cambridge Chronicle</i>, 13 May 1932, 10 June 1932, 8 June 1944, 30 January 1964, 15 February 1968<br>
+        <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 Jun 1936<br>
+        <i>The Cambridge Chronicle</i>, 13 May 1932, 10 Jun 1932, 8 Jun 1944, 30 Jan 1964, 15 Feb 1968<br>
        
        Cambridge Black History Project profile:<br>
         <a class="indent" href="https://cambridgeblackhistoryproject.org/project/takako-grace-sato-salvi/">https://cambridgeblackhistoryproject.org/project/takako-grace-sato-salvi/</a>
