@@ -103,7 +103,7 @@ function setUpMainPage() {
                         bio.title.substring(0, 1).toLowerCase() +
                         bio.title.substring(1) +
                         ")</a></span><br><span id='small-date'>(added " +
-                        formattedDate.replace(",", "") +
+                        formattedDate +
                         ")";
                     // "<br>Other recent entries can be found under <b>Works in Progress</b> on our <span id='latest-link'><a href='info.html'>Info page</a></span></span>";
 

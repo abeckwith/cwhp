@@ -530,7 +530,7 @@ poc: true,
 
         funFact: "",
 funFactImage: "",
-firstFact: "first woman of color in the first class of the Red Cross Nurses' Aides.",
+firstFact: "First woman of color in the first class of the Red Cross Nurses' Aides.",
 firstFactYear: "1947",
 otherNotes: ""
 },
