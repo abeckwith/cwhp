@@ -72,6 +72,7 @@ n_bios = [
         addressFound: true,
         workInProgress: false,
         organization: true,
+        draft: false,
         poc: false,
 
         funFact:
@@ -208,6 +209,7 @@ n_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -276,6 +278,7 @@ n_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -332,6 +335,7 @@ n_bios = [
         addressFound: false,
         workInProgress: true,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -386,6 +390,7 @@ n_bios = [
         addressFound: false,
         workInProgress: true,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",

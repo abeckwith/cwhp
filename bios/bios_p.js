@@ -73,6 +73,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -157,6 +158,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -237,6 +239,7 @@ p_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact:
@@ -349,6 +352,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -458,6 +462,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact:
@@ -567,6 +572,7 @@ p_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -665,6 +671,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: `Pian was an ethnomusicologist who got her Ph.D. in East Asian Languages and Music in 1960. 
@@ -795,6 +802,7 @@ p_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -859,6 +867,7 @@ p_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -914,6 +923,7 @@ p_bios = [
         addressFound: false,
         workInProgress: true,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1027,6 +1037,7 @@ p_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact:

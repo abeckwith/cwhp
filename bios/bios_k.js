@@ -74,6 +74,7 @@ k_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -159,6 +160,7 @@ k_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -285,6 +287,7 @@ k_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: `
@@ -352,6 +355,7 @@ k_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: ``,

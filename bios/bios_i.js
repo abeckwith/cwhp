@@ -1,16 +1,16 @@
 i_bios = [
     {
-lastName: "Ireson",
-firstName: "Adeline",
-middleName: "M.",
-familyName: "",
-title: `Teacher, member of first class of first teacher-training
+        lastName: "Ireson",
+        firstName: "Adeline",
+        middleName: "M.",
+        familyName: "",
+        title: `Teacher, member of first class of first teacher-training
                 school`,
 
         birthDate: "06.07.1823",
-birthLocation: "Cambridge, Massachusetts",
-deathDate: "11.25.1914",
-deathLocation: "Cambridge, Massachusetts",
+        birthLocation: "Cambridge, Massachusetts",
+        deathDate: "11.25.1914",
+        deathLocation: "Cambridge, Massachusetts",
 
         narrative: `
             Adeline M. Ireson was the daughter of Mary and
@@ -69,29 +69,31 @@ deathLocation: "Cambridge, Massachusetts",
             <i>Boston Evening Transcript</i>
          15 June 1892, Page 1.
         `,
-categories: ["Teacher/Educator"],
-authors: "CWHP volunteers",
-dateCreated: "prior to 2009",
-editors: "Anthony Beckwith",
-dateEdited: "04.05.2025",
-mostRecentEditNotes:"",
+        categories: ["Teacher/Educator"],
+        authors: "CWHP volunteers",
+        dateCreated: "prior to 2009",
+        editors: "Anthony Beckwith",
+        dateEdited: "04.05.2025",
+        mostRecentEditNotes: "",
 
         photos: ["images_bios/ireson.png"],
-photoTitles: ["1892 Boston Evening Transcript"],
-photoHeights: ["200"],
+        photoTitles: ["1892 Boston Evening Transcript"],
+        photoHeights: ["200"],
 
         carouselMember: false,
-addressFound: true,
-workInProgress: false,
-organization:  false,
-poc: false,
+        addressFound: true,
+        workInProgress: false,
+        organization: false,
+        draft: false,
+        poc: false,
 
         funFact: "",
-funFactImage: "",
-firstFact: "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",
-firstFactYear: "1839",
-otherNotes: "",
-photoPos: [],
-photoPos: ["2"]
-},
+        funFactImage: "",
+        firstFact:
+            "Member of the first class of the first state-funded teacher training school in the nation, the Normal School of Lexington",
+        firstFactYear: "1839",
+        otherNotes: "",
+        photoPos: [],
+        photoPos: ["2"],
+    },
 ];

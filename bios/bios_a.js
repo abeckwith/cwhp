@@ -77,6 +77,7 @@ a_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact:
@@ -175,6 +176,7 @@ a_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -283,6 +285,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -375,6 +378,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -462,6 +466,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -529,6 +534,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -592,6 +598,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -680,6 +687,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -772,6 +780,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -848,6 +857,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -924,6 +934,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -990,6 +1001,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact:
@@ -1073,6 +1085,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1190,6 +1203,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1258,6 +1272,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1390,6 +1405,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1453,6 +1469,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1534,6 +1551,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1679,6 +1697,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1828,6 +1847,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1890,6 +1910,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",

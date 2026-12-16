@@ -66,6 +66,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: `   Because several of her brothers were enlisted at the time, Fannie <b>insisted that she be
@@ -141,6 +142,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -224,6 +226,7 @@ h_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -285,6 +288,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -381,6 +385,7 @@ h_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -463,6 +468,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -537,6 +543,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -612,6 +619,7 @@ h_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -725,6 +733,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -801,6 +810,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -973,6 +983,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact:
@@ -1078,6 +1089,7 @@ h_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: true,
 
         funFact: "",
@@ -1177,6 +1189,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1266,6 +1279,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1392,6 +1406,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1453,6 +1468,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1564,6 +1580,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: `
@@ -1629,6 +1646,7 @@ h_bios = [
         addressFound: true,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
@@ -1722,6 +1740,7 @@ h_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",

@@ -50,6 +50,7 @@ u_bios = [
         addressFound: false,
         workInProgress: false,
         organization: false,
+        draft: false,
         poc: false,
 
         funFact: "",
