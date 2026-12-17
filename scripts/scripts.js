@@ -240,8 +240,8 @@ function showRecents(num) {
                 monthsDifference =
                     (currYear - year) * 12 + currMonth - monthNum;
 
-                //only add to list if within number of months selected:
-                if (monthsDifference < RECENT_MONTHS_LIMIT_EDITS) {
+                //only add to list if within number of months selected: (for now, including all updates)
+                if (thename.mostRecentEditNotes != "" || monthsDifference < RECENT_MONTHS_LIMIT_EDITS) {
                     recentUpdatesCount++;
 
                     //some titles are two lines - get rid of second line:
@@ -262,7 +262,7 @@ function showRecents(num) {
                     if (thename.mostRecentEditNotes !== "")
                         ren =
                             "<Br>&nbsp;&nbsp;&nbsp;&nbsp; (" +
-                            thename.mostRecentEditNotes +
+                            thename.mostRecentEditNotes.substring(0, 1).toLowerCase() + thename.mostRecentEditNotes.substring(1) +
                             ")<Br>";
                     else ren = "";
                     // html +=
@@ -298,9 +298,9 @@ function showRecents(num) {
         "<br><Br>Other recent entries can be found under <span id='recents'><a href='info.html'><b>Works in Progress</b> on our Info page</a></span>" +
         "<hr><Center><span id='updates'><Br><Br><Br><Br>These " +
         recentUpdatesCount +
-        " bios have had significant <b>edits or updates</b> made to them in the last " +
-        RECENT_MONTHS_LIMIT_EDITS +
-        " months:</span><Br></center>";
+        " bios have had significant <b>edits or updates</b> made to them:" +
+        //  in the last " + RECENT_MONTHS_LIMIT_EDITS + " months: " +
+        "</span><Br></center>";
     //SORT ALGORITHM: first by year, then month, then day:
     r2 = recentUpdatesObjects.sort((a, b) => {
         // Primary sort: by age (ascending)
@@ -319,12 +319,15 @@ function showRecents(num) {
         "<br><Center><hr><span id='all-bios' class='nice-header2'><Br><Br><br><Br>ALL BIOS, in reverse order by date:</span><br></center>";
 
     //PUT TOGETHER DISPLAY:
+    //top recents:
     r.forEach((element) => {
         if (element.withinRange && !element.wip) html += element.html_build;
     });
+    //updates:
     r2.forEach((element) => {
         html2 += element.html_build;
     });
+    //all:
     r.forEach((element) => {
         html3 += element.html_build;
     });

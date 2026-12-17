@@ -587,9 +587,9 @@ a.search-buttons {
     font-size: 1.4vw;
     margin: 2vw 10vw;
 }
-     #flyer {
-            width: 50%;
-        }
+#flyer {
+    width: 50%;
+}
 @media screen and (max-width: 700px) {
     strong,
     h1,
@@ -701,7 +701,7 @@ a.search-buttons {
     .name-heading {
         font-size: 4%;
     }
-
+ 
     #bio-container {
         width: 64vw;
         font-size: 12px;
@@ -716,12 +716,12 @@ a.search-buttons {
         min-width: 8%;
     }
     img {
-          transform: scale(1.15);
-          /* padding:5px; */
+        transform: scale(1.15);
+        /* padding:5px; */
     }
-    .bottom-line{
-        margin-left:5vw;
-        width:60%
+    .bottom-line {
+        margin-left: 5vw;
+        width: 60%;
     }
     #bio {
         margin: 0px;
@@ -774,9 +774,9 @@ a.search-buttons {
 
         /* other style changes here */
     }
-                #flyer {
-            transform: scale(133%);
-        }
+    #flyer {
+        transform: scale(133%);
+    }
     #nice-header2 {
         font-size: 2vw;
     }
@@ -787,12 +787,12 @@ a.search-buttons {
     #description {
         font-size: 2.5vw;
     }
-    td{
-        font-size:3.7vw;
+    td {
+        font-size: 3.7vw;
     }
-    .abouts{
-        margin-left:2vw;
-        margin-right:2vw;
+    .abouts {
+        margin-left: 2vw;
+        margin-right: 2vw;
     }
     #gray {
         font-size: 2.5vw;
@@ -808,7 +808,7 @@ a.search-buttons {
     }
     .recents-buttons {
         width: 20vw;
-        font-size: 10vw;
+        font-size: 2vw !important;
     }
 }
 
@@ -852,7 +852,7 @@ a.search-buttons {
     margin-bottom: 1vh;
     margin-left: 5px;
     margin-right: 5px;
-    font-size: 1.7vh;
+    font-size: 1vw;
     /* font-family:Verdana, Geneva, Tahoma, sans-serif; */
     color: white;
     border-radius: 1.5vh;

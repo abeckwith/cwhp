@@ -1673,7 +1673,7 @@ c_bios = [
         <a class="indent" href="https://www.wgbh.org/people/callie-crossley">https://www.wgbh.org/people/callie-crossley</a><Br>
         <i>The Boston Globe</i>, <u>Callie Crossley tolerates NE winters because of Martha’s Vineyard summers</u>. 25 Jun 2020.<br>
         Friends of South End Library interview:<Br>
-        '<a class="indent" href="https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199">https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199</a><Br>
+        <a class="indent" href="https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199">https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199</a><Br>
         Speech at Wheaton College:<br>
         <a class="indent" href="https://wheatoncollege.edu/news/honoring-callie-crossley/">https://wheatoncollege.edu/news/honoring-callie-crossley/</a>
         <Br>
@@ -1686,7 +1686,7 @@ c_bios = [
         dateCreated: "10.12.2026",
         editors: "Anthony Beckwith",
         dateEdited: "12.17.2026",
-        mostRecentEditNotes: "Added quotes and more biographical information.",
+        mostRecentEditNotes: "Added quotes and more biographical information",
 
         photos: ["images_bios/Callie_Crossley.jpg"],
         photoTitles: ["Source: wikipedia"],

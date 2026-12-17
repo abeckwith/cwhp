@@ -2528,8 +2528,8 @@ b_bios = [
         In an interview, Tess Ewing explained:
 
         <blockquote>
-       " We defined Bread and Roses as a 'Revolutionary Autonomous Women's Liberation
-        Organization.<br>
+       "We defined Bread and Roses as a 'Revolutionary Autonomous Women's Liberation
+        Organization.'<br>
         1. Revolutionary meant that we supported liberation struggles around the
         world and at home. We saw the Panthers and the Black liberation
         movement as part of the 3d world liberation struggle. So we were antiImperialist and anti-racist.
@@ -2548,11 +2548,11 @@ b_bios = [
         
         references: `Annie Popkin (doctoral dissertation on Bread and
             Roses, Brandeis University).<br>
-            Annie Popkin. &quot;Bread and Roses&quot;: An Early Movement in the Development
+            Annie Popkin. &quot;Bread and Rose: An Early Movement in the Development
             of Socialist Feminism&#8221; (Brandeis, PhD dissertation 1978).<br>
             Annie Popkin Papers, Schlesinger Library, Radcliffe Institute. Includes materials
             from the affiliated organization, Cell 16.<br>
-            Mass Moments posting<br>&nbsp;&nbsp;&nbsp;&nbsp;<a
+            Mass Moments posting:<br>&nbsp;&nbsp;&nbsp;&nbsp;<a
             href="http://www.massmoments.org/moment.cfm?mid=16">http://www.massmoments.org/moment.cfm?mid=16</a>
             <br>
             Tess Ewing interview: <br>
