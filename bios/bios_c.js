@@ -1639,7 +1639,17 @@ c_bios = [
              Crossley was a regular presence on the WBGH-Boston programs <i>On the Media</i> (as a panelist)
             and <i>Basic Black</i> (as a frequent host) and she currently hosts <i>The Callie Crossley Show</i> on WGBH (as of 2026).
             
-        
+            <br><br>Callie Crossley has long been a consistently strong voice in local media and understands the power of story-telling.
+             In a speech to Wheaton College upon receiving
+            an honorary degree, Crossley told those gathered:
+            <blockquote>
+            "I have chosen to tell the stories of the ones who can't speak for themselves. 
+            These stories help broaden the perspectives of people who don't know, or don't know any better, 
+            simply because of their lack of exposure. And I have chosen to be the one in the room willing to tell 
+            the uncomfortable truth out loud. There are any number of extremely talented broadcast journalists who are 
+            my contemporaries, but when I do my work, I remind myself that nobody can offer my perspective the way that 
+            I can, and nobody else has your voice, either."
+            </blockquote>
             `,
 
         references: `
@@ -1664,7 +1674,9 @@ c_bios = [
         <i>The Boston Globe</i>, <u>Callie Crossley tolerates NE winters because of Martha’s Vineyard summers</u>. 25 Jun 2020.<br>
         Friends of South End Library interview:<Br>
         '<a class="indent" href="https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199">https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199</a><Br>
-            
+        Speech at Wheaton College:<br>
+        <a class="indent" href="https://wheatoncollege.edu/news/honoring-callie-crossley/">https://wheatoncollege.edu/news/honoring-callie-crossley/</a>
+        <Br>
        <I>The Cambridge Chronicle</i>, 5 March 1987, 22 April 2004, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
 
      
@@ -1673,8 +1685,8 @@ c_bios = [
         authors: "Anthony Beckwith",
         dateCreated: "10.12.2026",
         editors: "Anthony Beckwith",
-        dateEdited: "12.12.2026",
-        mostRecentEditNotes: "Added more biographical information.",
+        dateEdited: "12.17.2026",
+        mostRecentEditNotes: "Added quotes and more biographical information.",
 
         photos: ["images_bios/Callie_Crossley.jpg"],
         photoTitles: ["Source: wikipedia"],
