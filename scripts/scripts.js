@@ -800,6 +800,7 @@ function makeSidebar(letterIndex, personIndex, stepping, topical, search) {
                 firstCommaLast +
                 "</a>" +
                 "</td></tr>";
+            
             html += toAdd;
         }
     }

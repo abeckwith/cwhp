@@ -16,14 +16,6 @@ include the and the comma after the } .
 
 **Here are all the fields to consider:**
 
-`carouselMember:` true or false (set to true if you want this bio to be included in the rotating "carousel" on the main page)
-
-`addressFound:` true or false (set to true if the address has been found and has been added to the GoogleMap)
-
-`poc:` true or false, no quotes (this is for "person of color", but isn't currently used for anything)
-
-`organization:` true or false, no quotes (true for an organization, false for a person, but isn't currently used for anything)
-
 `lastName:` not the maiden name, unless they didn't marry or change their name
 
 `firstName:` for an organization, this will be blank
@@ -33,6 +25,8 @@ include the and the comma after the } .
 `familyName:` the maiden name; can be left blank
 
 `title:` this is what will appear in bold and larger font under their name at the top of the bio
+
+
 
 `birthDate` and `deathDate:` 
 - must be blank or in the form mm.dd.yyyy, even if you only know the year, in which case you would enter 00.00.yyyy
@@ -49,12 +43,9 @@ include the and the comma after the } .
 - use `<blockquote>` to create a blockquote `</blockquote>`, but don't include any `<br>` before or after these, as `<blockquote>` will already create an extra space
 - use `<a href="the URL">`to link to another page`</a>`
 
-`otherNotes:` leave blank, not used at this time
-
 `references: `
 - end each reference with a period
 - use `<br>` between each reference
-
 - if there is a link for a reference, include it after the name of the reference and have the URL be the clickable link. Also, include `class='indent'`  (see below)
 
 For example: 
@@ -63,6 +54,28 @@ For example:
 
 `<a class='indent' href="https://www.thecrisis…">`https://www.thecrisis…`</a>`
 `<Br>`
+
+`categories:`
+- a list of categories that fit this person (author, astronomer, etc.), in quotes with commas in between
+
+
+`authors:`
+- the name or names of the people that worked on the original bio before posting
+- just text inside a single pair of quotes
+
+`editors:`
+- the name or names of people that edited the bio over time
+- no list, just text inside a single pair of quotes
+
+`dateCreated:` *see birthDate and deathDate above for the date formatting structure
+- the date the bio went live
+
+`dateEdited:` *see birthDate and deathDate above for the date formatting structure
+- the date the bio was added to or edited in some significant way*
+
+`mostRecentEditNotes:`
+- a description of what the most recent update has been; this goes with the dateEdited field
+- example: "Added a new photo and corrected birthdate"
 
 `photos:` NOTE: in order for a photo to be accessible, store it in the `images_bios/` folder
 - a list of names for each image file for this person, each starting with images_bios/, each in quotes, with commas between each; can be left blank
@@ -90,15 +103,20 @@ For example:
 - may not be included for every bio, but you can add it to any
 
 
-`dateCreated:` *see birthDate and deathDate above for the date formatting structure
-- the date the bio went live
+`carouselMember:` true or false (set to true if you want this bio to be included in the rotating "carousel" on the main page)
 
-`dateEdited:` *see birthDate and deathDate above for the date formatting structure
-- the date the bio was added to or edited in some significant way*
+`addressFound:` true or false (set to true if the address has been found and has been added to the GoogleMap)
 
-`mostRecentEditNotes:`
-- a description of what the most recent update has been; this goes with the dateEdited field
-- example: "Added a new photo and corrected birthdate"
+`workInProgress:` if true, bio will be shown in Works In Progress list - the bio should state that it is a work in progress in the 
+narrative
+
+`poc:` true or false, no quotes (this is for "person of color", but isn't currently used for anything)
+
+`organization:` true or false, no quotes (true for an organization, false for a person, but isn't currently used for anything)
+
+`draft:` set to true for a bio that is not ready to go live, but can be accessed by the link (still working on this as of 12.17.26)
+
+
 
 `funFact: `
 - a description of a fun fact about the person, if there is one
@@ -129,21 +147,13 @@ EXAMPLE: "First woman principal in Massachusetts"
 `firstFactYear:`
 - the year that the "first" happened
 
-`editors:`
-- the name or names of people that edited the bio over time
-- no list, just text inside a single pair of quotes
+`otherNotes:` leave blank, not used at this time
 
-`authors:`
-- the name or names of the people that worked on the original bio before posting
-- just text inside a single pair of quotes
-
-`categories:`
-- a list of categories that fit this person (author, astronomer, etc.), in quotes with commas in between
 
 =======
 NOTE: 
 
-If a bio has been previously posted and you later go back and **change any part of the first, last, middle, or family name, the link to the bio will change!** You'll need to check to see if there's a link to update for that person in the links in the GoogleMap
+If a bio has been previously posted and you later go back and **change any part of the first, last, middle, or family name, the link to the bio will change!** You'll need to check to see if there's a link in another bio to update for that person and similarly check the GoogleMap 
 
 =======
 Project Structure
