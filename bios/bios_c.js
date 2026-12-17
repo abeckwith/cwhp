@@ -1611,21 +1611,34 @@ c_bios = [
         deathLocation: "",
 
         narrative: `
-           Callie Crossley graduated in 1973 from Wellesley Colllege with an English degree. She then began
-           her career as a journalist, working for radio station WREC in Memphis, Tennesee, in 1974. 
-          In the mid-1980's, she was of the team working on the documentary "Eyes on the Prize" and later as a producer for ABC's "20/20." 
-          She has lived in Cambridge for over three decades and has been a longtime contributor and show host for local public
-           TV and radio (WBGH) and is
-           known nationally as a contributor
-           on PBS and CNN.
+           Callie Crossley graduated in 1973 from Wellesley Colllege with an English degree and in 1974 began
+           her career as a journalist, working for radio station WREC in Memphis, Tennesee.
+          In the mid-1980's, she was of the team working on the documentary "Eyes on the Prize" and later as a producer for ABC's "20/20. Crossley has 
+          lived in Cambridge for over three decades. In 1987, 
+          Crossley presented the series at Cambridge Rindge and Latin School for the Black Student Union. She has attended CRLS National
+          Honor Society celebrations and has led discussions at the Cambridge Public Library and the Harvard Bookstore. She 
+           has been a longtime contributor and show host for local public
+           television and radio programs and is known nationally as a contributor on PBS and CNN.
            <br><Br> 
            Crossley was a board member
-
-of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received the Wellesley College Alumnae Achievement Award. In 2017, she was
+            of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received the Wellesley College Alumnae 
+            Achievement Award. In 2017, she was
              appointed to the Board of Trustees at Wellesley College. 
-             Among her many awards are the 2016 National Association of Black Journalists Conference for her radio documentary “Race Matters: Echoing History."
+             Among her many awards are the 2016 National Association of Black Journalists Conference for her radio documentary 
+             “Race Matters: Echoing History."<Br><Br>
+             Crossley has discussed her lifelong love of reading and of libraries. In a 2020 article,
+              she told the interviewer:
+             <blockquote>
+            "If left alone, I can plow through six or seven books in a week."
+             </blockquote>
+            In a 2016 Friends of the South End Library interview, she read from an essay she wrote for the anthology 
+             <i>Cambridge Voices: A Literary celebration of Libraries and the Joy of Reading</i>, as part of the opening of the new remodeled Cambridge Public Library in 2011. She commented:
+             <blockquote>
+             "It's impossible for libraries to disappoint me." 
+             </blockquote>
              Crossley was a regular presence on the WBGH-Boston programs <i>On the Media</i> (as a panelist)
             and <i>Basic Black</i> (as a frequent host) and she currently hosts <i>The Callie Crossley Show</i> on WGBH (as of 2026).
+            
         
             `,
 
@@ -1648,8 +1661,11 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         <br>
         WGBH website:<br>
         <a class="indent" href="https://www.wgbh.org/people/callie-crossley">https://www.wgbh.org/people/callie-crossley</a><Br>
-
-       <I>The Cambridge Chronicle</i>, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
+        <i>The Boston Globe</i>, <u>Callie Crossley tolerates NE winters because of Martha’s Vineyard summers</u>. 25 Jun 2020.<br>
+        Friends of South End Library interview:<Br>
+        '<a class="indent" href="https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199">https://www.friendsofsouthendlibrary.org/news/?offset=1482792338199</a><Br>
+            
+       <I>The Cambridge Chronicle</i>, 5 March 1987, 22 April 2004, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
 
      
             `,
@@ -1668,7 +1684,7 @@ of the Wellesley Centers for Women from 2001 to 2004. In 2013, Crossley received
         addressFound: false,
         workInProgress: false,
         organization: false,
-        draft: true,
+        draft: false,
         poc: false,
 
         funFact: "",
