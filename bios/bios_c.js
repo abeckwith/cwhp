@@ -1632,7 +1632,7 @@ c_bios = [
             "If left alone, I can plow through six or seven books in a week."
              </blockquote>
             In a 2016 Friends of the South End Library interview, she read from an essay she wrote for the anthology 
-             <i>Cambridge Voices: A Literary celebration of Libraries and the Joy of Reading</i>, as part of the opening of the new remodeled Cambridge Public Library in 2011. She commented:
+             <i>Cambridge Voices: A Literary celebration of Libraries and the Joy of Reading</i>, as part of the opening of the newly-remodeled Cambridge Public Library in 2011. She commented:
              <blockquote>
              "It's impossible for libraries to disappoint me." 
              </blockquote>
