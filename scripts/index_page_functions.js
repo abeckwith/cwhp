@@ -91,7 +91,6 @@ function setUpMainPage() {
                     recentMonth = m;
                     recentDay = d;
                     formattedDate = formatDate("", bio.dateCreated);
-                    signUpURL = "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl"
                     mostRecentHMTL =
                         "<i><span id='latest-text'>Latest addition to the project:</span> </i><br>" +
                         "<span id='latest-link'><a  href='" +
@@ -106,7 +105,7 @@ function setUpMainPage() {
                         ")</a></span><br><span id='small-date'>(added " +
                         formattedDate +
                         ")<Br><Br>";
-                    mostRecentHMTL += "<button class='random-button-sm' onclick='window.open(\"" + signUpURL + "\", \"blank\")'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button>";
+                    mostRecentHMTL += recentButton;
                     // "<br>Other recent entries can be found under <b>Works in Progress</b> on our <span id='latest-link'><a href='info.html'>Info page</a></span></span>";
 
                     document.getElementById("most-recent").innerHTML =

@@ -16,7 +16,15 @@ let RECENT_MONTHS_LIMIT = 12; //for recent additions
 let RECENT_MONTHS_LIMIT_EDITS = 9; //for recent edits
 
 let recents = false;
+//used on three pages:
+let signUpURL =
+    "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
+let recentButton =
+    "<center><button class='random-button-sm' onclick='window.open(\"" +
+    signUpURL +
+    '", "blank")\'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button></center>';
+document.getElementById("sign-up-button").innerHTML = recentButton;
 /**
  * Makes sidebar and then loads bio
  * Called when page first loads with no params
@@ -188,16 +196,16 @@ function showRecents(num) {
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#new-bios\"'>NEW BIOS</button><br>" +
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#updates\"'>RECENT UPDATES</button><br>" +
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#all-bios\"'>ALL, BY DATE</button></div><br>";
-    html = ""
-    signUpURL = "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl"
+    html = "";
+    signUpURL =
+        "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
+  
 
-    recentButton = "<center><button class='random-button-sm' onclick='window.open(\"" + signUpURL + "\", \"blank\")'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button></center>";
-
-    
-    html+=
+    html +=
         "<span id='new-bios' class='nice-header2'>" +
-        recentButton + "<Br>" +
+        recentButton +
+        "<Br>" +
         topLinks +
         "<Center><Br><Br><Br><Br>The " +
         recentCount +
@@ -249,7 +257,10 @@ function showRecents(num) {
                     (currYear - year) * 12 + currMonth - monthNum;
 
                 //only add to list if within number of months selected: (for now, including all updates)
-                if (thename.mostRecentEditNotes != "" || monthsDifference < RECENT_MONTHS_LIMIT_EDITS) {
+                if (
+                    thename.mostRecentEditNotes != "" ||
+                    monthsDifference < RECENT_MONTHS_LIMIT_EDITS
+                ) {
                     recentUpdatesCount++;
 
                     //some titles are two lines - get rid of second line:
@@ -270,7 +281,10 @@ function showRecents(num) {
                     if (thename.mostRecentEditNotes !== "")
                         ren =
                             "<Br>&nbsp;&nbsp;&nbsp;&nbsp; (" +
-                            thename.mostRecentEditNotes.substring(0, 1).toLowerCase() + thename.mostRecentEditNotes.substring(1) +
+                            thename.mostRecentEditNotes
+                                .substring(0, 1)
+                                .toLowerCase() +
+                            thename.mostRecentEditNotes.substring(1) +
                             ")<Br>";
                     else ren = "";
                     // html +=
@@ -522,11 +536,9 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
 
     //add birth/death info:
 
-    if (person.birthDate != "" || person.birthLocation != "")
-    {
-        if(person.birthDate == "")
-            prefix = "born ";
-        else prefix = "b. "
+    if (person.birthDate != "" || person.birthLocation != "") {
+        if (person.birthDate == "") prefix = "born ";
+        else prefix = "b. ";
         html +=
             "<div>" +
             formatDate(prefix, person.birthDate) +
@@ -535,9 +547,8 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
     }
 
     if (person.deathDate != "" || person.deathLocation != "") {
-         if(person.deathDate == "")
-            prefix = "died ";
-        else prefix = "d. "
+        if (person.deathDate == "") prefix = "died ";
+        else prefix = "d. ";
         dth = formatDate("d. ", person.deathDate);
         if (dth == "d. ") dth = "";
         html += "<div>" + dth + formatLocation(person.deathLocation) + "</div>";
@@ -811,7 +822,7 @@ function makeSidebar(letterIndex, personIndex, stepping, topical, search) {
                 firstCommaLast +
                 "</a>" +
                 "</td></tr>";
-            
+
             html += toAdd;
         }
     }
@@ -1003,9 +1014,9 @@ function removeElements(html, el) {
 }
 function removeLinks(html) {
     let parser = new DOMParser();
-    let doc = parser.parseFromString(html, 'text/html');
+    let doc = parser.parseFromString(html, "text/html");
 
-    doc.querySelectorAll('a').forEach(link => {
+    doc.querySelectorAll("a").forEach((link) => {
         link.replaceWith(...link.childNodes);
     });
 
