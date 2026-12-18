@@ -188,8 +188,16 @@ function showRecents(num) {
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#new-bios\"'>NEW BIOS</button><br>" +
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#updates\"'>RECENT UPDATES</button><br>" +
         "<button class='random-button-sm recents-buttons' onclick='location.href=\"#all-bios\"'>ALL, BY DATE</button></div><br>";
-    html =
+    html = ""
+    signUpURL = "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl"
+
+
+    recentButton = "<center><button class='random-button-sm' onclick='window.open(\"" + signUpURL + "\", \"blank\")'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button></center>";
+
+    
+    html+=
         "<span id='new-bios' class='nice-header2'>" +
+        recentButton + "<Br>" +
         topLinks +
         "<Center><Br><Br><Br><Br>The " +
         recentCount +

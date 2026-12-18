@@ -60,10 +60,20 @@
             font-size: 2.2vh;
         }
     </style>
+    <script>
+        function aboutSetup() {
+            signUpURL = "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl"
+
+
+            recentButton = "<center><button class='random-button-sm' onclick='window.open(\"" + signUpURL + "\", \"blank\")'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button></center>";
+            document.getElementById("sign-up-button").innerHTML = recentButton;
+            setTotals(true)
+        }
+    </script>
 
 </head>
 
-<body onload="setTotals(true)"> <!-- calculates how many bios on load - also sets up menu-->
+<body onload="aboutSetup()"> <!-- calculates how many bios on load - also sets up menu-->
 
     <div class="topnav" id="myTopnav">
     </div>
@@ -107,7 +117,7 @@
                 The
                 entries in the database are searchable and organized alphabetically, with an additional
                 topical index, where one can find women by their occupation or area of interest
-                (doctors, social workers, writers, etc.). 
+                (doctors, social workers, writers, etc.).
             </p>
         </div>
         <button class="collapsible">Mission Statement</button>
@@ -296,7 +306,7 @@
             college credit for the internship.</p>
 
             <h3 class="nice-header headings">CONTACT </h3>
-            For more detailed information: 
+            For more detailed information:
             <p>Please submit a cover letter
                 and resume by mail or e-mail to:<br>
 
@@ -347,15 +357,15 @@
 
 
 
-           <li>
+            <li>
                 CWHP Web Design and Maintenance by <a href="https://abeckwith.net">Anthony Beckwith</a>
-            </p>
-            <p style="text-align:right" id='footnote'>
-                Cambridge
-                Women's Heritage Project <br>
-                This page last updated: January 2026
-            </p>
+                </p>
+                <span id="sign-up-button"></span>
             </li>
+            <p style="text-align:right" id='footnote'>
+                Cambridge Women's Heritage Project <br>
+                This page last updated: December 2026
+            </p>
 
 
 
