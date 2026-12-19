@@ -21,10 +21,10 @@ let signUpURL =
     "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
 let recentButton =
-    "<center><button class='random-button-sm' onclick='window.open(\"" +
+    "<center><span class='nice-header headings'>GET EMAIL UPDATES when NEW bios are added:</span><Br><Br><button class='random-button-sm' onclick='window.open(\"" +
     signUpURL +
-    '", "blank")\'>Receive EMAIL UPDATES when NEW Cambridge women profiles are available</button></center>';
-document.getElementById("sign-up-button").innerHTML = recentButton;
+    '", "blank")\'>SIGN UP</button></center>';
+
 /**
  * Makes sidebar and then loads bio
  * Called when page first loads with no params
