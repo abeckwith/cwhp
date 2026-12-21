@@ -429,9 +429,8 @@ s_bios = [
 
         funFact: "",
         funFactImage: "",
-        firstFact:
-            "First African American openly lesbian mayor in the country (and the first African American female mayor in Massachusetts)",
-        firstFactYear: "2008",
+        firstFact:"",        
+        firstFactYear: "",
         otherNotes: "",
     },
     {
@@ -563,8 +562,9 @@ s_bios = [
 
         funFact: "",
         funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
+   firstFact:
+            "First African American openly lesbian mayor in the country (and the first African American female mayor in Massachusetts)",
+        firstFactYear: "2008",
         otherNotes: "",
         photoPos: ["6"],
     },

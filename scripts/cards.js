@@ -80,7 +80,7 @@ function getFirstsCards() {
             "'>" +
             fc.name +
             "</a></td><td>" +
-            fc.description +
+            fc.description.substring(0, 1).toUpperCase() + fc.description.substring(1) +
             "</td></Tr>";
     });
     html += "</table>";

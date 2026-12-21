@@ -1940,7 +1940,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             LeRoy Attles. Henreitta began teaching in the Newark, New Jersey, Public Schools, and in 1962 became the second Black 
             speech therapist in the Newark School system. In 1978, LeRoy Attles accepted the position of pastor of St. Paul African
              Methodist Episcopal (AME) Church and the Attles moved to Cambridge, Massachusetts (LeRoy would continue as pastor for 31 years).
-              Henrietta was quickly elected to the Cambridge School Committe, but also took on a position at the Massachusetts Department of Education, 
+              Henrietta was soon elected to the Cambridge School Committe, but also took on a position at the Massachusetts Department of Education, 
               while earning her doctorate in education from the Harvard Graduate School of Education. 
               <Br><Br>
               Attles was one of the forces behind 
@@ -1999,7 +1999,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
         funFact: "",
         funFactImage: "",
-        firstFact: "First Black woman elected to the Cambridge School Committee",
+        firstFact: "first Black woman elected to the Cambridge School Committee",
         firstFactYear: "1979",
         otherNotes: "",
     },
