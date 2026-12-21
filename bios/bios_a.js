@@ -1999,8 +1999,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
 
         funFact: "",
         funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
+        firstFact: "First Black woman elected to the Cambridge School Committee",
+        firstFactYear: "1979",
         otherNotes: "",
     },
 ];
