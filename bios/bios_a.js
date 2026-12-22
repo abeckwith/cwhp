@@ -1926,7 +1926,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         familyName: "Evans",
         title: `First Cambridge Black woman school committee member`,
 
-        birthDate: "00.00.1936",
+        birthDate: "07.13.1935",
         birthLocation: "Harlem, New York",
         deathDate: "08.29.2012",
         deathLocation: "Lakeland, Florida",
@@ -1936,9 +1936,9 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
           Henrietta S. Attles, was the first Black woman elected to serve on the Cambridge School
             Committee, serving from 1979 to 1983. The School Committee meeting room was dedicated and named in her honor in 1989.
             <br><Br>
-            After growing up in New York City, Attles attended the University of West Virginia, where she met her husband Rev. Dr. 
+            After growing up in New York City, Attles attended West Virginia State College, where she met her husband Rev. Dr. 
             LeRoy Attles. Henreitta began teaching in the Newark, New Jersey, Public Schools, and in 1962 became the second Black 
-            speech therapist in the Newark School system. In 1978, LeRoy Attles accepted the position of pastor of St. Paul African
+            speech therapist in the Newark School system. She recieved her Masters from Rutgers University in 1974. In 1978, LeRoy Attles accepted the position of pastor of St. Paul African
              Methodist Episcopal (AME) Church and the Attles moved to Cambridge, Massachusetts (LeRoy would continue as pastor for 31 years).
               Henrietta was soon elected to the Cambridge School Committe, but also took on a position at the Massachusetts Department of Education, 
               while earning her doctorate in education from the Harvard Graduate School of Education. 
@@ -1963,18 +1963,22 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             </blockquote>
             Attles spent 21 years as the Executive Director of the Henry 
               Buckner School, a private elementary school just a block from her home at 39 Bishop Allen Drive.
+              <br>Her other awards include an Outstanding Service Award from the Massachusetts Black Caucus, two Meritorious Community Service Awards 
+              from two different Massachusetts governors, and she served as the president of the New England Conference Women's Missionary Society.
             `,
 
         references: `
-       <i>The Cambridge Chronicle</i>, 21 Nov 1979, 30 Jun 1982.<br>
+       <i>The Cambridge Chronicle</i>, 15 Nov 1979, 21 Nov 1979, 30 Jun 1982.<br>
         Cambridge School Committee proclamation:<br>
         <a class="indent" href="http://rwinters.com/school/2026Mar17-SchoolAgenda.pdf">http://rwinters.com/school/2026Mar17-SchoolAgenda.pdf </a><Br>
         Legacy.com obituary:<br>
         <a class="indent" href="https://www.legacy.com/us/obituaries/bostonglobe/name/henrietta-attles-obituary?id=20470324">https://www.legacy.com/us/obituaries/bostonglobe/name/henrietta-attles-obituary?id=20470324</a>
         <br>
-        Harvard Crimson article:<br>
+        <i>Harvard Crimson</i> article:<br>
         <a class="indent" href="https://www.thecrimson.com/article/1981/11/2/thirteen-cantabrigians-who-want-to-run/?page=1">https://www.thecrimson.com/article/1981/11/2/thirteen-cantabrigians-who-want-to-run/?page=1</a>
-
+        
+        <br><i>International Who's Who of Professional and Business Women</i> (1992), available on the Internet Archive:
+         <a class="indent" href="https://archive.org/details/internationalwho0000unse_a5l5_2ndedition/page/34/mode/">https://archive.org/details/internationalwho0000unse_a5l5_2ndedition/page/34/mode/</a>
 
 
 
@@ -1986,8 +1990,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
         mostRecentEditNotes: "",
 
-        photos: ["images_bios/attles2.jpg", "images_bios/attles1.png"],
-        photoTitles: ["Source: Legacy.com", "Source: Cambridge Chronicle"],
+        photos: ["images_bios/attles3.png", "images_bios/attles1.png"],
+        photoTitles: ["Source: Cambridge Chronicle", "Source: Cambridge Chronicle"],
         photoHeights: [],
 
         carouselMember: true,
