@@ -1788,12 +1788,12 @@ w_bios = [
         deathLocation: "",
 
         narrative: `
-        Gail Willett grew up in Kalamazoo, Michigan, where both her parents had been born. After attended nursing school, she decided 
+        Gail Willett grew up in Kalamazoo, Michigan, where both her parents had been born. After attending nursing school, she decided 
         she wanted to try living "somewhere different" and headed to the Boston area without a plan or a job or a place to live. 
         <Br><Br>
         Arriving in 1969, she worked at the Boston University Medical Center and the Cambridge Hospital as a psychiatric nurse.
          She eventually reconnected with an old friend from Michigan, Walter Willett, and they were soon married (they've recently celebrated their
-          53rd anniversary). The couple moved to Tanzania together, staying for three years while her husband worked as a doctor. 
+          54th anniversary). The couple moved to Tanzania together, staying for three years while her husband worked as a doctor. 
           Willett's first child was born in Tanzania.
         <Br><Br>
 
@@ -1810,9 +1810,9 @@ w_bios = [
          (she eventually needed more space and so moved closer to Harvard Square, at 1132 Mass. Ave.) She threw herself into the research
           and outreach necessary to stock her store with multicultural titles.
         <Br><Br>
-        The store engaged with the community, including collaborating with Willett's favorite children's author Pat Cummings, who helped
+        The store engaged with the community, including collaborating with one of Willett's favorite children's authors, Pat Cummings, who helped
          celebrate the first year anniversary of the shop. They also held student poetry and story-writing contests. Gail created a 
-         "board" for the shop (made up mostly of her friends) to help generate new ideas for community engagement.
+         an advisory board for the shop (made up mostly of her friends) to help generate new ideas for community engagement.
         <br><br>
         Willett also started engaging with Schools, talking with teachers and running book fairs. <blockquote>
         "I love to read. And once I had the bookstore, I thought one of the most fascinating things would be for kids to meet the 
@@ -1848,7 +1848,7 @@ w_bios = [
           to the 1960's. The students researched cold cases and took actions like traveling to Mississippi and interviewing people related
           to the cases.
         <br><Br>
-        Today, Willett works with her longtime friend Poppy Dade Miller on their project "NGUO" where they "design dress shapes and 
+        Today, Willett works with her longtime friend Poppy Dade Milner as textile artists on their art project  <a href="https://www.nguo-art.com/">NGUO</a>, where they "design dress shapes and 
         dashikis, cutting them from wood and choosing fabrics that flow with each design." 
 
                 `,
