@@ -1775,121 +1775,121 @@ w_bios = [
         otherNotes: "",
         photoPos: [""],
     },
-      {
-        lastName: "Willett",
-        firstName: "Gail",
-        middleName: "",
-        familyName: "Pettiford",
-        title: `Bookshop owner`,
+    //   {
+    //     lastName: "Willett",
+    //     firstName: "Gail",
+    //     middleName: "",
+    //     familyName: "Pettiford",
+    //     title: `Bookshop owner`,
 
-        birthDate: "",
-        birthLocation: "Kalamazoo, Michigan",
-        deathDate: "",
-        deathLocation: "",
+    //     birthDate: "",
+    //     birthLocation: "Kalamazoo, Michigan",
+    //     deathDate: "",
+    //     deathLocation: "",
 
-        narrative: `
-        Gail Willet grew up in Kalamazoo, Michigan, where both her parents had been born. After attended nursing school, she decided 
-        she wanted to try living "somewhere different" and headed to the Boston area without a plan or a job or a place to live. 
-        <Br><Br>
-        Arriving in 1969, she worked at the Boston University Medical Center and the Cambridge Hospital as a psychiatric nurse.
-         She eventually reconnected with an old friend from Michigan and they were soon married (they've recently celebrated their
-          53rd anniversary). The couple moved to Tanzania together, staying for three years while her husband worked as a doctor. 
-          Willet's first child was born in Tanzania.
-        <Br><Br>
+    //     narrative: `
+    //     Gail Willet grew up in Kalamazoo, Michigan, where both her parents had been born. After attended nursing school, she decided 
+    //     she wanted to try living "somewhere different" and headed to the Boston area without a plan or a job or a place to live. 
+    //     <Br><Br>
+    //     Arriving in 1969, she worked at the Boston University Medical Center and the Cambridge Hospital as a psychiatric nurse.
+    //      She eventually reconnected with an old friend from Michigan and they were soon married (they've recently celebrated their
+    //       53rd anniversary). The couple moved to Tanzania together, staying for three years while her husband worked as a doctor. 
+    //       Willet's first child was born in Tanzania.
+    //     <Br><Br>
 
-        While raising her children in an interracial family back in Cambridge, Willett realized that it was difficult to find books
-         in which her children could see kids and families that looked like them and told stories that represented their lives. In
-          a 2021 Boston Globe interview, she said:
-        <blockquote>
-        "From a very young age, I was aware that representation matters, that seeing yourself reflected back to you in society matters, 
-        that having stories about your experience matters."
-        </blockquote>
+    //     While raising her children in an interracial family back in Cambridge, Willett realized that it was difficult to find books
+    //      in which her children could see kids and families that looked like them and told stories that represented their lives. In
+    //       a 2021 Boston Globe interview, she said:
+    //     <blockquote>
+    //     "From a very young age, I was aware that representation matters, that seeing yourself reflected back to you in society matters, 
+    //     that having stories about your experience matters."
+    //     </blockquote>
 
-        Willett knew nothing about running a business, but she started a mail order book club, working mostly with schools and churches.
-         Eventually, she opened a bookstore, <i>Savanna Books</i>, at 830 Massachusetts Avenue in Central Square, Cambridge, in 1989 
-         (she eventually needed more space and so moved closer to Harvard Square, at 1132 Mass. Ave.) She threw herself into the research
-          and outreach necessary to stock her store with multicultural titles.
-        <Br><Br>
-        The store engaged with the community, including collaborating with Willett's favorite children's author Pat Cummings, who helped
-         celebrate the first year anniversary of the shop. They also held student poetry and story-writing contests. Gail created a 
-         "board" for the shop (made up mostly of her friends) to help generate new ideas for community engagement.
-        <br><br>
-        Willett also started engaging with Schools, talking with teachers and running book fairs. <blockquote>
-        "I love to read. And once I had the bookstore, I thought one of the most fascinating things would be for kids to meet the 
-        author. It was such a pleasure and such a gift. Also just having an author come to your community and engage in reading and 
-        bring people together. What better gift can you give?"
-        </blockquote>
+    //     Willett knew nothing about running a business, but she started a mail order book club, working mostly with schools and churches.
+    //      Eventually, she opened a bookstore, <i>Savanna Books</i>, at 830 Massachusetts Avenue in Central Square, Cambridge, in 1989 
+    //      (she eventually needed more space and so moved closer to Harvard Square, at 1132 Mass. Ave.) She threw herself into the research
+    //       and outreach necessary to stock her store with multicultural titles.
+    //     <Br><Br>
+    //     The store engaged with the community, including collaborating with Willett's favorite children's author Pat Cummings, who helped
+    //      celebrate the first year anniversary of the shop. They also held student poetry and story-writing contests. Gail created a 
+    //      "board" for the shop (made up mostly of her friends) to help generate new ideas for community engagement.
+    //     <br><br>
+    //     Willett also started engaging with Schools, talking with teachers and running book fairs. <blockquote>
+    //     "I love to read. And once I had the bookstore, I thought one of the most fascinating things would be for kids to meet the 
+    //     author. It was such a pleasure and such a gift. Also just having an author come to your community and engage in reading and 
+    //     bring people together. What better gift can you give?"
+    //     </blockquote>
 
-        The bookstore closed in 1997 (Amazon, Borders, and Barnes and Noble were making maintaining an independent bookstore 
-        increasingly difficult), but a Letter to the Editor published in the <i>Cambridge Chronicle</i> gives a sense of the meaning 
-        of the store to the community. Helen Loraine Patmon wrote, in part:
-        <blockquote>
-        "Personally, I will miss Savannah Books. Her gentle ways of expanding all our visions in a time when visions are rare and 
-        inclusion of more than one perspective is pandering to special interest groups. I will miss going to a place that I know is 
-        a testament to the advancements that this country made by recognizing the talents of all its many and diverse people’s voices.
-         I will miss the quiet spirit that moves about Savannah's house. You feel warmer for her just being alive and breathing the 
-         same air that you breathe. I will miss having a quiet space where African and Native American spirits roam free and are willing
-          to comfort me right in the middle of the square."
-        </blockquote>
+    //     The bookstore closed in 1997 (Amazon, Borders, and Barnes and Noble were making maintaining an independent bookstore 
+    //     increasingly difficult), but a Letter to the Editor published in the <i>Cambridge Chronicle</i> gives a sense of the meaning 
+    //     of the store to the community. Helen Loraine Patmon wrote, in part:
+    //     <blockquote>
+    //     "Personally, I will miss Savannah Books. Her gentle ways of expanding all our visions in a time when visions are rare and 
+    //     inclusion of more than one perspective is pandering to special interest groups. I will miss going to a place that I know is 
+    //     a testament to the advancements that this country made by recognizing the talents of all its many and diverse people’s voices.
+    //      I will miss the quiet spirit that moves about Savannah's house. You feel warmer for her just being alive and breathing the 
+    //      same air that you breathe. I will miss having a quiet space where African and Native American spirits roam free and are willing
+    //       to comfort me right in the middle of the square."
+    //     </blockquote>
 
-        After the bookstore closed, Willett went to work with the Cambridge Public Library as Program Coordinator. She administered a
-         grant called "On Common Ground" to find events where parents and kids could read together.  The program was designed to 
-        <blockquote>
-        “...get people from different ethnic and cultural groups from around the city to get together to talk about issues of concern 
-        to them, through literature.”
-        </blockquote>
+    //     After the bookstore closed, Willett went to work with the Cambridge Public Library as Program Coordinator. She administered a
+    //      grant called "On Common Ground" to find events where parents and kids could read together.  The program was designed to 
+    //     <blockquote>
+    //     “...get people from different ethnic and cultural groups from around the city to get together to talk about issues of concern 
+    //     to them, through literature.”
+    //     </blockquote>
 
-        After retiring from her work at the library, Willett has remained busy. She served on the Arts Council board for about 10 years,
-         as well as the board of the Friends of the Cambridge Library and the board of 263 Gallery, the Cambridge non-profit creative 
-         space and contemporary art gallery. She also has been involved in a Cambridge Rindge and Latin Investment Club, which awards 
-         annual scholarships to CRLS students, and Kimbrough Scholars, a collaboration between CRLS and Northeastern University School
-          of Law’s Civil Rights and Restorative Justice Project.
-        <br><Br>
-        Today, Willett works with her longtime friend Poppy Dade Miller on their project "Inguo," where they "design dress shapes and 
-        dashikis ,cutting them from wood and choosing fabrics that flow with each design." 
+    //     After retiring from her work at the library, Willett has remained busy. She served on the Arts Council board for about 10 years,
+    //      as well as the board of the Friends of the Cambridge Library and the board of 263 Gallery, the Cambridge non-profit creative 
+    //      space and contemporary art gallery. She also has been involved in a Cambridge Rindge and Latin Investment Club, which awards 
+    //      annual scholarships to CRLS students, and Kimbrough Scholars, a collaboration between CRLS and Northeastern University School
+    //       of Law’s Civil Rights and Restorative Justice Project.
+    //     <br><Br>
+    //     Today, Willett works with her longtime friend Poppy Dade Miller on their project "Inguo," where they "design dress shapes and 
+    //     dashikis ,cutting them from wood and choosing fabrics that flow with each design." 
 
-                `,
+    //             `,
 
-        references: `
-         Zoom call with Gail Willett, December 22, 2026.<Br>
-         Cambridge Historical Commission blog post:<br>
-         <a class="indent" href="https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/">https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/</a><Br>
-        <i>The Cambridge Chronicle</i>, 8 Feb 1996 , 12 Oct 2006.<Br>
-        <i>The Boston Globe</i>1 Jan 2021.<br>
-        Facebook post:<br>
-        <a class="indent" href="https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/">https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/</a><Br>
-        NGUO-Art:<Br>
-        <a class="indent" href="https://www.nguo-art.com/">https://www.nguo-art.com/</a>
-        <Br>
-        Northeastern program:<br>
-        <a class="indent" href="https://crrj.org/2025/10/kimbrough-scholar-helen-bekele-journey-through-justice/">https://crrj.org/2025/10/kimbrough-scholar-helen-bekele-journey-through-justice/</a>
+    //     references: `
+    //      Zoom call with Gail Willett, December 22, 2026.<Br>
+    //      Cambridge Historical Commission blog post:<br>
+    //      <a class="indent" href="https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/">https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/</a><Br>
+    //     <i>The Cambridge Chronicle</i>, 8 Feb 1996 , 12 Oct 2006.<Br>
+    //     <i>The Boston Globe</i>1 Jan 2021.<br>
+    //     Facebook post:<br>
+    //     <a class="indent" href="https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/">https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/</a><Br>
+    //     NGUO-Art:<Br>
+    //     <a class="indent" href="https://www.nguo-art.com/">https://www.nguo-art.com/</a>
+    //     <Br>
+    //     Northeastern program:<br>
+    //     <a class="indent" href="https://crrj.org/2025/10/kimbrough-scholar-helen-bekele-journey-through-justice/">https://crrj.org/2025/10/kimbrough-scholar-helen-bekele-journey-through-justice/</a>
 
-        `,
-        categories: ["Businesswoman", "Bookshop owner"],
-        authors: "Anthony Beckwith",
-        dateCreated: "12.22.2026",
-        editors: "",
-        dateEdited: "",
-        mostRecentEditNotes: "",
+    //     `,
+    //     categories: ["Businesswoman", "Bookshop owner"],
+    //     authors: "Anthony Beckwith",
+    //     dateCreated: "12.22.2026",
+    //     editors: "",
+    //     dateEdited: "",
+    //     mostRecentEditNotes: "",
 
-        photos: [ "images_bios/willett3.png", "images_bios/willett4.jpg"],
-        photoTitles: [
-            "Source: Gail Willett","Source: Gail Willett"
-        ],
-        photoHeights: [""],
+    //     photos: [ "images_bios/willett3.png", "images_bios/willett4.jpg"],
+    //     photoTitles: [
+    //         "Source: Gail Willett","Source: Gail Willett"
+    //     ],
+    //     photoHeights: [""],
 
-        carouselMember: true,
-        addressFound: true,
-        workInProgress: false,
-        organization: false,
-        draft: true,
-        poc: true,
+    //     carouselMember: true,
+    //     addressFound: true,
+    //     workInProgress: false,
+    //     organization: false,
+    //     draft: true,
+    //     poc: true,
 
-        funFact: "",
-        funFactImage: "",
-        firstFact: "",
-        firstFactYear: "",
-        otherNotes: "",
-        photoPos: [""],
-    },
+    //     funFact: "",
+    //     funFactImage: "",
+    //     firstFact: "",
+    //     firstFactYear: "",
+    //     otherNotes: "",
+    //     photoPos: [""],
+    // },
 ];
