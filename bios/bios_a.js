@@ -1934,7 +1934,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         narrative: `
         
           Henrietta S. Attles, was the first Black woman elected to serve on the Cambridge School
-            Committee, serving from 1979 to 1983. The School Committee meeting room was dedicated and named in her honor in 1989.
+            Committee, serving from 1979 to 1983. The School Committee meeting room at Cambridge Rindge and Latin School was dedicated and named in her honor in 1989.
             <br><Br>
             After growing up in New York City, Attles attended West Virginia State College, where she met her husband Rev. Dr. 
             LeRoy Attles. Henreitta began teaching in the Newark, New Jersey, Public Schools, and in 1962 became the second Black 
@@ -1979,7 +1979,9 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         
         <br><i>International Who's Who of Professional and Business Women</i> (1992), available on the Internet Archive:
          <a class="indent" href="https://archive.org/details/internationalwho0000unse_a5l5_2ndedition/page/34/mode/">https://archive.org/details/internationalwho0000unse_a5l5_2ndedition/page/34/mode/</a>
-
+        <br>
+        Second cited as received from Rev. Leroy Attles, pastor of St. Paul AME Church.: Rosa Parks at an event in Cambridge, Massachusetts. Retrieved from the Library of Congress.
+        <Br><a class="indent" href="www.loc.gov/item/2015649476/">www.loc.gov/item/2015649476/</a>
 
 
             `,
@@ -1990,8 +1992,8 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         dateEdited: "",
         mostRecentEditNotes: "",
 
-        photos: ["images_bios/attles3.png", "images_bios/attles1.png"],
-        photoTitles: ["Source: Cambridge Chronicle", "Source: Cambridge Chronicle"],
+        photos: ["images_bios/attles3.png", "images_bios/attles4.png"],
+        photoTitles: ["Source: Cambridge Chronicle", "Left to Right: Attles, Rosa Parks, unknown, Saundra Graham<br>Source: Library of Congress"],
         photoHeights: [],
 
         carouselMember: true,
