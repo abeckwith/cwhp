@@ -1821,7 +1821,7 @@ w_bios = [
         </blockquote>
 
         The bookstore closed in 1997 (Amazon, Borders, and Barnes and Noble were making maintaining an independent bookstore 
-        increasingly difficult), but a Letter to the Editor published in the <i>Cambridge Chronicle</i> gives a sense of the meaning 
+        increasingly difficult), but a letter to the editor published in the <i>Cambridge Chronicle</i> gives a sense of the meaning 
         of the store to the community. Helen Loraine Patmon wrote, in part:
         <blockquote>
         "Personally, I will miss Savannah Books. Her gentle ways of expanding all our visions in a time when visions are rare and 
