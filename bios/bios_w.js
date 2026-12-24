@@ -1814,7 +1814,7 @@ w_bios = [
          celebrate the first year anniversary of the shop. They also held student poetry and story-writing contests. Gail created a 
          an advisory board for the shop (made up mostly of her friends) to help generate new ideas for community engagement.
         <br><br>
-        Willett also started engaging with Schools, talking with teachers and running book fairs. <blockquote>
+        Willett also started engaging with schools, talking with teachers and running book fairs. <blockquote>
         "I love to read. And once I had the bookstore, I thought one of the most fascinating things would be for kids to meet the 
         author. It was such a pleasure and such a gift. Also just having an author come to your community and engage in reading and 
         bring people together. What better gift can you give?"
