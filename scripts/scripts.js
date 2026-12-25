@@ -84,7 +84,7 @@ function startBio() {
  */
 function showRecents(num) {
     recents = true;
-    setMenu(5);
+    setMenu(6);
     var all_bios = getBios();
     const months = [
         "January",
@@ -207,12 +207,11 @@ function showRecents(num) {
         recentButton +
         "<Br>" +
         topLinks +
-        "<Center><Br><Br><Br><Br>The " +
+        "<Center><Br><Br><Br><Br>In the <b>last " +
+        RECENT_MONTHS_LIMIT +" months</b>, these <b>" +
         recentCount +
-        " women/organizations listed here " +
-        " have been <b> added in the last " +
-        RECENT_MONTHS_LIMIT +
-        " months:</b></span><br></center>";
+        " new profiles </b>" +
+        " have been added to our database:</b></span><br></center>";
 
     /*
      * NEXT: RECENT EDITS
@@ -280,12 +279,12 @@ function showRecents(num) {
                             "&nbsp;&nbsp;" + formattedDate.substring(1);
                     if (thename.mostRecentEditNotes !== "")
                         ren =
-                            "<Br>&nbsp;&nbsp;&nbsp;&nbsp; (" +
+                            "<span style='padding-bottom:50px'><Br>&nbsp;&nbsp;&nbsp;&nbsp; (" +
                             thename.mostRecentEditNotes
                                 .substring(0, 1)
                                 .toLowerCase() +
                             thename.mostRecentEditNotes.substring(1) +
-                            ")<Br>";
+                            ")</span>";
                     else ren = "";
                     // html +=
                     html_build =
@@ -319,8 +318,7 @@ function showRecents(num) {
     html2 =
         "<br><Br>Other recent entries can be found under <span id='recents'><a href='info.html'><b>Works in Progress</b> on our Info page</a></span>" +
         "<hr><Center><span id='updates'><Br><Br><Br><Br>These " +
-        recentUpdatesCount +
-        " bios have had significant <b>edits or updates</b> made to them:" +
+        "profiles have recently had significant <b>edits or updates</b> made to them:" +
         //  in the last " + RECENT_MONTHS_LIMIT_EDITS + " months: " +
         "</span><Br></center>";
     //SORT ALGORITHM: first by year, then month, then day:
