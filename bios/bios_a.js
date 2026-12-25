@@ -1993,7 +1993,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         mostRecentEditNotes: "",
 
         photos: ["images_bios/attles3.png", "images_bios/attles4.png"],
-        photoTitles: ["Source: Cambridge Chronicle", "Left to Right: Attles, Rosa Parks, unknown, Saundra Graham<br>Source: Library of Congress"],
+        photoTitles: ["Source: Cambridge Chronicle", "Left to Right: Attles, Rosa Parks, (possibly Louise C. Tappes), Saundra Graham<br>Source: Library of Congress"],
         photoHeights: [],
 
         carouselMember: true,

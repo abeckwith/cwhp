@@ -1317,6 +1317,7 @@ by Cate McQuaid,, April 12, 2017.
         `,
 
         references: `
+        Email correspondence with Aurora Levins Morales by Anthony Beckwith.<Br>
           Wikipedia profile:<br><a class='indent' href="https://en.wikipedia.org/wiki/Rosario_Morales" >https://en.wikipedia.org/wiki/Rosario_Morales</a>.
           <br>
         <i>Cambridge Chronicle</i>, articles from 1982-1990.<br>
