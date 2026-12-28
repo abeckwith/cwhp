@@ -1788,7 +1788,7 @@ w_bios = [
         deathLocation: "",
 
         narrative: `
-        Gail Willett grew up in Kalamazoo, Michigan, where both her parents had been born. After attending nursing school, she decided 
+        Gail Willett grew up in Kalamazoo, Michigan, where her parents Lee and Sylvia Pettiford had been born. After attending nursing school, she decided 
         she wanted to try living "somewhere different" and headed to the Boston area without a plan or a job or a place to live. 
         <Br><Br>
         Arriving in 1969, she worked at the Boston University Medical Center and the Cambridge Hospital as a psychiatric nurse.
@@ -1854,11 +1854,11 @@ w_bios = [
                 `,
 
         references: `
-         Zoom call with Gail Willett, December 22, 2026.<Br>
+         Zoom call with Gail Willett, 22 Dec 2026.<Br>
          Cambridge Historical Commission blog post:<br>
          <a class="indent" href="https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/">https://cambridgehistoricalcommission.blog/tag/gail-pettiford-willett/</a><Br>
         <i>The Cambridge Chronicle</i>, 8 Feb 1996 , 12 Oct 2006.<Br>
-        <i>The Boston Globe</i>1 Jan 2021.<br>
+        <i>The Boston Globe</i>, 1 Jan 2021.<br>
         Facebook post:<br>
         <a class="indent" href="https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/">https://www.facebook.com/CDDat344/posts/in-honor-of-national-womens-business-month-were-highlighting-women-owned-busines/1215948430560785/</a><Br>
         NGUO-Art:<Br>
