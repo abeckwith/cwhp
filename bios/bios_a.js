@@ -1963,6 +1963,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             </blockquote>
             Attles spent 21 years as the Executive Director of the Henry 
               Buckner School, a private elementary school just a block from her home at 39 Bishop Allen Drive.
+              <Br>
               <br>Her other awards include an Outstanding Service Award from the Massachusetts Black Caucus, two Meritorious Community Service Awards 
               from two different Massachusetts governors, and she served as the president of the New England Conference Women's Missionary Society.
             `,
