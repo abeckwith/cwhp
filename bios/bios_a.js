@@ -686,7 +686,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
         carouselMember: true,
         addressFound: true,
         workInProgress: false,
-        organization: false,
+        organization: true,
         draft: false,
         poc: false,
 

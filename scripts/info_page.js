@@ -44,8 +44,7 @@ function getNextLetter(char) {
 
 function loadInfoPage(checkLinks) {
     setMenu(11);
-        recents = false;
-
+    recents = false;
 
     all_bios = [
         a_bios,
@@ -82,9 +81,11 @@ function loadInfoPage(checkLinks) {
     birthSort = [];
     deathSort = [];
 
-    allNames = "Organizataions in <b>bold</b><br>";
+    allNames = "";
+    allOrgs = "";
     allJustNames = "";
-    bio_count = 0; //total number of bios
+    bio_count = 0; //total number of people bios
+    org_count = 0; //total number of organizations
     noimgct = 0; //total with no image
     noqtct = 0; //total with no quote
     nbdct = 0; //total with no birthday
@@ -153,9 +154,12 @@ function loadInfoPage(checkLinks) {
             ``;
         });
     });
+    yrsTotal = 0;
+    yrsCt = 0;
     //SET UP DISPLAY:
 
-    topDisplay = "TOTAL in database: <B>" + (orgcount + womanCount) + "</b><br>";
+    topDisplay =
+        "TOTAL in database: <B>" + (orgcount + womanCount) + "</b><br>";
 
     topDisplay += "# of Women: <B>" + womanCount + "</b><br>";
     topDisplay += "# of Organizations:<B> " + orgcount + "</b><br>";
@@ -226,10 +230,9 @@ function loadInfoPage(checkLinks) {
 
             //if year has 4 digits, valid year:
             if (dateForSort.length == 4)
-                birthSort.push({ theLink, dateForSort, theTitle});
+                birthSort.push({ theLink, dateForSort, theTitle });
             if (deathDateForSort.length == 4)
                 deathSort.push({ theLink, deathDateForSort });
-            bio_count++;
 
             //set up display for this person:
             nameBuild =
@@ -256,9 +259,8 @@ function loadInfoPage(checkLinks) {
                 getHref(lName, mName, fName) +
                 "'>";
 
-            if (thename.firstName == "") {
-                //must be an organization, so bold it:
-                theLink += "<b>" + nameBuild + "</b>";
+            if (thename.organization) {
+                theLink += "" + nameBuild + "";
                 justName = thename.lastName;
             } else {
                 theLink += nameBuild;
@@ -269,13 +271,26 @@ function loadInfoPage(checkLinks) {
             if (loc != -1) titleStripped = thename.title.substring(0, loc);
             else titleStripped = thename.title;
 
-            allNames +=
-                bio_count +
-                ". " +
-                theLink +
-                "</a>, &nbsp;&nbsp; " +
-                titleStripped +
-                "<br>";
+            if (!thename.organization) {
+                bio_count++;
+
+                allNames +=
+                    bio_count +
+                    ". " +
+                    theLink +
+                    "</a>, &nbsp;&nbsp; " +
+                    titleStripped +
+                    "<br>";
+            } else{
+                org_count++;
+                allOrgs +=
+                    org_count +
+                    ". " +
+                    theLink +
+                    "</a>, &nbsp;&nbsp; " +
+                    titleStripped +
+                    "<br>";
+            }
             allJustNames += nameBuild + "\n<br>";
 
             //check if has full date (as opposed to ca.2016)
@@ -339,6 +354,9 @@ function loadInfoPage(checkLinks) {
                 monthNum = parseInt(thename.deathDate.substring(0, 2));
 
                 yrs = deathYear - birthYear; //age of person
+                //for avg:
+                yrsTotal += yrs;
+                yrsCt++;
 
                 lName = stripName(thename.lastName);
                 fName = stripName(thename.firstName);
@@ -385,9 +403,10 @@ function loadInfoPage(checkLinks) {
                     "</td></tr>";
             }
         });
+        console.log(yrsTotal / yrsCt);
     });
     wipList += "</table>";
-    allJustNames = bio_count + "\n" + allJustNames;
+    allJustNames = (bio_count + org_count) + "\n" + allJustNames;
 
     //women that don't yet have birthdate and are no longer alive:
     disp = "" + "(" + nbdct + ")<br>" + nobirthDate;
@@ -504,7 +523,8 @@ function loadInfoPage(checkLinks) {
         return 0;
     });
     //BUILD TABLE SORTED BY BIRTH YEAR
-    birthDisplay = "In order of year of birth:<br><table><Tr><th>YEAR</th><th>Name</th><th>Description</th></tr>";
+    birthDisplay =
+        "In order of year of birth:<br><table><Tr><th>YEAR</th><th>Name</th><th>Description</th></tr>";
 
     birthList.forEach((bio) => {
         birthDisplay +=
@@ -512,9 +532,9 @@ function loadInfoPage(checkLinks) {
             bio.dateForSort +
             "&nbsp;&nbsp;</td><td>" +
             bio.theLink +
-            "</td><td>"+
-            bio.theTitle
-            "</td></tr>";
+            "</td><td>" +
+            bio.theTitle;
+        ("</td></tr>");
     });
 
     document.getElementById("summary-numbers").innerHTML = topDisplay;
@@ -525,7 +545,7 @@ function loadInfoPage(checkLinks) {
 
     document.getElementById("alive-display").innerHTML = aliveDisplay + "<br>";
 
-    document.getElementById("all-display").innerHTML = allNames;
+    document.getElementById("all-display").innerHTML = "<B>WOMEN:</B><BR>"+allNames + "<br><b>WOMEN'S ORGANIZATIONS:<BR></B>" + allOrgs;
     // document.getElementById("all-display-just-names").innerHTML = allJustNames;
 
     document.getElementById("birth-display").innerHTML = birthDisplay;
