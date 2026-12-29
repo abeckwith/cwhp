@@ -634,7 +634,7 @@ h_bios = [
         firstName: "Pauline",
         middleName: "Elizabeth",
         familyName: "",
-        title: `African American writer`,
+        title: `Writer`,
 
         birthDate: "00.00.1856",
         birthLocation: "Portland, Maine",

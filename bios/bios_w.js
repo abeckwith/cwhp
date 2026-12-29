@@ -1559,7 +1559,7 @@ w_bios = [
         <a class='indent' href="https://agassiz.org/wp-content/uploads/2009/11/Whistler-September-1995.pdf">https://agassiz.org/wp-content/uploads/2009/11/Whistler-September-1995.pdf</a> (no longer available)<Br>
 
         `,
-        categories: ["Restaurant Owner", "Community member"],
+        categories: ["Restaurant owner", "Community member"],
         authors: "Anthony Beckwith",
         dateCreated: "03.04.2026",
         editors: "",
@@ -1748,7 +1748,7 @@ w_bios = [
         <a class="indent" href="https://mountauburn.org/notable-residents/adina-e-white-1861-1930/">https://mountauburn.org/notable-residents/adina-e-white-1861-1930/</a>.
 
         `,
-        categories: ["Teacher", "Artist", "Businesswoman"],
+        categories: ["Teacher/Educator", "Artist", "Businesswoman"],
         authors: "Anthony Beckwith",
         dateCreated: "11.07.2026",
         editors: "",

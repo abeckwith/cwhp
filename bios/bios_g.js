@@ -542,7 +542,7 @@ g_bios = [
         `,
         categories: [
             "Teacher/Educator",
-            "Historian/History Project",
+            "Historian",
             "Scientist",
         ],
         authors: "CWHP volunteers",
@@ -893,7 +893,7 @@ g_bios = [
                         Image credit: History Cambridge.
 
         `,
-        categories: ["Teacher/Educator", "Historian/History Project"],
+        categories: ["Teacher/Educator", "Historian"],
         authors: "CWHP volunteers",
         dateCreated: "00.00.2014",
         editors: "Anthony Beckwith",
@@ -1290,7 +1290,7 @@ g_bios = [
         categories: [
             "Teacher/Educator",
             "Musician",
-            "Artists",
+            "Artist",
             "Businesswoman",
         ],
         authors: "Eric Hill",

@@ -1624,7 +1624,7 @@ by Cate McQuaid,, April 12, 2017.
     
 
             `,
-        categories: ["Teacher", "Civil Rights Activist"],
+        categories: ["Teacher/Educator", "Civil Rights Activist"],
         authors: "Anthony Beckwith",
         dateCreated: "10.14.2026",
         editors: "",

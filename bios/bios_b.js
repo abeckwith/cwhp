@@ -2265,7 +2265,7 @@ b_bios = [
 
         `,
         categories: [
-            "Historian/History Project",
+            "Historian",
             "Television Producer",
             "Author",
         ],
@@ -2401,7 +2401,7 @@ b_bios = [
         `,
         categories: [
             "Fashion Designer",
-            "Historian/History Project",
+            "Historian",
             "Television Producer",
             "Author",
         ],
@@ -2436,7 +2436,7 @@ b_bios = [
         firstName: "Mary",
         middleName: "Agnes",
         familyName: "Burniston",
-        title: `Neurophysiologist,historian of science`,
+        title: `Neurophysiologist, historian of science`,
         
         birthDate: "05.17.1904",
         birthLocation: "Western-Super-Mare, England",
@@ -2477,7 +2477,7 @@ b_bios = [
 
 
         `,
-        categories: ["Historian/History Project", "Scientist"],
+        categories: ["Historian", "Scientist"],
         authors: "CWHP volunteers",
         dateCreated: "prior to 2009",
         editors: "",

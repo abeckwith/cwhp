@@ -236,7 +236,7 @@ t_bios = [
             https://www.journals.uchicago.edu/doi/abs/10.1086/384004?journalCode=isis</a>
 
         `,
-        categories: ["Historian/History Project", "Scientist", "Editor"],
+        categories: ["Historian", "Scientist", "Editor"],
         authors: "CWHP volunteers",
         dateCreated: "prior to 2009",
         editors: "",

@@ -35,7 +35,7 @@ u_bios = [
         Wikipedia:<Br>
         <a class="indent" href="https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m">https://en.wikipedia.org/wiki/Elsa_Br%C3%A4ndstr%C3%B6m</a>
         `,
-        categories: ["Teacher", "Nurse", "Activist"],
+        categories: ["Teacher/Educator", "Nurse", "Activist"],
         authors: "Anthony Beckwith",
         dateCreated: "10.16.2026",
         editors: "",

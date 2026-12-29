@@ -478,7 +478,7 @@ In
         <a class='indent' href="https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15">https://nrs.lib.harvard.edu/URN-3:RAD.SCHL:10050460:VIEW?n=15</a><br>
         <i>Cambridge High and Latin School yearbook</i> 1932.
 `,
-        categories: ["Teacher", "Writer"],
+        categories: ["Teacher/Educator", "Writer"],
         authors: "Anthony Beckwith",
         dateCreated: "01.11.2026",
         editors: "",

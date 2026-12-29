@@ -540,7 +540,7 @@ s_bios = [
         `,
         categories: [
             "Community Leader",
-            "Historian/History Project",
+            "Historian",
             "Political Leader",
         ],
         authors: "CWHP volunteers",
@@ -967,7 +967,7 @@ s_bios = [
         <a class='indent' href="https://en.wikipedia.org/wiki/Alberta_Virginia_Scott">https://en.wikipedia.org/wiki/Alberta_Virginia_Scott</a>
 
         `,
-        categories: ["Teacher"],
+        categories: ["Teacher/Educator"],
         authors: "",
         dateCreated: "01.31.2026",
         editors: "Anthony Beckwith",
