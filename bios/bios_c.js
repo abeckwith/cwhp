@@ -380,7 +380,7 @@ c_bios = [
             daughters and one son. In spite of her family responsibilities, running an academic
             household and raising five children, she became an important writer, contributing
             articles on social and economic subjects to <i>Harper's</i>, <i>Atlantic Monthly</i>, and
-            <I>North American Review</i>. In 1928 she published a novel, <i>Red Rust</i>, that became
+            <i>North American Review</i>. In 1928 she published a novel, <i>Red Rust</i>, that became
             a best-seller. In it, she described the Swedish immigrant farmers of rural
             Minnesota from the area in which she had been raised.  
             <br> <br>
@@ -1677,7 +1677,7 @@ c_bios = [
         Speech at Wheaton College:<br>
         <a class="indent" href="https://wheatoncollege.edu/news/honoring-callie-crossley/">https://wheatoncollege.edu/news/honoring-callie-crossley/</a>
         <Br>
-       <I>The Cambridge Chronicle</i>, 5 March 1987, 22 April 2004, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
+       <i>The Cambridge Chronicle</i>, 5 March 1987, 22 April 2004, 17 Sep 2003, 25 Aug 2016, 21 Sep 2017
 
      
             `,

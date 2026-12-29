@@ -2789,7 +2789,7 @@ b_bios = [
             `,
         
         references: ` <i>Cambridge Chronicle</i>, 20 Oct 1999, 4 Dece 1975
-        <br><I>Cambridge City Directory</i>, 1954<br>
+        <br><i>Cambridge City Directory</i>, 1954<br>
         <i>Cambridge High and Latin yearbook</i>, 1917<br>
         <i>Massachusetts Birth Records</i>, 1840-1915
         `,

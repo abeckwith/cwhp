@@ -551,7 +551,7 @@ p_bios = [
         Legacy.com written by Matthew Peters:<br>
          <a class='indent' href="https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318">
         https://www.legacy.com/us/obituaries/wickedlocal-cambridgechronicle/name/kaethe-peters-obituary?id=20281318</a> <br>
-         <I>City Directory</i> 1965. <br>
+         <i>City Directory</i> 1965. <br>
         <i>The Cambridge Chronicle</i>, 25 Jul 1985 &  8 Dec 1999.
         <br><i>The Boston Globe</i>, 11 Nov 2012: <br>
         <a class='indent' href="https://www.bostonglobe.com/metro/obituaries/2012/11/22/kaethe-peters-cambridge-longtime-social-worker-educator/y50M8As1eXlni67qqiTd3I/story.html">

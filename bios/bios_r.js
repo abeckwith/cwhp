@@ -164,7 +164,7 @@ r_bios = [
             Vol. 20, No. 4, 734-736 (1992).<br>
             Wrenn, Robert L., &quot;The Evolution of Anne Roe,&quot; <i>J Counseling &amp;
                 Development</i> 63: 267-75, Jan 1985.<br>
-                <I>Cambridge City Directory</i>, 1965.<br>
+                <i>Cambridge City Directory</i>, 1965.<br>
                 Birth date from ancestry.com:<br>
                 <a class='indent' href="https://www.ancestry.com/family-tree/person/tree/71942149/person/292480937875/facts?_phsrc=prV2552&_phstart=successSource">
                 https://www.ancestry.com/family-tree/person/tree/71942149/person/292480937875/facts?_phsrc=prV2552&_phstart=successSource</a>

@@ -145,7 +145,7 @@ e_bios = [
         references: ` <i>Cambridge Chronicle, </i>20 Jan 2005.<br>
             Cambridge Public Library <i>Annual Report</i> FY99.
             <br>Image from <i>The Boston Globe</i>, 17 Aug 2011.<br>
-            <I>Cambridge City Directory</i>, 1972.<br>
+            <i>Cambridge City Directory</i>, 1972.<br>
             <i>U.S., Social Security Death Index</i>, 1935-2014.
         `,
         categories: ["Activist", "Volunteer"],

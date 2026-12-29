@@ -1179,7 +1179,7 @@ by Cate McQuaid,, April 12, 2017.
         
         REFERENCES USED:<BR>
             Dennis Overbye, &#8220;Philip Morrison, 89, Builder
-            of First Atom Bomb, Dies&#8221;, <I>New York Times</I>, 26 Apr 2005. <br>
+            of First Atom Bomb, Dies&#8221;, <i>New York Times</>, 26 Apr 2005. <br>
            www.memoriesofmorrison.org/Aboutthissite.htm (no longer available)
                 <br><i>Cambridge City Directory</i>, 1968.<br>
                 Source for photo of couple: <br>
@@ -1487,7 +1487,7 @@ by Cate McQuaid,, April 12, 2017.
             LinkedIn profile:<br>
             <a class='indent' href="https://www.linkedin.com/in/robin-mccree-51768623/">https://www.linkedin.com/in/robin-mccree-51768623/</a><br>
             Photos from BB&N yearbook 1975, Tufts yearbook 1979<br>
-            <I>Cambridge City Council Meeting minutes</i> 4 Dec 2023:<br>
+            <i>Cambridge City Council Meeting minutes</i> 4 Dec 2023:<br>
              <a class='indent' href="http://rwinters.com/council/120423.htm">http://rwinters.com/council/120423.htm</a><br>
             Interview with Robin McCree, conducted by Anthony Beckwith, 9 Jan Jan and 13 Jan 2026
         

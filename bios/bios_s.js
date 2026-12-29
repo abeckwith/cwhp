@@ -243,7 +243,7 @@ s_bios = [
             </blockquote>
 
             Schlesinger wrote four books in all, including
-            <I>San Bao and his Adventures in Peking</i> (1939), <i>Children of the Fiery Mountain</i> (1940),
+            <i>San Bao and his Adventures in Peking</i> (1939), <i>Children of the Fiery Mountain</i> (1940),
             and <i>I Remember: A Life of Politics, Painting and People</i> (2012), the 2012 work including many additional 
             details about her life in Cambridge, this time as an adult.
 
@@ -735,7 +735,7 @@ s_bios = [
 
         references: ` Finding aid, Joan Forrester Sprague papers, Schlesinger
             Library, Radcliffe Institute.<br>
-            <I>Cambridge City Directory</i>, 1972.<br>
+            <i>Cambridge City Directory</i>, 1972.<br>
             Birthdate from <i>U.S. Social Security Death Index</i>, 1935-2014.<br>
             Book cover from Common Crow Books:<br>
             <a class='indent' href="https://www.commoncrowbooks.com/pages/books/B59091/joan-forrester-sprague/more-than-housing-lifeboats-for-women-and-children-inscribed-by-sprague">https://www.commoncrowbooks.com/pages/books/B59091/joan-forrester-sprague/more-than-housing-lifeboats-for-women-and-children-inscribed-by-sprague</a>
@@ -958,7 +958,7 @@ s_bios = [
         <i>Boston Globe</i>, 29 Nov 1899.<br>
         <i>Association of Black Harvard Women</i>:<Br>
         <a class='indent' href="https://abhwomen.org/avs-leadership-academy">https://abhwomen.org/avs-leadership-academy</a><br>
-        <I>Wikipedia entry</i>:<br>
+        <i>Wikipedia entry</i>:<br>
         <a class='indent'  href="https://en.wikipedia.org/wiki/Alberta_Virginia_Scott">https://en.wikipedia.org/wiki/Alberta_Virginia_Scott</a><br>
         <i>Cambridge Office of Tourism</i>:<br>
         <a class='indent' href="https://cambridgeusa.org/listings/alberta-v-scott/">https://cambridgeusa.org/listings/alberta-v-scott/</a><br>
@@ -1233,7 +1233,7 @@ s_bios = [
 
         references: ` 
 
-        <I>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 Jun 1936<br>
+        <i>The Cambridge Tribune</i>, 7 May 1932, 14 May 1932, 12 Jun 1936<br>
         <i>The Cambridge Chronicle</i>, 13 May 1932, 10 Jun 1932, 8 Jun 1944, 30 Jan 1964, 15 Feb 1968<br>
        
        Cambridge Black History Project profile:<br>

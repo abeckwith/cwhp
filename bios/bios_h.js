@@ -1701,7 +1701,7 @@ h_bios = [
 
     
         Harvey later returned to Massachusetts to earn her PhD in History of Science in 1983. 
-        She wrote extensively on French Darwinism and French anthropology. Her book, <I>Almost a man of genius: 
+        She wrote extensively on French Darwinism and French anthropology. Her book, <i>Almost a man of genius: 
         Clémence Royer, Feminism, and Nineteenth-Century Science,</i> a biography of Royer, the first French translator
          of Charles Darwin's works, was published in 1997. With Marilyn Ogilvie, she edited the widely regarded 
          <i>Biographical Dictionary of Women in Science</i>, which profiled over 3,000 women scientists in two volumes.
@@ -1714,7 +1714,7 @@ h_bios = [
         <a class="indent" href="https://www.legacy.com/us/obituaries/name/joy-harvey-obituary?id=61489692">https://www.legacy.com/us/obituaries/name/joy-harvey-obituary?id=61489692</a>
         <br>The Biographical Dictionary of Women in Science:<br>
         <a class="indent" href="https://books.google.com/books?id=LTSYePZvSXYC&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false">https://books.google.com/books?id=LTSYePZvSXYC&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false</a>
-        <Br>Harvey's book, <I>Almost a Man of Genius: Clémence Royer, Feminism, and Nineteenth-Century Science</i>:<br>
+        <Br>Harvey's book, <i>Almost a Man of Genius: Clémence Royer, Feminism, and Nineteenth-Century Science</i>:<br>
         <a class="indent" href="https://archive.org/details/almostmanofgeniu0000harv/mode/2up">https://archive.org/details/almostmanofgeniu0000harv/mode/2up</a>
         `,
         categories: ["Historian", "Volunteer", "Writer"],

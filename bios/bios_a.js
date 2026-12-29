@@ -360,7 +360,7 @@ While in Cambridge (they lived at 25 Brattle Street), Mary Manning Howe wrote th
             <i>Dictionary of American Biography</i>, 1928.
             <br>Image from wikipedia.com:<br>
             <a class='indent' href="https://en.wikipedia.org/wiki/Elizabeth_Cabot_Agassiz">https://en.wikipedia.org/wiki/Elizabeth_Cabot_Agassiz</a><br>
-            <I>A Journey In Brazil</i>, 1868, Boston: Tucknor and Fields:<br>
+            <i>A Journey In Brazil</i>, 1868, Boston: Tucknor and Fields:<br>
             <a class='indent' href="https://archive.org/details/journeyinbrazil00agasiala/page/n11/mode/2up">https://archive.org/details/journeyinbrazil00agasiala/page/n11/mode/2up</a>
         `,
         categories: ["Teacher/Educator"],

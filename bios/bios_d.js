@@ -171,7 +171,7 @@ d_bios = [
             New York, (1952).<br>
             Biography, Finding Aid Mabel Wheeler Daniels Papers, Schlesinger
             Library, Radcliffe Institute.<br>
-            <I>Cambridge City Directory</i>, 1968.
+            <i>Cambridge City Directory</i>, 1968.
         `,
         categories: ["Musician"],
         authors: "CWHP volunteers",

@@ -156,7 +156,7 @@ g_bios = [
             Goddard-Cambridge, an extension of the parent program of Goddard College in
             Vermont, had several locations throughout Cambridge and eventually found its home at 186 Hampshire Street.
             Throughout Goddard-Cambridge&rsquo;s history, programs offered included: <i>Feminist Studies, Imperial U.S. at
-            Home and Abroad, Third World Studies</i>, and <I>U.S. Social &amp; Cultural Studies</i>. 
+            Home and Abroad, Third World Studies</i>, and <i>U.S. Social &amp; Cultural Studies</i>. 
             
             <br><br>Students participated in both
             faculty led and student-developed research and earned a Masters in Arts within one year for between $1500 -

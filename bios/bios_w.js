@@ -25,8 +25,8 @@ w_bios = [
 
         references: ` <i>City Council resolution</i>, 2 Apr 2001.<br>
         <i>Cambridge Chronicle</i>, 1 Nov  1924.<br>
-        <I>The Boston Globe</i>, 30 May 1946.<br>
-        <I>Cambridge City Directory</i>, 1965.<br>
+        <i>The Boston Globe</i>, 30 May 1946.<br>
+        <i>Cambridge City Directory</i>, 1965.<br>
         Image from Regis College 1945 yearbook.
         `,
         categories: ["Teacher/Educator"],
@@ -1026,7 +1026,7 @@ w_bios = [
             
             <br><br>Alice Wolf lived at 48 Huron Avenue for more than 40 years. `,
 
-        references: ` <I>Harvard Gazette</i> 2 Jun 2005.<br>
+        references: ` <i>Harvard Gazette</i> 2 Jun 2005.<br>
                 Wikipedia.com entry:<br>
                 <a class='indent' href="https://en.wikipedia.org/wiki/Alice_Wolf" >https://en.wikipedia.org/wiki/Alice_Wolf</a><br><br>
             <i>The Cambridge Chronicle</i>,  9 May 1991.
