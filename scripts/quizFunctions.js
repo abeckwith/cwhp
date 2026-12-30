@@ -213,7 +213,12 @@ function finishQuestion(showAns, message, correctAnswer) {
     const q = questions[currentQuestion];
 
     // UPDATE SCORE
-    if(!single) document.getElementById("score").textContent = "Score: " + score;
+    if(!single) {
+        document.getElementById("score").textContent = "Score: " + score;
+       addendum = "";
+    }
+    else  addendum = "<b>Visit again tomorrow for a different question!</b>"+
+            "<Br>(or try the <a href='quiz.html'> whole quiz</a>)";
 
     // SHOW ANSWER AND EXPLANATION
     if (showAns)
@@ -227,8 +232,7 @@ function finishQuestion(showAns, message, correctAnswer) {
             "</strong><br><br>" +
             msg +
             "<b>MORE INFORMATION:</b><br>" +
-            q.explanation+ "<Br><Br><b>Visit again tomorrow for a different question!</b>"+
-            "<Br>(or try the <a href='quiz.html'> whole quiz</a>)";
+            q.explanation+ "<Br><Br>" + addendum;
     else
         document.getElementById("feedback").innerHTML =
             msg +
@@ -236,8 +240,7 @@ function finishQuestion(showAns, message, correctAnswer) {
             message +
             "</strong> <br>" +
             "<b>MORE INFORMATION:</b><br>" +
-            q.explanation + "<Br><Br><b>Visit again tomorrow for a different question!</b>"+
-            "<Br>(or try the <a href='quiz.html'>full CWHP quiz</a> now)";
+            q.explanation + "<Br><Br>" + addendum;
 
     // DISABLE ALL ANSWERS
 
