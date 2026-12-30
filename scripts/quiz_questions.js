@@ -1,4 +1,32 @@
 const questions = [
+    // {
+    //     type: "multiple",
+    //     question: `
+    //      Match these three Cambridge women's organizations with their description:<Br>
+    //     <Br><span style='font-weight:400'>
+    //     A. Cambridge Neighborhood House<Br>
+    //     B. Daughters of Bilitis<Br>
+    //     C. Cambridge Women's Center<Br><Br>
+
+    //     1. "Women took over a former industrial building at 888 Memorial Drive as a place for free child care and classes for women. They later moved to 46 Pleasant Street."
+    //     <Br><Br>
+    //     2. "Served as an educational, social, and recreational center for women for nearly a hundred years."
+    //     <Br><Br>
+    //     3. "Originally created to provide an alternative to the lesbian bar scene and eventually became a lesbian rights organization."</span>
+    //     `,
+    //     answers: [
+    //         "A: 1,  B: 3,  C: 2",
+    //         "A: 3,  B: 1,  C: 2",
+    //         "A: 2,  B: 3,  C: 1",
+    //         "A: 2,  B: 1,  C: 3",
+    //         "A: 1,  B: 2,  C: 3",
+    //     ],
+    //     correct: 2,
+    //     hint: "",
+    //     explanation:
+    //         '',
+    // },
+
     {
         type: "multiple",
         question:
@@ -48,7 +76,8 @@ const questions = [
         answers: ["YWCA", "NOW", "Mass. Feminist Credit Union", "NAACP"],
         correct: 3,
         hint: "Morgan was a teacher and civil rights activist",
-        explanation: "Learn more about Morgan <a href='https://cwhp.cambridgema.gov/bios.html?last=Morgan&middle=&first=Gertrude'>here</a>",
+        explanation:
+            "Learn more about Morgan <a href='https://cwhp.cambridgema.gov/bios.html?last=Morgan&middle=&first=Gertrude'>here</a>",
     },
 
     {
@@ -77,8 +106,6 @@ const questions = [
         explanation:
             '<a href="https://cwhp.cambridgema.gov/bios.html?last=Graham&middle=Mae&first=Saundra">Graham</a> went on to serve as the Vice Mayor of Cambridge.',
     },
-
-    
 
     {
         type: "multiple",
@@ -127,7 +154,7 @@ const questions = [
         explanation:
             '<a href="https://en.wikipedia.org/wiki/Louisa_May_Alcott">Alcott</a> lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
     },
-{
+    {
         type: "multiple",
         question:
             "Who became the first Black woman Cambridge School Committee member in 1979?",
@@ -153,8 +180,9 @@ const questions = [
         ],
         correct: 2,
         hint: "The shop employed refugees from war and the woman who founded it had worked during WWI caring for POWs",
-        explanation: "Learn more about the <a href='https://cwhp.cambridgema.gov/bios.html?last=WindowShop&middle=&first='>Window Shop</a>, which employed war refugees, "+
-         "and <a href='https://cwhp.cambridgema.gov/bios.html?last=Ulich&middle=&first=Elsa'>Ulich</a>.",
+        explanation:
+            "Learn more about the <a href='https://cwhp.cambridgema.gov/bios.html?last=WindowShop&middle=&first='>Window Shop</a>, which employed war refugees, " +
+            "and <a href='https://cwhp.cambridgema.gov/bios.html?last=Ulich&middle=&first=Elsa'>Ulich</a>.",
     },
 
     {
@@ -188,9 +216,9 @@ const questions = [
         hint: "One was the first schoolmistress in Massachusetts. The other taught photography.",
         explanation:
             '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. ' +
-            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher.' +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Hamilton&middle=Elaine&first=Margaret'>Hamilton</a> started a software company, "+
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Solano</a> owned a bookshop, and "+
+            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher. ' +
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Hamilton&middle=Elaine&first=Margaret'>Hamilton</a> started a software company, " +
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Solano</a> owned a bookshop, and " +
             "<a href='https://cwhp.cambridgema.gov/bios.html?last=Kennedy&middle=Patricia&first=Boomer'>Kennedy</a> ran an auto shop.",
     },
 
@@ -208,10 +236,10 @@ const questions = [
         correct: [0, 1, 4],
         hint: "A Massachusetts resident born before 1620 is either a Native American or European",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Dunster&middle=Glover&first=Elizabeth'>Elizabeth Dunster</a> was born in England,"+
-            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Haas&middle=&first=Kitty'>Kitty Haas</a> in Austria. "+
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Roe&middle=&first=Anne'>Ann Roe</a> was born in Denver, Colorado; "+
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Jen&middle=Gish&first=Lillian'>Gish Jen</a> in New York; and "+
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Dunster&middle=Glover&first=Elizabeth'>Elizabeth Dunster</a> was born in England," +
+            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Haas&middle=&first=Kitty'>Kitty Haas</a> in Austria. " +
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Roe&middle=&first=Anne'>Ann Roe</a> was born in Denver, Colorado; " +
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Jen&middle=Gish&first=Lillian'>Gish Jen</a> in New York; and " +
             "<a href='https://cwhp.cambridgema.gov/bios.html?last=Sunksqa&middle=&first='>Sunksqa</a> in Massachusetts.",
     },
 
@@ -228,8 +256,8 @@ const questions = [
         correct: [0, 1, 3],
         hint: "Schlesinger wrote a memoir of growup up in Cambridge",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Bibber&middle=May&first=Florence'>Florence Bibber</a>,"+
-            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Schlesinger&middle=&first=Marian'>Marian Schlesinger</a>, and "+
+            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Bibber&middle=May&first=Florence'>Florence Bibber</a>," +
+            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Schlesinger&middle=&first=Marian'>Marian Schlesinger</a>, and " +
             "<a href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Louisa Solano</a> were born in Cambridge.",
     },
 
@@ -262,14 +290,9 @@ const questions = [
     },
     {
         type: "multiple",
-        question: "In what year did the work of the Cambridge Women's Heritage Project committee begin?",
-        answers: [
-            "1976",
-            "1986",
-            "1996",
-            "2006",
-        
-        ],
+        question:
+            "In what year did the work of the Cambridge Women's Heritage Project committee begin?",
+        answers: ["1976", "1986", "1996", "2006"],
         correct: 2,
         hint: "",
         explanation:

@@ -1557,13 +1557,16 @@ c_bios = [
 
         references: `
             <i>Cambridge Chronicle</i>. Sept 6, 2000.<br>
-            hollywood.com.<br>
+            hollywood.com website.<br>
+            <i>Cambridge City Directory</i>, 1961:
+            <Br><a class="indent" href="https://archive.org/details/cambridgedirecto1961unse/page/298/mode/2up?q=curtin">https://archive.org/details/cambridgedirecto1961unse/page/298/mode/2up?q=curtin</a>
+
             <br>Image from wikipedia.com:
             <br><a class='indent' href="https://en.wikipedia.org/wiki/Jane_Curtin" >https://en.wikipedia.org/wiki/Jane_Curtin</a>
             <br><i>New Yorker</i>, "Jane Curtin Is Playing It Straight,
             The veteran actress on the Republican Party, the turbulence of “S.N.L.,” and the state of women in comedy."
             By Michael Schulman,
-            February 17, 2019.<br>
+            February 17, 2019:<br>
             <A class='indent' href="https://www.newyorker.com/culture/the-new-yorker-interview/jane-curtin-is-playing-it-straight">link</a>
         
             `,
