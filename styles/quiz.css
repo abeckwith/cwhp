@@ -1,0 +1,114 @@
+
+        #quiz {
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 22px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: "Open Sans";
+            color: #333;
+        }
+
+        #quiz-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            /* font-weight: bold; */
+        }
+
+        #progress-bar {
+            height: 10px;
+            background: #e5e5e5;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        #progress {
+            height: 100%;
+            width: 0%;
+            background: rgb(76, 13, 92);
+            ;
+            transition: width 0.3s;
+        }
+
+        #question {
+            line-height: 1.4;
+        }
+
+        #answers button.answer {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            text-align: left;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+            background: white;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        #answers button.answer:hover:not(:disabled) {
+            background: #eef4f8;
+        }
+
+        #answers button:disabled {
+            cursor: default;
+            opacity: 0.7;
+        }
+
+        #answers label {
+            display: block;
+            margin: 13px 0;
+            cursor: pointer;
+            line-height: 1.4;
+        }
+
+        #answers input[type="checkbox"] {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+
+        #feedback {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f2f2f2;
+            border-radius: 5px;
+            line-height: 1.6;
+        }
+
+        #feedback:empty {
+            display: none;
+        }
+
+        #submit,
+        #next,
+        #restart {
+            display: none;
+            padding: 12px 20px;
+            margin-top: 15px;
+            background: rgb(76, 13, 92);
+            ;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        #submit:hover,
+        #next:hover,
+        #restart:hover {
+            color: #ead470;
+  background-color: black;
+        }
+
+        #final-results {
+            line-height: 1.6;
+        }
+
+        #final-results h2 {
+            margin-top: 0;
+        }
+  
