@@ -121,7 +121,7 @@ const questions = [
             "The Central Square Theatre",
         ],
         correct: 0,
-        hint: "",
+        hint: "It was on Cambridge Street",
         explanation:
             'The <a href="https://cwhp.cambridgema.gov/bios.html?last=Edelstein&middle=&first=Rebecca">deli/restaurant</a> remained open for 107 years, closing in 2026.',
     },
@@ -137,57 +137,26 @@ const questions = [
             "Harriet Jacobs (b.1813)",
         ],
         correct: 1,
-        hint: "",
+        hint: "Her well-known father lived in Cambridge, but she did not.",
         explanation:
             'Alcott lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
     },
 
-    {
-        type: "multiple",
-        question: "Which of the following Cambridge women was NOT an artist?",
-        answers: [
-            "Mary Hamilton Frye (b.1890)",
-            "Barbara Armstrong (b.1940)",
-            "Edna Corinna Brown (b.1892)",
-            "Anne Whitney (b.1821)",
-        ],
-        correct: 2,
-        hint: "",
-        explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Brown&middle=Corinna&first=Edna">Brown</a> was the first female Black dentist in Cambridge. <a href="https://cwhp.cambridgema.gov/bios.html?last=Frye&middle=Hamilton&first=Mary">Frye</a> was an illustrator and stained glass artist, <a href="https://cwhp.cambridgema.gov/bios.html?last=Armstrong&middle=&first=Barbara">Armstrong</a> was a clothing designer, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Whitney&middle=&first=Anne">Whitney</a> was a sculptor.',
-    },
 
     {
         type: "multiple",
         question:
-            "One of these Cambridge women did NOT work for, or run, the Window Shop in Harvard Square. Which one?",
+            "Two of these Cambridge women worked at the Window Shop in Harvard Square, but the third was it's founder. Which was the founder?",
         answers: [
-            "Satyra Bennett (b.1892)",
             "Annie Burrell (b.1915)",
             "Jeanne Burton (b.1929)",
             "Elsa Ulich (b.1888)",
         ],
         correct: 0,
         hint: "",
-        explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Bennett&middle=&first=Satyra">Bennett</a> was an amateur dressmaker in the 1920s, but not for the Window Shop, which wasn\'t founded until 1939. <a href="https://cwhp.cambridgema.gov/bios.html?last=Burrell&middle=Elizabeth&first=Annie">Burrell</a> and <a href="https://cwhp.cambridgema.gov/bios.html?last=Burton&middle=Vingge&first=Jeanne">Burton</a> worked at the Window Shop, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Ulich&middle=&first=Elsa">Ulich</a> founded it.',
+        explanation:""
     },
 
-    {
-        type: "multiple-select",
-        question:
-            "Two of these women were scientists and two were nurses. Which two were the nurses?",
-        answers: [
-            "Corinne Alleyne (b.1907)",
-            "Rita Arditti (b.1934)",
-            "Helen Markham (b.1917)",
-            "Takako Salvi (b.1919)",
-        ],
-        correct: [0, 3],
-        hint: "",
-        explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Alleyne&middle=Helen&first=Corinne">Alleyne</a> and <a href="https://cwhp.cambridgema.gov/bios.html?last=Salvi&middle=Grace&first=Takako">Salvi</a> were the nurses. <a href="https://cwhp.cambridgema.gov/bios.html?last=Arditti&middle=&first=Rita">Arditti</a> and <a href="https://cwhp.cambridgema.gov/bios.html?last=Markham&middle=Wendler&first=Helen">Markham</a> were the scientists.',
-    },
 
     {
         type: "multiple",
@@ -200,7 +169,7 @@ const questions = [
             "She was born into slavery",
         ],
         correct: 3,
-        hint: "",
+        hint: "Jacobs wrote Incidents in the Life of a Slave Girl, Written by Herself",
         explanation:
             "Jacobs was enslaved in North Carolina and then escaped to New York City before coming to Boston.",
     },
@@ -208,127 +177,66 @@ const questions = [
     {
         type: "multiple-select",
         question:
-            "Three of these women ran businesses. The other three were educators. Which three were the educators?",
+            "Three of these women ran businesses. The other two were educators. Which two were the educators?",
         answers: [
             "Margaret Hamilton (b.1936)",
             "Joanna Winship (b.1645)",
-            "Katharine Taylor (b.1888)",
-            "Louisa Solano",
-            "Boomer Kennedy",
+            "Louisa Solano (b.1941)",
+            "Boomer Kennedy (b.1956)",
             "Olive Pierce (b.1925)",
         ],
-        correct: [1, 2, 5],
-        hint: "",
+        correct: [1, 5],
+        hint: "One was the first schoolmistress in Massachusetts. The other taught photography.",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first school mistress in Cambridge. <a href="https://cwhp.cambridgema.gov/bios.html?last=Taylor&middle=&first=Katharine">Taylor</a> was the director of the Shady Hill School, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Peirce</a> was a high school photography teacher. Hamilton started a software company, Solano owned a bookshop, and Kennedy ran an auto shop.',
+            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. '+
+            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher.'+
+            'Hamilton started a software company, Solano owned a bookshop, and Kennedy ran an auto shop.',
     },
 
-    {
-        type: "multiple",
-        question:
-            "One of these Cambridge women in politics reached a higher level of government service than all the others. Which one?",
-        answers: [
-            "Pearl Wise",
-            "Henrietta Attles",
-            "Phebe Mitchell Kendall",
-            "Barbara Ackerman",
-            "Henrietta Davis",
-            "Saundra Graham",
-            "Alice Wolf",
-            "E. Denise Simmons",
-            "Florence Whitman",
-            "Sara Berman",
-        ],
-        correct: 6,
-        hint: "",
-        explanation:
-            "Alice Wolf served as mayor, state representative, city council member, and school committee member.",
-    },
 
     {
         type: "multiple-select",
         question:
-            "All but three of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.\n Which two women only served on the school committee?",
-        answers: [
-            "Pearl Wise",
-            "Henrietta Attles",
-            "Phebe Mitchell Kendall",
-            "Barbara Ackerman",
-            "Henrietta Davis",
-            "Saundra Graham",
-            "Alice Wolf",
-            "E. Denise Simmons",
-            "Florence Whitman",
-            "Sara Berman",
-        ],
-        correct: [1, 2, 9],
-        hint: "",
-        explanation:
-            "Henrietta Attles and Sara Berman served on the school committee but did not hold the other listed elected offices.",
-    },
-
-    {
-        type: "multiple-select",
-        question:
-            "Of the following women, which three of them were born OUTSIDE of the U.S.?",
+            "Of the following women, which two of them were born OUTSIDE of the U.S.?",
         answers: [
             "Elizabeth Dunster (b.1600)",
             "Kitty Haas (b.1923)",
             "Ann Roe (b.1904)",
             "Gish Jen (b.1955)",
-            "Eva Paddock (b.1934)",
             "Sunksqa (b.1585)",
         ],
         correct: [0, 1, 4],
-        hint: "",
+        hint: "A Massachusetts resident born before 1620 is either a Native American or European",
         explanation:
-            "Elizabeth Dunster was born in England, Kitty Haas in Austria, and Eva Paddock in Czechoslovakia. Ann Roe was born in Denver, Colorado; Gish Jen in New York; and Sunksqa in Massachusetts.",
+            "Elizabeth Dunster was born in England, Kitty Haas in Austria. Ann Roe was born in Denver, Colorado; Gish Jen in New York; and Sunksqa in Massachusetts.",
     },
 
     {
         type: "multiple-select",
-        question: "Of the following women, which were born in Cambridge?",
+        question: "Of the following women, which three were born in Cambridge?",
         answers: [
             "Florence Bibber, astronomer",
             "Marian Schlesinger, author",
-            "Louisa Solano, bookshop owner",
-            "Helen Taussig, cardiologist",
             "Callie Crossley, journalist",
+            "Louisa Solano, bookshop owner",
             "Kate Mattes, bookshop owner",
         ],
-        correct: [0, 1, 2, 3],
-        hint: "",
+        correct: [0, 1, 3],
+        hint: "Schlesinger wrote a memoir of growup up in Cambridge and ",
         explanation:
-            "Florence Bibber, Marian Schlesinger, Louisa Solano, and Helen Taussig were born in Cambridge.",
+            "Florence Bibber, Marian Schlesinger, and Louisa Solano were born in Cambridge.",
     },
 
     {
         type: "multiple",
         question:
-            "Of the 238 women in this project as of Jan. 1, 2027), what percentage of them were born in Cambridge?",
+            "Of the 238 women in the Cambridge Women's Heritage Project database (as of Jan. 1, 2027), what percentage of them were born in Cambridge?",
         answers: ["1-10%", "11-20%", "21-30%", "31-40%", "41-50%"],
         correct: 2,
         hint: "",
         explanation: "The actual number is 25.2%.",
     },
 
-    {
-        type: "multiple",
-        question:
-            "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), single women are the head of household in what percentage of Cambridge households (as compared with households headed by a single man or by a couple)?",
-        answers: [
-            "10-19%",
-            "20-29%",
-            "30-39%",
-            "40-49%",
-            "50-60%",
-            "Above 70%",
-        ],
-        correct: 3,
-        hint: "",
-        explanation:
-            'The <a href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 41%.',
-    },
 
     {
         type: "multiple",
@@ -348,21 +256,4 @@ const questions = [
             'The <a href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 36%.',
     },
 
-    {
-        type: "multiple",
-        question:
-            "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), what percentage of Cambridge households with a person age 65 and older living below the poverty line were headed by women?",
-        answers: [
-            "10-19%",
-            "20-29%",
-            "30-39%",
-            "40-49%",
-            "50-60%",
-            "Above 70%",
-        ],
-        correct: 5,
-        hint: "",
-        explanation:
-            'The <a href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 73%.',
-    },
 ];
