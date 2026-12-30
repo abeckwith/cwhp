@@ -4,8 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="designer" content="Anthony Beckwith">
+    <link rel="apple-touch-icon" sizes="180x180" href="images_util/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images_util/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images_util/favicon_io/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+    <link href="styles/styles.css" rel="stylesheet">
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/cards.js"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Interactive Quiz</title>
+
 
     <style>
         #quiz {
@@ -14,7 +30,7 @@
             padding: 22px;
             border: 1px solid #ccc;
             border-radius: 8px;
-            font-family: Arial, sans-serif;
+            font-family: "Open Sans";
             color: #333;
         }
 
@@ -22,7 +38,7 @@
             display: flex;
             justify-content: space-between;
             margin-bottom: 12px;
-            font-weight: bold;
+            /* font-weight: bold; */
         }
 
         #progress-bar {
@@ -122,40 +138,62 @@
     </style>
 </head>
 
-<body>
-
-    <div id="quiz">
-
-        <div id="quiz-header">
-            <span id="question-number"></span>
-            <span id="score">Score: 0</span>
+<body onload="setMenu(1)">
+    <div class="topnav" id="myTopnav">
+    </div>
+    <center>
+        <div id="quiz-intro">
+            <div style="margin:2vw">
+            WELCOME TO THE CWHP QUIZ!<BR><br>
+            Test your knowledge OR use the quiz to learn about Cambridge women's history <br>
+            </div>
+            <button onclick='startQuiz(false)' class='random-button-sm'>Begin</button><br>
+            <!-- OR<Br><Br>
+            <button onclick='shuff()' class='random-button-sm'>Shuffle Questions and Begin</button> -->
         </div>
+    </center>
+    <div id="quiz-content" style="display:none">
 
-        <div id="progress-bar">
-            <div id="progress"></div>
+        <div id="quiz">
+
+            <div id="quiz-header">
+                <span id="question-number"></span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div id="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h3 id="question"></h3>
+
+            <div id="answers"></div>
+
+            <div id="feedback" aria-live="polite"></div>
+
+            <button id="next" onclick="nextQuestion()">
+                Next Question →
+            </button>
+
+            <div id="final-results" aria-live="polite"></div>
+
+            <button id="restart" onclick="restartQuiz()">
+                Play Again
+            </button>
+
         </div>
-
-        <h3 id="question"></h3>
-
-        <div id="answers"></div>
-
-        <div id="feedback" aria-live="polite"></div>
-
-        <button id="next" onclick="nextQuestion()">
-            Next Question →
-        </button>
-
-        <div id="final-results" aria-live="polite"></div>
-
-        <button id="restart" onclick="restartQuiz()">
-            Play Again
-        </button>
-
     </div>
 
-
     <script>
-
+        function shuff(){
+           shuffleQuestions(questions);
+        }
+        function startQuiz(shuffle){
+            //             if(shuffle) shuffleQuestions(questions);
+            // console.log(shuffle)
+                document.getElementById("quiz-content").style.display = "block";
+                document.getElementById("quiz-intro").style.display = "none";
+        }
         // ==========================================
         // QUESTIONS
         // ==========================================
@@ -353,7 +391,7 @@
 
             {
                 type: "multiple",
-                question: "Which of these Cambridge women in politics reached the highest level of government?",
+                question: "One of these Cambridge women in politics reached the highest level of government. Which one?",
                 answers: [
                     "Pearl Wise",
                     "Henrietta Attles",
@@ -372,7 +410,7 @@
 
             {
                 type: "multiple-select",
-                question: "All but two of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor. Which two women only served on the school committee?",
+                question: "All but two of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.<Br> Which two women only served on the school committee?",
                 answers: [
                     "Pearl Wise",
                     "Henrietta Attles",
@@ -493,7 +531,7 @@
 
             {
                 type: "multiple",
-                question: "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), what percentage of Cambridge households with a person age 65 and older living below the poverty line are headed by women?",
+                question: "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), what percentage of Cambridge households with a person age 65 and older living below the poverty line were headed by women?",
                 answers: [
                     "10-19%",
                     "20-29%",
@@ -716,9 +754,9 @@
 
             document.getElementById("feedback").innerHTML =
                 "<strong>" + message + "</strong><br><br>" +
-                "<strong>Correct answer:</strong><br>" +
+                "<strong>Correct answer:</strong> " +
                 correctAnswer +
-                "<br><br>" +
+                "<br><br><b>MORE INFORMATION:</b><br>" +
                 q.explanation;
 
             // DISABLE ALL ANSWERS
@@ -744,7 +782,6 @@
             currentQuestion++;
 
             if (currentQuestion < questions.length) {
-                shuffleQuestions(questions);
                 showQuestion();
             } else {
                 showResults();
@@ -801,14 +838,14 @@
             attempts = 0;
             document.getElementById("final-results").innerHTML = "";
             document.getElementById("restart").style.display = "none";
-            shuffleQuestions(questions);
+            // shuffleQuestions(questions);
             showQuestion();
         }
 
         // ==========================================
         // START QUIZ
         // ==========================================
-        shuffleQuestions(questions);
+        // shuffleQuestions(questions);
         showQuestion();
 
     </script>
