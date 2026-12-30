@@ -210,7 +210,7 @@
 
             {
                 type: "multiple-select",
-                question: "All but two of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.\n Which two women only served on the school committee?",
+                question: "All but three of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.\n Which two women only served on the school committee?",
                 answers: [
                     "Pearl Wise",
                     "Henrietta Attles",
@@ -223,7 +223,7 @@
                     "Florence Whitman",
                     "Sara Berman"
                 ],
-                correct: [1, 9],
+                correct: [1, 2, 9],
                 explanation: 'Henrietta Attles and Sara Berman served on the school committee but did not hold the other listed elected offices.'
             },
 
