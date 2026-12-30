@@ -106,6 +106,7 @@ function setUpMainPage() {
                         formattedDate +
                         ")<Br><Br>";
                     mostRecentHMTL += recentButton;
+                    mostRecentHMTL += "<div id='single-quiz-question'></div>";
                     // "<br>Other recent entries can be found under <b>Works in Progress</b> on our <span id='latest-link'><a href='info.html'>Info page</a></span></span>";
 
                     document.getElementById("most-recent").innerHTML =
@@ -319,4 +320,5 @@ function setUpMainPage() {
         // after initial rotate:
         setInterval(repeatedTask, 6000);
     }, 6000);
+    showQuestion(true)
 }

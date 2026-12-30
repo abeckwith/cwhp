@@ -21,7 +21,8 @@ let signUpURL =
     "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
 let recentButton =
-    "<center><span class='nice-header headings'>GET EMAIL UPDATES when NEW bios are added:</span><Br><Br><button class='random-button-sm' onclick='window.open(\"" +
+    "<center><span class='nice-header headings'>GET EMAIL UPDATES when NEW bios are added:</span>"+
+    "<Br><Br><button class='random-button-sm' style='font-size:2.2vw; padding:2.1vw' onclick='window.open(\"" +
     signUpURL +
     '", "blank")\'>SIGN UP</button></center>';
 

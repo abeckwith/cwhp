@@ -29,10 +29,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
         rel="stylesheet">
 
+
     <link href="styles/styles.css" rel="stylesheet">
+    <link href="styles/quiz.css" rel="stylesheet">
+
+    <!-- my js files: -->
     <script src="scripts/scripts.js"></script>
     <script src="scripts/index_page_functions.js"></script>
     <script src="scripts/cards.js"></script>
+    <script src="scripts/quizFunctions.js"></script>
+    <script src="scripts/quiz_questions.js"></script>
+
 
     <!-- for hamburger menu icon: -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -94,7 +101,7 @@
                 width:350px;
             } */
 
-            h3 {
+            h3:not(#question) {
                 font-size: 1.5vw;
 
             }
@@ -104,10 +111,8 @@
 
 
             }
-   
-        }
 
-   
+        }
     </style>
 </head>
 
@@ -149,10 +154,42 @@
             <br>
             <hr style="border: none;height: 1px; background-color: #333; width:75%">
             <span id="most-recent"></span>
+
+            <!-- <div id="quiz-content" style="display:block"> -->
+
+                <div id="quiz">
+
+                    <div id="quiz-header">CWHP QUESTION OF THE DAY:
+                        <span id="question-number"></span>
+                    </div>
+
+                    <h3 id="question" style="font-weight:700"></h3>
+
+                    <div id="answers"></div>
+
+                    <div id="feedback" style="font-size:18px" aria-live="polite"></div>
+
+                    <button id="next" onclick="nextQuestion()">
+                        Next Question →
+                    </button>
+
+                    <div id="final-results" aria-live="polite"></div>
+
+                    <button id="restart" onclick="restartQuiz()">
+                        Play Again
+                    </button>
+
+                </div>
+                <center>
+                    <!-- <button class="random-button-sm" onclick="restartQuiz()">
+                Start Over
+            </button> -->
+                </center>
+            <!-- </div> -->
             <hr style="border: none;height: 1px; background-color: #333; width:75%">
 
             <img id="flyer" src="images_util/CWHPFlyer.png">
-            
+
         </center>
 
         <!-- nice boxes with text -->
