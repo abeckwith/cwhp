@@ -24,7 +24,7 @@
 
             {
                 type: "multiple",
-                question: "Which Cambridge woman founded the Blacksmith Poetry House in Harvard Square in the mid-1970s?",
+                question: "Which Cambridge woman founded the Blacksmith House Poetry Center in Harvard Square in the mid-1970s?",
                 answers: [
                     "Gail Mazur",
                     "Emily Balch",
@@ -84,7 +84,7 @@
 
             {
                 type: "multiple",
-                question: "In 1971, Betty Butterfield started the non-profit Bryn Mawr Books in what neighborhood?",
+                question: "In 1971, Betty Butterfield started the long-running non-profit Bryn Mawr Books in what neighborhood?",
                 answers: [
                     "CambridgePort",
                     "North Cambridge",
@@ -183,7 +183,7 @@
                     "Katharine Taylor (b.1888)",
                     "Louisa Solano",
                     "Boomer Kennedy",
-                    "Olive Peirce (b.1925)"
+                    "Olive Pierce (b.1925)"
                 ],
                 correct: [1, 2, 5],
                 explanation: '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first school mistress in Cambridge. <a href="https://cwhp.cambridgema.gov/bios.html?last=Taylor&middle=&first=Katharine">Taylor</a> was the director of the Shady Hill School, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Peirce</a> was a high school photography teacher. Hamilton started a software company, Solano owned a bookshop, and Kennedy ran an auto shop.'
@@ -191,7 +191,7 @@
 
             {
                 type: "multiple",
-                question: "One of these Cambridge women in politics reached the highest level of government. Which one?",
+                question: "One of these Cambridge women in politics reached a higher level of government service than all the others. Which one?",
                 answers: [
                     "Pearl Wise",
                     "Henrietta Attles",
@@ -210,7 +210,7 @@
 
             {
                 type: "multiple-select",
-                question: "All but two of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.<Br> Which two women only served on the school committee?",
+                question: "All but two of these Cambridge women in politics served as some combination of a school committee member, city council member, vice mayor and/or mayor.\n Which two women only served on the school committee?",
                 answers: [
                     "Pearl Wise",
                     "Henrietta Attles",
@@ -229,7 +229,7 @@
 
             {
                 type: "multiple-select",
-                question: "Of the following women, which were born OUTSIDE of the U.S.?",
+                question: "Of the following women, which three of them were born OUTSIDE of the U.S.?",
                 answers: [
                     "Elizabeth Dunster (b.1600)",
                     "Kitty Haas (b.1923)",
@@ -247,19 +247,19 @@
                 question: "Of the following women, which were born in Cambridge?",
                 answers: [
                     "Florence Bibber, astronomer",
-                    "Marian Schleshinger, author",
+                    "Marian Schlesinger, author",
                     "Louisa Solano, bookshop owner",
                     "Helen Taussig, cardiologist",
                     "Callie Crossley, journalist",
                     "Kate Mattes, bookshop owner"
                 ],
                 correct: [0, 1, 2, 3],
-                explanation: 'Florence Bibber, Marian Schleshinger, Louisa Solano, and Helen Taussig were born in Cambridge.'
+                explanation: 'Florence Bibber, Marian Schlesinger, Louisa Solano, and Helen Taussig were born in Cambridge.'
             },
 
             {
                 type: "multiple",
-                question: "Of the 238 women in the CWHP database (as of Jan. 1, 2027), what percentage were born in Cambridge?",
+                question: "Of the 238 women in this project as of Jan. 1, 2027), what percentage of them were born in Cambridge?",
                 answers: [
                     "1-10%",
                     "11-20%",
@@ -269,34 +269,6 @@
                 ],
                 correct: 2,
                 explanation: 'The actual number is 25.2%.'
-            },
-
-            {
-                type: "multiple",
-                question: "Of the 238 women in the CWHP database (as of Jan. 1, 2027), what is the approximate average age of the women who have passed away?",
-                answers: [
-                    "72-74",
-                    "75-77",
-                    "78-80",
-                    "81-83",
-                    "85-87"
-                ],
-                correct: 2,
-                explanation: 'The average age is 80.6.'
-            },
-
-            {
-                type: "multiple-select",
-                question: "Three of the women in the CWHP database lived at different times on Broadway, in Cambridge. Which ones?",
-                answers: [
-                    "Marian Henry, astronomer",
-                    "Julia Child, chef",
-                    "Linda Archer, cancer survivor",
-                    "Edith Taylor, first Cambridge policewoman",
-                    "Jane Curtin, actress"
-                ],
-                correct: [0, 2, 3],
-                explanation: 'See our <a href="https://cwhp.cambridgema.gov/map.html">CWHP Map</a> for more information.'
             },
 
             {
@@ -316,7 +288,7 @@
 
             {
                 type: "multiple",
-                question: "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), what percentage of Cambridge women have obtained a Master's degree?",
+                question: "According to the 2008 Report on The Status of Women and Girls in Cambridge (compiled by the Cambridge Commission on the Status of Women), what percentage of Cambridge women had a Master's degree?",
                 answers: [
                     "10-19%",
                     "20-29%",
