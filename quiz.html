@@ -130,7 +130,7 @@
             document.getElementById("progress").style.width =
                 (currentQuestion / questions.length * 100) + "%";
 
-            document.getElementById("question").textContent =
+            document.getElementById("question").innerHTML =
                 q.question;
 
             document.getElementById("answers").innerHTML = "";
@@ -209,8 +209,11 @@
             // FIRST WRONG ANSWER
             if (selected !== q.correct && attempts === 0) {
                 attempts++;
-                document.getElementById("feedback").textContent =
-                    "Not quite! You have one more chance.";
+                if(q.hint !== "") h = "<Br><b>Here's a hint: </b>" + q.hint;
+                    else h = "";
+                document.getElementById("feedback").innerHTML = 
+                    "Not quite! You have one more chance."  + h;
+                
                 return;
             }
             let message = "";

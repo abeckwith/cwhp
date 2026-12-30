@@ -113,7 +113,7 @@ const questions = [
     {
         type: "multiple",
         question:
-            "For more than 45 years, Rebecca Edelstein ran a Cambridge establishment she had opened in 1919 and that carried on for decades after her death. What establishment was it?",
+            "For more than 45 years, Rebecca Edelstein ran a Cambridge establishment she had opened in 1919 and that carried on for decades after her death. <Br>What establishment was it?",
         answers: [
             "S&S Deli",
             "Charlie's Kitchen",
@@ -142,7 +142,6 @@ const questions = [
             'Alcott lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
     },
 
-
     {
         type: "multiple",
         question:
@@ -154,9 +153,8 @@ const questions = [
         ],
         correct: 0,
         hint: "",
-        explanation:""
+        explanation: "",
     },
-
 
     {
         type: "multiple",
@@ -188,11 +186,10 @@ const questions = [
         correct: [1, 5],
         hint: "One was the first schoolmistress in Massachusetts. The other taught photography.",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. '+
-            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher.'+
-            'Hamilton started a software company, Solano owned a bookshop, and Kennedy ran an auto shop.',
+            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. ' +
+            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher.' +
+            "Hamilton started a software company, Solano owned a bookshop, and Kennedy ran an auto shop.",
     },
-
 
     {
         type: "multiple-select",
@@ -237,7 +234,6 @@ const questions = [
         explanation: "The actual number is 25.2%.",
     },
 
-
     {
         type: "multiple",
         question:
@@ -255,5 +251,19 @@ const questions = [
         explanation:
             'The <a href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 36%.',
     },
-
+    {
+        type: "multiple",
+        question: "In what year did the work of the Cambridge Women's Heritage Project committee begin?",
+        answers: [
+            "1976",
+            "1986",
+            "1996",
+            "2006",
+        
+        ],
+        correct: 3,
+        hint: "",
+        explanation:
+            "The Cambridge Women's Heritage Project grew out of a grassroots effort to establish a memorial to writer May Sarton, which was accomplished with the dedication of a tree and plaque in her honor at the Cambridge Public Library's main branch in 1996.",
+    },
 ];
