@@ -25,7 +25,7 @@
     <title>Interactive Quiz</title>
 
 
-   
+
 </head>
 
 <body onload="setMenu(1)">
@@ -219,10 +219,10 @@
                 showAns = false;
                 if (attempts === 0) {
                     score += 5;
-                    message = "Correct! &nbsp;&nbsp;<span style='color:green'>+5pts</span>";
+                    message = "&nbsp;&nbsp;<span style='color:green'>+5pts</span><br>";
                 } else {
                     score += 1;
-                    message = "That's right! &nbsp;&nbsp;<span style='color:#66cc66'>+1pt</span>";
+                    message = "&nbsp;&nbsp;<span style='color:#66cc66'>+1pt</span><Br>";
                 }
 
             }
@@ -262,22 +262,21 @@
             if (!isCorrect && attempts === 0) {
                 attempts++;
                 document.getElementById("feedback").textContent =
-                    "Not quite! Review your selections and try once more.";
+                    "Incorrect - try again...";
                 return;
             }
 
             let message = "";
-            
-            // CALCULATE POINTS
 
+            // CALCULATE POINTS
             if (isCorrect) {
                 showAns = false;
                 if (attempts === 0) {
                     score += 5;
-                    message = "Correct! &nbsp;&nbsp;+5pts";
+                    message = "&nbsp;&nbsp;<span style='color:green'>+5pts</span><br>";
                 } else {
                     score += 1;
-                    message = "That's right! &nbsp;&nbsp;+1pt";
+                    message = "&nbsp;&nbsp;<span style='color:#66cc66'>+1pt</span><Br>";
                 }
             } else {
                 showAns = true;
@@ -287,7 +286,7 @@
 
             // SHOW CORRECT ANSWERS
             const correctNames = correct.map(i => q.answers[i]);
-            finishQuestion(message, correctNames.join("<br>"));
+            finishQuestion(showAns, message, correctNames.join(", "));
 
         }
 
@@ -304,13 +303,21 @@
                 "Score: " + score;
 
             // SHOW ANSWER AND EXPLANATION
-            if(showAns) msg =   "<strong>Correct answer:</strong> " + correctAnswer + "<br><br>";
-            else msg = "";
-            document.getElementById("feedback").innerHTML =
-                "<strong>" + message + "</strong><br><br>" +
-                msg +
-                "<b>MORE INFORMATION:</b><br>" +
-                q.explanation;
+            if (showAns) msg = "<strong>Correct answer:</strong> " + correctAnswer + "<br><br>";
+            else msg = "<i>" + correctAnswer + " </i><b>is correct!</b> ";
+
+            if (showAns)
+                document.getElementById("feedback").innerHTML =
+                    "<strong>" + message + "</strong><br><br>" +
+                    msg +
+                    "<b>MORE INFORMATION:</b><br>" +
+                    q.explanation;
+            else
+                document.getElementById("feedback").innerHTML =
+                    msg + "<strong>" + message + "</strong> <br>" +
+
+                    "<b>MORE INFORMATION:</b><br>" +
+                    q.explanation;
 
             // DISABLE ALL ANSWERS
 
