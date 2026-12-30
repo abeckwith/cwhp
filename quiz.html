@@ -125,7 +125,8 @@
         #submit:hover,
         #next:hover,
         #restart:hover {
-            background: #173f65;
+            color: #ead470;
+  background-color: black;
         }
 
         #final-results {
@@ -144,8 +145,8 @@
     <center>
         <div id="quiz-intro">
             <div style="margin:2vw">
-            WELCOME TO THE CWHP QUIZ!<BR><br>
-            Test your knowledge OR use the quiz to learn about Cambridge women's history <br>
+                WELCOME TO THE CWHP QUIZ!<BR><br>
+                Test your knowledge OR use the quiz to learn about Cambridge women's history <br>
             </div>
             <button onclick='startQuiz(false)' class='random-button-sm'>Begin</button><br>
             <!-- OR<Br><Br>
@@ -182,17 +183,22 @@
             </button>
 
         </div>
+        <center>
+            <button class="random-button-sm" onclick="restartQuiz()">
+                Start Over
+            </button>
+        </center>
     </div>
 
     <script>
-        function shuff(){
-           shuffleQuestions(questions);
+        function shuff() {
+            shuffleQuestions(questions);
         }
-        function startQuiz(shuffle){
+        function startQuiz(shuffle) {
             //             if(shuffle) shuffleQuestions(questions);
             // console.log(shuffle)
-                document.getElementById("quiz-content").style.display = "block";
-                document.getElementById("quiz-intro").style.display = "none";
+            document.getElementById("quiz-content").style.display = "block";
+            document.getElementById("quiz-intro").style.display = "none";
         }
         // ==========================================
         // QUESTIONS
