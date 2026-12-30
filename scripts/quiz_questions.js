@@ -72,7 +72,7 @@ const questions = [
     {
         type: "multiple",
         question:
-            "In 1908-1909, Gertrude Wright Morgan helped to found the Boston chapter of which organization?",
+            "In 1908-1909, Cambridge woman Gertrude Wright Morgan helped to found the Boston chapter of which organization?",
         answers: ["YWCA", "NOW", "Mass. Feminist Credit Union", "NAACP"],
         correct: 3,
         hint: "Morgan was a teacher and civil rights activist",
