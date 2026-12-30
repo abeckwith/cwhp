@@ -74,9 +74,9 @@
 
         </div>
         <center>
-            <button class="random-button-sm" onclick="restartQuiz()">
+            <!-- <button class="random-button-sm" onclick="restartQuiz()">
                 Start Over
-            </button>
+            </button> -->
         </center>
     </div>
 
@@ -264,9 +264,11 @@
             // FIRST INCORRECT SUBMISSION
 
             if (!isCorrect && attempts === 0) {
+                 if(q.hint !== "") h = "<Br><b>Here's a hint: </b>" + q.hint;
+                    else h = "";
                 attempts++;
-                document.getElementById("feedback").textContent =
-                    "Incorrect - try again...";
+                document.getElementById("feedback").innerHTML =
+                    "Incorrect - try again. " + h;
                 return;
             }
 

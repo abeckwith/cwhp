@@ -47,7 +47,7 @@ const questions = [
             "In 1908-1909, Gertrude Wright Morgan helped to found the Boston chapter of which organization?",
         answers: ["YWCA", "NOW", "Mass. Feminist Credit Union", "NAACP"],
         correct: 3,
-        hint: "The woman was a teacher and civil rights activist",
+        hint: "Morgan was a teacher and civil rights activist",
         explanation: "",
     },
 
@@ -78,21 +78,7 @@ const questions = [
             '<a href="https://cwhp.cambridgema.gov/bios.html?last=Graham&middle=Mae&first=Saundra">Graham</a> went on to serve as the Vice Mayor of Cambridge.',
     },
 
-    {
-        type: "multiple",
-        question:
-            "Who became the first Black woman Cambridge School Committee member in 1979?",
-        answers: [
-            "Saundra Graham",
-            "Henrietta Attles",
-            "E. Denise Simmons",
-            "Adina White",
-        ],
-        correct: 1,
-        hint: "",
-        explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Attles&middle=S.&first=Henrietta">Henrietta Attles</a>.',
-    },
+    
 
     {
         type: "multiple",
@@ -105,7 +91,7 @@ const questions = [
             "West Cambridge",
         ],
         correct: 3,
-        hint: "",
+        hint: "The store is at the intersection of Standish Street and a major Cambridge Street",
         explanation:
             'The <a href="https://cwhp.cambridgema.gov/bios.html?last=Butterfield&middle=%22Betty%22&first=Elizabeth">store</a> is still there today, at 373 Huron Ave.',
     },
@@ -141,7 +127,21 @@ const questions = [
         explanation:
             'Alcott lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
     },
-
+{
+        type: "multiple",
+        question:
+            "Who became the first Black woman Cambridge School Committee member in 1979?",
+        answers: [
+            "Saundra Graham",
+            "Henrietta Attles",
+            "E. Denise Simmons",
+            "Adina White",
+        ],
+        correct: 1,
+        hint: "",
+        explanation:
+            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Attles&middle=S.&first=Henrietta">Henrietta Attles</a>.',
+    },
     {
         type: "multiple",
         question:
@@ -151,8 +151,8 @@ const questions = [
             "Jeanne Burton (b.1929)",
             "Elsa Ulich (b.1888)",
         ],
-        correct: 0,
-        hint: "",
+        correct: 2,
+        hint: "The shop employed refugees from war and the woman who founded it had worked during WWI caring for POWs",
         explanation: "",
     },
 
@@ -219,7 +219,7 @@ const questions = [
             "Kate Mattes, bookshop owner",
         ],
         correct: [0, 1, 3],
-        hint: "Schlesinger wrote a memoir of growup up in Cambridge and ",
+        hint: "Schlesinger wrote a memoir of growup up in Cambridge",
         explanation:
             "Florence Bibber, Marian Schlesinger, and Louisa Solano were born in Cambridge.",
     },
@@ -261,7 +261,7 @@ const questions = [
             "2006",
         
         ],
-        correct: 3,
+        correct: 2,
         hint: "",
         explanation:
             "The Cambridge Women's Heritage Project grew out of a grassroots effort to establish a memorial to writer May Sarton, which was accomplished with the dedication of a tree and plaque in her honor at the Cambridge Public Library's main branch in 1996.",
