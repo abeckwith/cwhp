@@ -7,7 +7,14 @@
     font-family: "Open Sans";
     color: #333;
 }
-
+.quiz-start{
+    border: 3px solid black;
+    border-radius: 1vw;
+    background-color: #ead470;
+    color:black;
+    padding:15px;
+    font-size:3vw;
+}
 #quiz-header {
     display: flex;
     justify-content: space-between;
