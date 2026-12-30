@@ -216,21 +216,23 @@
 
             // CORRECT ANSWER
             if (selected === q.correct) {
+                showAns = false;
                 if (attempts === 0) {
                     score += 5;
-                    message = "Correct! You earned 5 points.";
+                    message = "Correct! &nbsp;&nbsp;<span style='color:green'>+5pts</span>";
                 } else {
                     score += 1;
-                    message = "That's right! You earned 1 point.";
+                    message = "That's right! &nbsp;&nbsp;<span style='color:#66cc66'>+1pt</span>";
                 }
 
             }
 
             // SECOND WRONG ANSWER
             else {
-                message = "Sorry, that's not correct. No points this time.";
+                showAns = true;
+                message = "Sorry, that's not correct.";
             }
-            finishQuestion(message, q.answers[q.correct]);
+            finishQuestion(showAns, message, q.answers[q.correct]);
         }
 
         // ==========================================
@@ -265,19 +267,21 @@
             }
 
             let message = "";
-
+            
             // CALCULATE POINTS
 
             if (isCorrect) {
+                showAns = false;
                 if (attempts === 0) {
                     score += 5;
-                    message = "Correct! You earned 5 points.";
+                    message = "Correct! &nbsp;&nbsp;+5pts";
                 } else {
                     score += 1;
-                    message = "That's right! You earned 1 point.";
+                    message = "That's right! &nbsp;&nbsp;+1pt";
                 }
             } else {
-                message = "Sorry, that's not correct. No points this time.";
+                showAns = true;
+                message = "Sorry, that's not correct. ";
             }
 
 
@@ -292,7 +296,7 @@
         // FINISH QUESTION
         // ==========================================
 
-        function finishQuestion(message, correctAnswer) {
+        function finishQuestion(showAns, message, correctAnswer) {
             const q = questions[currentQuestion];
 
             // UPDATE SCORE
@@ -300,12 +304,12 @@
                 "Score: " + score;
 
             // SHOW ANSWER AND EXPLANATION
-
+            if(showAns) msg =   "<strong>Correct answer:</strong> " + correctAnswer + "<br><br>";
+            else msg = "";
             document.getElementById("feedback").innerHTML =
                 "<strong>" + message + "</strong><br><br>" +
-                "<strong>Correct answer:</strong> " +
-                correctAnswer +
-                "<br><br><b>MORE INFORMATION:</b><br>" +
+                msg +
+                "<b>MORE INFORMATION:</b><br>" +
                 q.explanation;
 
             // DISABLE ALL ANSWERS
