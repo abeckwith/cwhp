@@ -218,7 +218,7 @@ function finishQuestion(showAns, message, correctAnswer) {
        addendum = "";
     }
     else  addendum = "<b>Visit again tomorrow for a different question!</b>"+
-            "<Br>(or try the <a class='name-link' href='quiz.html'> whole quiz now</a>)";
+            "<Br>(or try the <a href='quiz.html' style='color:blue'>whole quiz now</a>)";
 
     // SHOW ANSWER AND EXPLANATION
     if (showAns)

@@ -35,7 +35,7 @@ const questions = [
         correct: 2,
         hint: "Kate was born in 1946",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Mattes&middle=Shelly&first=Kate">Mattes</a> ran Kate\'s books from 1983 to 2009 at 2211 Mass. Ave.',
+            '<a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Mattes&middle=Shelly&first=Kate">Mattes</a> ran Kate\'s books from 1983 to 2009 at 2211 Mass. Ave.',
     },
 
     {
@@ -50,7 +50,7 @@ const questions = [
         correct: 1,
         hint: "From 1882 – 1886, Howe was a student at The School of the Museum of Fine Arts, Boston.",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Howe&middle=Lilley&first=Lois'>Howe</a> was also a founding member of MIT's first women students' group, Eta Sigma Mu.",
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Howe&middle=Lilley&first=Lois'>Howe</a> was also a founding member of MIT's first women students' group, Eta Sigma Mu.",
     },
 
     {
@@ -66,7 +66,7 @@ const questions = [
         correct: 0,
         hint: "The Poetry Center was founded in the mid-1970s",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Mazur&middle=Lewis&first=Gail">Mazur</a> was introduced to poetry through the Grolier bookshop in Harvard Square. Blacksmith was located at 56 Brattle Street, the former home of Dexter Pratt, the blacksmith who inspired Henry Wadsworth Longfellow\'s poem "The Village Blacksmith."',
+            '<a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Mazur&middle=Lewis&first=Gail">Mazur</a> was introduced to poetry through the Grolier bookshop in Harvard Square. Blacksmith was located at 56 Brattle Street, the former home of Dexter Pratt, the blacksmith who inspired Henry Wadsworth Longfellow\'s poem "The Village Blacksmith."',
     },
 
     {
@@ -77,7 +77,7 @@ const questions = [
         correct: 3,
         hint: "Morgan was a teacher and civil rights activist",
         explanation:
-            "Learn more about Morgan <a href='https://cwhp.cambridgema.gov/bios.html?last=Morgan&middle=&first=Gertrude'>here</a>",
+            "Learn more about Morgan <a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Morgan&middle=&first=Gertrude'>here</a>",
     },
 
     {
@@ -88,7 +88,7 @@ const questions = [
         correct: 4,
         hint: "It took a while...",
         explanation:
-            'A Cambridge resident at the time, <a href="https://cwhp.cambridgema.gov/bios.html?last=Pastreich&middle=&first=Ann">Ann Pastreich</a> was hired as a Lexington firefighter in 1980, the first in Massachusetts.',
+            'A Cambridge resident at the time, <a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Pastreich&middle=&first=Ann">Ann Pastreich</a> was hired as a Lexington firefighter in 1980, the first in Massachusetts.',
     },
 
     {
@@ -104,7 +104,7 @@ const questions = [
         correct: 2,
         hint: "She later went on to become the Vice Mayor of Cambridge",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Graham&middle=Mae&first=Saundra">Graham</a> went on to serve as the Vice Mayor of Cambridge.',
+            '<a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Graham&middle=Mae&first=Saundra">Graham</a> went on to serve as the Vice Mayor of Cambridge.',
     },
 
     {
@@ -120,7 +120,7 @@ const questions = [
         correct: 3,
         hint: "The store is at the intersection of Standish Street and a major Cambridge Street",
         explanation:
-            'The <a href="https://cwhp.cambridgema.gov/bios.html?last=Butterfield&middle=%22Betty%22&first=Elizabeth">store</a> is still there today, at 373 Huron Ave.',
+            'The <a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Butterfield&middle=%22Betty%22&first=Elizabeth">store</a> is still there today, at 373 Huron Ave.',
     },
 
     {
@@ -136,7 +136,7 @@ const questions = [
         correct: 0,
         hint: "It was on Cambridge Street",
         explanation:
-            'The <a href="https://cwhp.cambridgema.gov/bios.html?last=Edelstein&middle=&first=Rebecca">deli/restaurant</a> remained open for 107 years, closing in 2026.',
+            'The <a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Edelstein&middle=&first=Rebecca">deli/restaurant</a> remained open for 107 years, closing in 2026.',
     },
 
     {
@@ -152,7 +152,7 @@ const questions = [
         correct: 1,
         hint: "Her well-known father lived in Cambridge, but she did not.",
         explanation:
-            '<a href="https://en.wikipedia.org/wiki/Louisa_May_Alcott">Alcott</a> lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
+            '<a style="color:blue" href="https://en.wikipedia.org/wiki/Louisa_May_Alcott">Alcott</a> lived in Concord, Mass. <a href="https://cwhp.cambridgema.gov/bios.html?last=Chen&middle=&first=Joyce">Chen</a> was a restaurateur, <a href="https://cwhp.cambridgema.gov/bios.html?last=Fuller&middle=&first=Margaret">Fuller</a> was an author and transcendentalist, and <a href="https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet">Jacobs</a> was an escaped slave and abolitionist.',
     },
     {
         type: "multiple",
@@ -167,7 +167,7 @@ const questions = [
         correct: 1,
         hint: "",
         explanation:
-            'Learn more about <a href="https://cwhp.cambridgema.gov/bios.html?last=Attles&middle=S.&first=Henrietta">Henrietta Attles</a>.',
+            'Learn more about <a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Attles&middle=S.&first=Henrietta">Henrietta Attles</a>.',
     },
     {
         type: "multiple",
@@ -182,7 +182,7 @@ const questions = [
         hint: "The shop employed refugees from war and the woman who founded it had worked during WWI caring for POWs",
         explanation:
             "Learn more about the <a href='https://cwhp.cambridgema.gov/bios.html?last=WindowShop&middle=&first='>Window Shop</a>, which employed war refugees, " +
-            "and <a href='https://cwhp.cambridgema.gov/bios.html?last=Ulich&middle=&first=Elsa'>Ulich</a>.",
+            "and <a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Ulich&middle=&first=Elsa'>Ulich</a>.",
     },
 
     {
@@ -198,7 +198,7 @@ const questions = [
         correct: 3,
         hint: "Jacobs wrote the book <i>Incidents in the Life of a Slave Girl, Written by Herself</i>",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet'>Jacobs</a> was enslaved in North Carolina and then escaped to New York City before coming to Boston.",
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Jacobs&middle=A.&first=Harriet'>Jacobs</a> was enslaved in North Carolina and then escaped to New York City before coming to Boston.",
     },
 
     {
@@ -215,11 +215,11 @@ const questions = [
         correct: [1, 5],
         hint: "One was the first schoolmistress in Massachusetts. The other taught photography.",
         explanation:
-            '<a href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. ' +
-            'and <a href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher. ' +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Hamilton&middle=Elaine&first=Margaret'>Hamilton</a> started a software company, " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Solano</a> owned a bookshop, and " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Kennedy&middle=Patricia&first=Boomer'>Kennedy</a> ran an auto shop.",
+            '<a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Winship&middle=&first=Joanna">Winship</a> was the first schoolmistress in Cambridge. ' +
+            'and <a style="color:blue" href="https://cwhp.cambridgema.gov/bios.html?last=Pierce&middle=&first=Olive">Pierce</a> was a CRLS photography teacher. ' +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Hamilton&middle=Elaine&first=Margaret'>Hamilton</a> started a software company, " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Solano</a> owned a bookshop, and " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Kennedy&middle=Patricia&first=Boomer'>Kennedy</a> ran an auto shop.",
     },
 
     {
@@ -236,11 +236,11 @@ const questions = [
         correct: [0, 1, 4],
         hint: "A Massachusetts resident born before 1620 is either a Native American or European",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Dunster&middle=Glover&first=Elizabeth'>Elizabeth Dunster</a> was born in England," +
-            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Haas&middle=&first=Kitty'>Kitty Haas</a> in Austria. " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Roe&middle=&first=Anne'>Ann Roe</a> was born in Denver, Colorado; " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Jen&middle=Gish&first=Lillian'>Gish Jen</a> in New York; and " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Sunksqa&middle=&first='>Sunksqa</a> in Massachusetts.",
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Dunster&middle=Glover&first=Elizabeth'>Elizabeth Dunster</a> was born in England," +
+            " <a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Haas&middle=&first=Kitty'>Kitty Haas</a> in Austria. " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Roe&middle=&first=Anne'>Ann Roe</a> was born in Denver, Colorado; " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Jen&middle=Gish&first=Lillian'>Gish Jen</a> in New York; and " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Sunksqa&middle=&first='>Sunksqa</a> in Massachusetts.",
     },
 
     {
@@ -256,9 +256,9 @@ const questions = [
         correct: [0, 1, 3],
         hint: "Schlesinger wrote a memoir of growup up in Cambridge",
         explanation:
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Bibber&middle=May&first=Florence'>Florence Bibber</a>," +
-            " <a href='https://cwhp.cambridgema.gov/bios.html?last=Schlesinger&middle=&first=Marian'>Marian Schlesinger</a>, and " +
-            "<a href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Louisa Solano</a> were born in Cambridge.",
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Bibber&middle=May&first=Florence'>Florence Bibber</a>," +
+            " <a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Schlesinger&middle=&first=Marian'>Marian Schlesinger</a>, and " +
+            "<a style='color:blue' href='https://cwhp.cambridgema.gov/bios.html?last=Solano&middle=&first=Louisa'>Louisa Solano</a> were born in Cambridge.",
     },
 
     {
@@ -286,7 +286,7 @@ const questions = [
         correct: 2,
         hint: "",
         explanation:
-            'The <a href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 36%.',
+            'The <a style="color:blue" href="https://icommunityhealth.org/wp-content/uploads/2008/04/cambridgewomengirls.pdf">actual number</a> is 36%.',
     },
     {
         type: "multiple",
