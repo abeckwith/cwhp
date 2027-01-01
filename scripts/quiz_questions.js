@@ -172,7 +172,7 @@ const questions = [
     {
         type: "multiple",
         question:
-            "Two of these Cambridge women worked at the Window Shop in Harvard Square, but the third was it's founder. Which was the founder?",
+            "Two of these Cambridge women worked at the Window Shop in Harvard Square, but the third was its founder. Which was the founder?",
         answers: [
             "Annie Burrell (b.1915)",
             "Jeanne Burton (b.1929)",
