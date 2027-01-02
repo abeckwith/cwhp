@@ -483,12 +483,15 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical, forBook) {
     person = bios[ltrIndex][indexOfPerson];
     currentLetter = ltrIndex;
     currentPersonIndex = indexOfPerson;
-    let html = "<div id='bio-container' style='line-height:1.7'>";
+    if(forBook) addTo = "<span style='line-height:100%'>";
+    else addTo = "";
+    let html = "<div id='bio-container' style='line-height:1.7'>"  + addTo;
 
     link = getHref(person.lastName, person.middleName, person.firstName);
 
     //name:
-    html += "<div class='name-heading'><strong><span id='full-name'>";
+
+    html += "<div class='name-heading'> <strong><span id='full-name'>";
 
     //SHOW NAME AT TOP:
     //first deal with things like "St.John":
@@ -527,6 +530,7 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical, forBook) {
             "CWHP: " + person.lastName + ", " + person.firstName + "";
     else document.title = "CWHP: " + person.lastName;
 
+   
     html += "</strong></div>";
 
     //add title and birth info:
@@ -552,7 +556,9 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical, forBook) {
         else prefix = "d. ";
         dth = formatDate("d. ", person.deathDate);
         if (dth == "d. ") dth = "";
-        html += "<div>" + dth + formatLocation(person.deathLocation) + "</div>";
+         if(forBook) addTo = "</span>";
+    else addTo = "";
+        html += "<div>" + dth + formatLocation(person.deathLocation) + addTo + "</div>";
     }
     if (forBook) bd = "0";
     else bd = "1";

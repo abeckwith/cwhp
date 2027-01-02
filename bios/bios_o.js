@@ -4,7 +4,7 @@ o_bios = [
         firstName: "",
         middleName: "",
         familyName: "",
-        title: `Collaborative oral history center<br>1980 - 1992`,
+        title: `Collaborative oral history center <br>1980 - 1992`,
 
         birthDate: "",
         birthLocation: "",

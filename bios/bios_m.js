@@ -1179,7 +1179,7 @@ by Cate McQuaid,, April 12, 2017.
         
         REFERENCES USED:<BR>
             Dennis Overbye, &#8220;Philip Morrison, 89, Builder
-            of First Atom Bomb, Dies&#8221;, <i>New York Times</>, 26 Apr 2005. <br>
+            of First Atom Bomb, Dies&#8221;, <i>New York Times</i>, 26 Apr 2005. <br>
            www.memoriesofmorrison.org/Aboutthissite.htm (no longer available)
                 <br><i>Cambridge City Directory</i>, 1968.<br>
                 Source for photo of couple: <br>

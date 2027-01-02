@@ -328,7 +328,7 @@ e_bios = [
 
         Find a Grave Online Memorial.
         <br>Retrieved by June 5, 2020: <a href="https://www.findagrave.com/memorial/139844089" >https://www.findagrave.com/memorial/139844089</a>
-<br><br><b>NOTE: bio written July 2020 - added to site in 2025.
+<br><br><b>NOTE: bio written July 2020 - added to site in 2025</b>.
         `,
         categories: ["Doctor"],
         authors: "Joanna Shea O'Brien",

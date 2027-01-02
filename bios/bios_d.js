@@ -1504,7 +1504,7 @@ d_bios = [
         4 Apr 1974,  15 Sep 1994,  9 Nov 1995,  28 Nov 1996.<br>
         <i>Cambridge City Directory</i>, 1944.<br>
         <i>The Boston Globe</i>,  17 Aug 1968.<br>
-        <i>The Cambridge Sentinel<i>, 16 Jan 1937.
+        <i>The Cambridge Sentinel</i>, 16 Jan 1937.
         <br>Photo of Musty's: Cambridge Historical Commission archives.
                     `,
         categories: ["Church member", "Cook", "Volunteer"],

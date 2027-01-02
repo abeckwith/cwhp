@@ -668,7 +668,7 @@ g_bios = [
             <i>Cambridge City Directory</i>, 1972.<br>
             <i>The Cambridge Chronicle</i>,  17 Apr 1980.<br>
             Photo from legacy.com:<br>
-            <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590">https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590/a>
+            <a class='indent' href="https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590">https://www.legacy.com/us/obituaries/bostonglobe/name/saundra-graham-obituary?id=52398590</a>
 
         `,
         categories: ["Activist", "Political Leader"],

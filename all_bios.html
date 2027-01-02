@@ -81,6 +81,7 @@
             //go through each letter:
             for (let index = 0; index < all_bios.length; index++) {
                 const element = all_bios[index];
+                book += "<div class='book-bio'>" + "ABCDEFGHIJKLMNOPQRSTUVWXYZ".charAt(index);
                 //go through each bio index:
                 for (let index2 = 0; index2 < element.length; index2++) {
                     getOne = makeBio(index, index2, false, false, false, true);
@@ -89,12 +90,13 @@
                     
                     num++;
                     toc += num + ". " + person.lastName + ", " + person.firstName + " " + person.middleName + "<br>";
-                    book += "<div class='book-bio'><center>" + num  + "</center>" + getOne + "</div>";
+                    // book += "<div class='book-bio'><center>" + num  + "</center>" + getOne + "</div>";
+                    book += "<br><br><hr><br><br><center>" + num  + ". " + person.lastName+ "</center>" + getOne;
                 }
-
+               
             }
             document.getElementById("intro-HTML").innerHTML = toc + "</div>" + book;
-
+            document.title = "CHWP Book";
             // all_bios.forEach((bioLetterList) => {
             //     //go through each name for this letter:
             //     bioLetterList.forEach((thename) => {
