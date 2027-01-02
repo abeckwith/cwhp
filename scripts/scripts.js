@@ -21,7 +21,7 @@ let signUpURL =
     "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
 let recentButton =
-    "<center><span class='nice-header headings'>GET EMAIL UPDATES when NEW bios are added:</span>"+
+    "<center><span class='nice-header headings'>GET EMAIL UPDATES when NEW bios are added:</span>" +
     "<Br><Br><button class='random-button-sm' style='font-size:2.2vw; padding:2.1vw' onclick='window.open(\"" +
     signUpURL +
     '", "blank")\'>SIGN UP</button></center>';
@@ -76,7 +76,7 @@ function startBio() {
     //bold the person currently selected:
     setBoldInSideBar(bios, ltrIndex, personIndex);
 
-    if (searching) makeBio(ltrIndex, personIndex, false, false, false);
+    if (searching) makeBio(ltrIndex, personIndex, false, false, false, false);
 }
 
 /**
@@ -201,15 +201,14 @@ function showRecents(num) {
     signUpURL =
         "https://forms.cloud.microsoft/pages/responsepage.aspx?id=54tqwHmEc02zUZO8m6gpXMWZUW_AkudMvWVRh761HltUNEhIODY2M0FKSVpLR0M4QjJNWDBLSzFJNi4u&route=shorturl";
 
-  
-
     html +=
         "<span id='new-bios' class='nice-header2'>" +
         recentButton +
         "<Br>" +
         topLinks +
         "<Center><Br><Br><Br><Br>In the <b>last " +
-        RECENT_MONTHS_LIMIT +" months</b>, these <b>" +
+        RECENT_MONTHS_LIMIT +
+        " months</b>, these <b>" +
         recentCount +
         " new profiles </b>" +
         " have been added to our database:</b></span><br></center>";
@@ -471,9 +470,12 @@ function openWin(fileName) {
  * and places the bio in the bio box to the right of the list of women
  * @param {Integer} letter position in alphabet
  * @param {Integer} indexOfPerson
+ * 
+ * @param {Boolean} forBook true: all for printable book or false: just regular mode
+
  */
 let person = "";
-function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
+function makeBio(ltrIndex, indexOfPerson, initial, search, topical, forBook) {
     //get all JSON bios for this letter:
     bios = getBios();
 
@@ -552,20 +554,21 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         if (dth == "d. ") dth = "";
         html += "<div>" + dth + formatLocation(person.deathLocation) + "</div>";
     }
-
+    if (forBook) bd = "0";
+    else bd = "1";
     //has first image:
     if (person.photos[0] != "") {
         //set height of image or default:
         if (person.photoHeights.length != 0 && person.photoHeights[0] != "")
             height = person.photoHeights[0];
         else height = 300;
-
+        if (forBook) height = 200;
         tbl = "<table align='right'><tr><td>";
 
         //has a title first image:
         if (person.photoTitles.length > 0 && person.photoTitles[0] != "")
             title =
-                '<tr><td align="center" style="width:100px"><i>' +
+                '<tr><td align="center" style="width:100px;"><i>' +
                 person.photoTitles[0] +
                 "</i></td></tr>";
         else title = "";
@@ -588,24 +591,27 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
             '" alt="" style="text-align:right"height="' +
             height +
             'vh"' +
-            ' border="1" style="margin:20px;"></td></tr>' +
+            " border=" +
+            bd +
+            ' style="margin:20px;"></td></tr>' +
             title +
             "</table>";
     }
 
     //add narrative:
     narr = person.narrative;
+    if (forBook) narr = "<span style='line-height:100%'>" + narr + "</span>";
     html += "<br>" + narr;
 
     //add possible second image:
-    if (person.photos.length > 1 && person.photos[1] != "") {
+    if (person.photos.length > 1 && person.photos[1] != "" && !forBook) {
         //go through all photos:
         tbl = "<table width='2vh'>";
         for (let i = 1; i < person.photos.length; i++) {
             if (person.photoHeights.length > i && person.photoHeights[i] != "")
                 height = person.photoHeights[i];
             else height = 300;
-
+            if (forBook) height = 120;
             tbl += "<tr><td>";
             //has a title for second image:
             if (person.photoTitles.length > i && person.photoTitles[i] != "")
@@ -622,7 +628,9 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
                 '" alt=""  height="' +
                 height +
                 'vh"' +
-                ' border="1" style="margin:20px"></td></tr>' +
+                " border=" +
+                bd +
+                ' style="margin:20px"></td></tr>' +
                 title;
         }
         html += "</table>";
@@ -641,6 +649,9 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         refs.forEach((element) => {
             refIndent += "<span class='references'>" + element + "</span><Br>";
         });
+        if (forBook)
+            refIndent =
+                "<span style='line-height:100%'>" + refIndent + "</span>";
 
         html +=
             "<br><br><strong>References & Sources:</strong><br>" + refIndent; //person.references;
@@ -648,10 +659,11 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
 
     //add link to open printable version:
     fileTitle = person.firstName + " " + person.lastName + " CWHP Profile";
-    html +=
-        "<br><br><span id='printy'><a onclick='openWin(\"" +
-        fileTitle +
-        "\")'><u><b>&#x1F5A8; Printable Version</b></u></a></span>";
+    if (!forBook)
+        html +=
+            "<br><br><span id='printy'><a onclick='openWin(\"" +
+            fileTitle +
+            "\")'><u><b>&#x1F5A8; Printable Version</b></u></a></span>";
 
     //date created, last updated, author, editor:
     dt =
@@ -673,6 +685,14 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         ren = "<Br>&nbsp;&nbsp;&nbsp;(" + person.mostRecentEditNotes + ")";
     else ren = "";
     //put it all together:
+    if (!forBook)
+        icon =
+            "<br><img src='images_util/logo_xsm.jpg' style='width:10vw'><br>" +
+            "<br><br><br><br><br><br><br></br>";
+    else icon = "";
+    if (forBook)
+        dt = "<span style='line-height:100%'>" + dt+ "</span>";
+
     html +=
         "</div><br>" +
         dt +
@@ -683,13 +703,11 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
         ren +
         "<br>" +
         edtr +
-        "<br><img src='images_util/logo_xsm.jpg' style='width:10vw'><br>" +
-        "<br><br><br><br><br><br><br>";
-
-    document.getElementById("bio").innerHTML = html;
+        icon;
+    if (!forBook) document.getElementById("bio").innerHTML = html;
 
     //set style of selected on left side:
-    if (!initial && !topical & !search)
+    if (!forBook && !initial && !topical & !search)
         for (let index = 0; index < bios.length; index++) {
             element = document.getElementById(
                 "name-" + ltrIndex + "-" + indexOfPerson,
@@ -703,8 +721,11 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
             }
         }
     //reset scroll to top of bio when going to new bio:
-    bioWindow = document.getElementById("bio");
-    bioWindow.scrollTop = 0;
+    if (!forBook) {
+        bioWindow = document.getElementById("bio");
+        bioWindow.scrollTop = 0;
+    }
+    if (forBook) return html;
 }
 /**
  * Make bio based on click of name
@@ -716,7 +737,7 @@ function makeBio(ltrIndex, indexOfPerson, initial, search, topical) {
  */
 
 function onclickForMakeBio(ltrIndex, indexOfPerson, initial, search, topical) {
-    makeBio(ltrIndex, indexOfPerson, initial, search, topical);
+    makeBio(ltrIndex, indexOfPerson, initial, search, topical, false);
     bios = getBios();
 
     //GET PERSON JSON:
@@ -817,7 +838,7 @@ function makeSidebar(letterIndex, personIndex, stepping, topical, search) {
                 letterIndex +
                 ", " +
                 i +
-                ", false, true, true)'>" +
+                ", false, true, true, false)'>" +
                 firstCommaLast +
                 "</a>" +
                 "</td></tr>";
@@ -835,7 +856,7 @@ function makeSidebar(letterIndex, personIndex, stepping, topical, search) {
         if (namesLists[letterIndex].length != 0) {
             document.getElementById("side-table").innerHTML = html;
 
-            if (!stepping) makeBio(letterIndex, 0, true, false, false);
+            if (!stepping) makeBio(letterIndex, 0, true, false, false, false);
         } else {
             document.getElementById("side-table").innerHTML =
                 "No entries for " + ltr.toUpperCase() + " yet";
@@ -1081,7 +1102,7 @@ function showNamesForTopical(option) {
                     choice[i][j][1] +
                     ", " +
                     choice[i][j][2] +
-                    ", false, true, true)'>" +
+                    ", false, true, true, false)'>" +
                     choice[i][j][0] +
                     "</a>" +
                     "</td></tr>";
@@ -1091,7 +1112,7 @@ function showNamesForTopical(option) {
     //put the table in the left side:
 
     document.getElementById("side-table").innerHTML = html;
-    makeBio(choice[1][0][1], choice[1][0][2], true, true, true);
+    makeBio(choice[1][0][1], choice[1][0][2], true, true, true, false);
 }
 /**
  *
@@ -1279,7 +1300,7 @@ function ranPerson() {
 
     setBoldInSideBar(all_bios, currentLetter2, currentPersonIndex2);
 
-    makeBio(currentLetter2, currentPersonIndex2, false, false, false);
+    makeBio(currentLetter2, currentPersonIndex2, false, false, false, false);
     //display:
 
     site = getHref(
@@ -1333,7 +1354,7 @@ function previous() {
         strippedNamesList[currentLetter][currentPersonIndex][1],
         strippedNamesList[currentLetter][currentPersonIndex][2],
     );
-    makeBio(currentLetter, currentPersonIndex, true, false, false);
+    makeBio(currentLetter, currentPersonIndex, true, false, false, false);
     document.getElementById(
         "name-" + currentLetter + "-" + currentPersonIndex,
     ).style.fontWeight = "bold";
@@ -1370,7 +1391,7 @@ function next() {
         strippedNamesList[currentLetter][currentPersonIndex][1],
         strippedNamesList[currentLetter][currentPersonIndex][2],
     );
-    makeBio(currentLetter, currentPersonIndex, false, false, false);
+    makeBio(currentLetter, currentPersonIndex, false, false, false, false);
     bioURL =
         "/" + getHref(person.lastName, person.middleName, person.firstName);
     window.history.pushState({}, "New Title", bioURL);
